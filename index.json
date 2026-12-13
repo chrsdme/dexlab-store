@@ -1393,8 +1393,8 @@
    },
    "description": {
     "vi": "Nền tảng dữ liệu khách hàng (CDP) & tự động hóa marketing all-in-one trên Zalo, qua MCP chính chủ của Mineflow. Để AI xem và dựng landing page, mini app, biểu mẫu, bảng dữ liệu khách hàng và workflow tự động hóa trên Zalo. Đăng nhập Mineflow 1 chạm - không cần dán key. Ưu đãi riêng cho người dùng Javis: tặng 3 tháng gói Pro và các gói setup Zalo OA, ZNS, Mini App - xem hướng dẫn.",
-    "en": "Mineflow's all-in-one customer data platform (CDP) and marketing automation for Zalo, through its official MCP. Let AI view and build landing pages, mini apps, forms, customer data tables and automated workflows on Zalo. Sign in to Mineflow with one tap; no key pasting required. Exclusive offer for Dexter users: three months of the Pro plan and setup packages for Zalo OA, ZNS and Mini App. See the guide.",
-    "ro": "Platformă completă de date despre clienți (CDP) și automatizare de marketing pentru Zalo, prin MCP-ul oficial Mineflow. Permite-i AI-ului să consulte și să creeze pagini de prezentare, miniaplicații, formulare, tabele cu date despre clienți și fluxuri de lucru automatizate în Zalo. Conectează-te la Mineflow dintr-o singură atingere; nu trebuie să introduci o cheie. Ofertă exclusivă pentru utilizatorii Dexter: trei luni de abonament Pro și pachete de configurare pentru Zalo OA, ZNS și Mini App. Consultă ghidul."
+    "en": "Mineflow's all-in-one customer data platform (CDP) and marketing automation for Zalo, through its official MCP. Let AI view and build landing pages, mini apps, forms, customer data tables and automated workflows on Zalo. Sign in to Mineflow with one tap; no key pasting required.",
+    "ro": "Platformă completă de date despre clienți (CDP) și automatizare de marketing pentru Zalo, prin MCP-ul oficial Mineflow. Permite-i AI-ului să consulte și să creeze pagini de prezentare, miniaplicații, formulare, tabele cu date despre clienți și fluxuri de lucru automatizate în Zalo. Conectează-te la Mineflow dintr-o singură atingere; nu trebuie să introduci o cheie."
    },
    "version": "1.0.1",
    "author": {
@@ -1510,8 +1510,8 @@
    },
    "description": {
     "vi": "Đăng bài khắp mạng xã hội qua MCP chính chủ của Zernio, và đưa tin nhắn TikTok, WeChat, LINE, X... của các tài khoản đã nối trong Zernio vào Hộp thư của Javis để bot trả lời khách, không cần tên miền. Xem số liệu, giờ đăng tốt nhất, trả lời bình luận. Đăng ký miễn phí qua link của Javis, dán API key là xong.",
-    "en": "Post across social networks through Zernio's official MCP, and bring the TikTok, WeChat, LINE, X... messages of the accounts connected in Zernio into the Dexter inbox so a bot answers customers, no domain needed. See analytics and best times to post, reply to comments. Sign up free through Dexter's link and paste an API key.",
-    "ro": "Publică pe rețele sociale prin MCP-ul oficial Zernio și adu în căsuța de mesaje Dexter mesajele de pe TikTok, WeChat, LINE, X... primite de conturile conectate în Zernio, pentru ca un bot să răspundă clienților, fără să fie nevoie de un domeniu. Consultă statisticile și orele potrivite pentru publicare și răspunde la comentarii. Creează gratuit un cont prin linkul Dexter și introdu o cheie API."
+    "en": "Post across social networks through Zernio's official MCP, and bring the TikTok, WeChat, LINE, X... messages of the accounts connected in Zernio into the Dexter inbox so a bot answers customers, no domain needed. See analytics and best times to post, reply to comments. Sign up for free and paste an API key.",
+    "ro": "Publică pe rețele sociale prin MCP-ul oficial Zernio și adu în căsuța de mesaje Dexter mesajele de pe TikTok, WeChat, LINE, X... primite de conturile conectate în Zernio, pentru ca un bot să răspundă clienților, fără să fie nevoie de un domeniu. Consultă statisticile și orele potrivite pentru publicare și răspunde la comentarii. Creează gratuit un cont și introdu o cheie API."
    },
    "version": "1.2.1",
    "author": {
