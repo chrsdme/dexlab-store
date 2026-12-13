@@ -13,11 +13,13 @@
    "kind": "tool",
    "name": {
     "vi": "Tính giá bán",
-    "en": "Pricing helper"
+    "en": "Pricing helper",
+    "ro": "Asistent de stabilire a prețurilor"
    },
    "description": {
     "vi": "Từ giá vốn ra giá niêm yết: chọn biên lợi nhuận hoặc markup, cộng VAT, làm tròn lên số đẹp. Trả về biên thực tế sau khi làm tròn.",
-    "en": "Turn cost into a shelf price: margin or markup, VAT, rounded up to a tidy number. Reports the real margin after rounding."
+    "en": "Turn cost into a shelf price: margin or markup, VAT, rounded up to a tidy number. Reports the real margin after rounding.",
+    "ro": "Transformă costul în preț de raft: alege marja sau adaosul, adaugă TVA și rotunjește în sus la o valoare convenabilă. Afișează marja reală după rotunjire."
    },
    "version": "1.1.0",
    "author": {
@@ -47,11 +49,13 @@
    "kind": "bundle",
    "name": {
     "vi": "Quản lý khách hàng (CRM)",
-    "en": "Customer management (CRM)"
+    "en": "Customer management (CRM)",
+    "ro": "Gestionarea clienților (CRM)"
    },
    "description": {
     "vi": "Sổ khách hàng đặt lên trang Hội thoại: khách từ Telegram, Zalo Bot, Zalo cá nhân; hồ sơ và lịch sử từng người, gắn tag, ghi chú, khách chờ trả lời, thống kê, xuất Excel. Kèm trợ lý CSKH và quy trình rà soát mỗi ngày. Cần Javis 0.440.0 trở lên.",
-    "en": "A customer book on top of the Conversations page: customers from Telegram, Zalo Bot and personal Zalo; per-person profile and history, tags, notes, unanswered queue, stats, Excel export. Ships a support agent and a daily review workflow. Needs Dexter 0.440.0 or newer."
+    "en": "A customer book on top of the Conversations page: customers from Telegram, Zalo Bot and personal Zalo; per-person profile and history, tags, notes, unanswered queue, stats, Excel export. Ships a support agent and a daily review workflow. Needs Dexter 0.440.0 or newer.",
+    "ro": "Registru de clienți integrat în pagina Conversații: clienți din Telegram, Zalo Bot și Zalo personal; profil și istoric pentru fiecare persoană, etichete, notițe, listă de mesaje fără răspuns, statistici și export în Excel. Include un agent de asistență și un flux zilnic de revizuire. Necesită Dexter 0.440.0 sau o versiune mai nouă."
    },
    "version": "1.1.0",
    "author": {
@@ -81,10 +85,14 @@
    "id": "javis.composio",
    "kind": "connector",
    "name": {
-    "vi": "Composio"
+    "vi": "Composio",
+    "en": "Composio",
+    "ro": "Composio"
    },
    "description": {
-    "vi": "Cổng đa ứng dụng của Composio: một kết nối mở ra hơn 500 app (Gmail, Notion, Google Sheets, GitHub, Linear, Slack...). Javis tìm tool, nối tài khoản từng app và chạy hành động qua Composio, không cần Javis viết connector riêng cho mỗi app. Dán API key (ck_...) là xong."
+    "vi": "Cổng đa ứng dụng của Composio: một kết nối mở ra hơn 500 app (Gmail, Notion, Google Sheets, GitHub, Linear, Slack...). Javis tìm tool, nối tài khoản từng app và chạy hành động qua Composio, không cần Javis viết connector riêng cho mỗi app. Dán API key (ck_...) là xong.",
+    "en": "Composio's multi-app gateway: one connection opens access to over 500 apps (Gmail, Notion, Google Sheets, GitHub, Linear, Slack...). Dexter finds tools, connects each app account and runs actions through Composio, so no separate connector is needed for every app. Paste an API key (ck_...) to get started.",
+    "ro": "Poarta Composio către mai multe aplicații: o singură conexiune oferă acces la peste 500 de aplicații (Gmail, Notion, Google Sheets, GitHub, Linear, Slack...). Dexter găsește instrumentele, conectează contul fiecărei aplicații și execută acțiuni prin Composio, fără să fie nevoie de un conector separat pentru fiecare aplicație. Introdu o cheie API (ck_...) pentru a începe."
    },
    "version": "1.0.2",
    "author": {
@@ -116,10 +124,14 @@
    "id": "javis.pancake-pos",
    "kind": "connector",
    "name": {
-    "vi": "Pancake POS"
+    "vi": "Pancake POS",
+    "en": "Pancake POS",
+    "ro": "Pancake POS"
    },
    "description": {
-    "vi": "Đơn hàng, doanh thu, khách hàng, tồn kho, quảng cáo từ Pancake POS. Mỗi cửa hàng 1 API key - thêm nhiều tài khoản cho nhiều shop."
+    "vi": "Đơn hàng, doanh thu, khách hàng, tồn kho, quảng cáo từ Pancake POS. Mỗi cửa hàng 1 API key - thêm nhiều tài khoản cho nhiều shop.",
+    "en": "Orders, revenue, customers, inventory and ads from Pancake POS. One API key per store; add multiple accounts for multiple shops.",
+    "ro": "Comenzi, venituri, clienți, stocuri și reclame din Pancake POS. Este necesară o cheie API pentru fiecare magazin; poți adăuga mai multe conturi pentru mai multe magazine."
    },
    "version": "1.0.0",
    "author": {
@@ -152,11 +164,13 @@
    "kind": "connector",
    "name": {
     "vi": "Pancake hội thoại",
-    "en": "Pancake chat"
+    "en": "Pancake chat",
+    "ro": "Chat Pancake"
    },
    "description": {
     "vi": "Đưa hộp thư Shopee, TikTok Shop, Lazada, TikTok, LINE... trên Pancake (pages.fm) vào Hộp thư của Javis để bot trả lời khách, không cần tên miền. Kèm một kết nối cho Javis đọc hội thoại, thống kê, gắn thẻ, phân công, ghi chú khách, trả lời bằng chữ hoặc ảnh. Mỗi page dán Page ID và Page Access Token là xong.",
-    "en": "Brings the Shopee, TikTok Shop, Lazada, TikTok, LINE... inboxes of Pancake (pages.fm) into the Dexter inbox so a bot answers customers, no domain needed. Plus a connection for Dexter to read chats and stats, tag, assign, add customer notes and reply with text or images. Paste each page's Page ID and Page Access Token."
+    "en": "Brings the Shopee, TikTok Shop, Lazada, TikTok, LINE... inboxes of Pancake (pages.fm) into the Dexter inbox so a bot answers customers, no domain needed. Plus a connection for Dexter to read chats and stats, tag, assign, add customer notes and reply with text or images. Paste each page's Page ID and Page Access Token.",
+    "ro": "Aduce în căsuța de mesaje Dexter conversațiile Shopee, TikTok Shop, Lazada, TikTok, LINE... din Pancake (pages.fm), astfel încât un bot să răspundă clienților; nu este necesar un domeniu. Include și o conexiune prin care Dexter poate citi conversațiile și statisticile, adăuga etichete, repartiza conversații, nota detalii despre clienți și răspunde cu text sau imagini. Introdu ID-ul paginii și jetonul de acces al fiecărei pagini."
    },
    "version": "1.2.1",
    "author": {
@@ -195,11 +209,13 @@
    "kind": "tool",
    "name": {
     "vi": "TikTok Shop: Chat với người mua",
-    "en": "TikTok Shop: Buyer chat"
+    "en": "TikTok Shop: Buyer chat",
+    "ro": "TikTok Shop: conversații cu cumpărătorii"
    },
    "description": {
     "vi": "Đưa chat của người mua TikTok Shop vào Hộp thư của Javis để bot trả lời khách và bạn trả lời tay, nối thẳng API chính chủ của TikTok Shop, không qua bên thứ ba. Bot đọc được thẻ sản phẩm, thẻ đơn hàng và ảnh khách gửi, gửi lại chữ và ảnh. Cần app trên TikTok Shop Partner Center được duyệt quyền Customer Service, Javis có địa chỉ https và bản 0.675.1 trở lên.",
-    "en": "Brings TikTok Shop buyers' chats into the Dexter inbox so a bot answers and you reply by hand, straight through TikTok Shop's official API with no third party. The bot reads product cards, order cards and images, and replies with text and images. Needs a TikTok Shop Partner Center app approved for Customer Service, Dexter on an https address, version 0.675.1 or newer."
+    "en": "Brings TikTok Shop buyers' chats into the Dexter inbox so a bot answers and you reply by hand, straight through TikTok Shop's official API with no third party. The bot reads product cards, order cards and images, and replies with text and images. Needs a TikTok Shop Partner Center app approved for Customer Service, Dexter on an https address, version 0.675.1 or newer.",
+    "ro": "Aduce conversațiile cumpărătorilor din TikTok Shop în căsuța de mesaje Dexter, unde un bot poate răspunde, iar tu poți răspunde manual, direct prin API-ul oficial TikTok Shop, fără intermediari. Botul poate citi carduri de produse, carduri de comenzi și imagini și poate răspunde cu text și imagini. Necesită o aplicație în TikTok Shop Partner Center cu permisiunea Customer Service aprobată, o adresă HTTPS pentru Dexter și versiunea 0.675.1 sau mai nouă."
    },
    "version": "1.0.0",
    "author": {
@@ -235,11 +251,13 @@
    "kind": "tool",
    "name": {
     "vi": "Shopee: Chat với người mua",
-    "en": "Shopee: Buyer chat"
+    "en": "Shopee: Buyer chat",
+    "ro": "Shopee: conversații cu cumpărătorii"
    },
    "description": {
     "vi": "Đưa chat của người mua Shopee vào Hộp thư của Javis để bot trả lời khách và bạn trả lời tay, nối thẳng API chính chủ của Shopee, không qua bên thứ ba. Bot đọc được thẻ sản phẩm, thẻ đơn hàng và ảnh khách gửi, gửi lại chữ và ảnh. Chỉ dùng được khi Shopee đã mở quyền SellerChat cho app của bạn (phải xin Shopee); chưa có thì dùng gói Pancake hội thoại. Cần Javis có địa chỉ https và bản 0.675.1 trở lên.",
-    "en": "Brings Shopee buyers' chats into the Dexter inbox so a bot answers and you reply by hand, straight through Shopee's official API with no third party. The bot reads product cards, order cards and images, and replies with text and images. Works only once Shopee has opened the SellerChat API to your app (you must ask Shopee); until then use the Pancake chat pack. Needs Dexter on an https address, version 0.675.1 or newer."
+    "en": "Brings Shopee buyers' chats into the Dexter inbox so a bot answers and you reply by hand, straight through Shopee's official API with no third party. The bot reads product cards, order cards and images, and replies with text and images. Works only once Shopee has opened the SellerChat API to your app (you must ask Shopee); until then use the Pancake chat pack. Needs Dexter on an https address, version 0.675.1 or newer.",
+    "ro": "Aduce conversațiile cumpărătorilor din Shopee în căsuța de mesaje Dexter, unde un bot poate răspunde, iar tu poți răspunde manual, direct prin API-ul oficial Shopee, fără intermediari. Botul poate citi carduri de produse, carduri de comenzi și imagini și poate răspunde cu text și imagini. Funcționează numai după ce Shopee activează API-ul SellerChat pentru aplicația ta (trebuie să soliciți acest lucru de la Shopee); până atunci, folosește pachetul de chat Pancake. Necesită o adresă HTTPS pentru Dexter și versiunea 0.675.1 sau mai nouă."
    },
    "version": "1.0.0",
    "author": {
@@ -274,10 +292,14 @@
    "id": "javis.kiotviet",
    "kind": "connector",
    "name": {
-    "vi": "KiotViet"
+    "vi": "KiotViet",
+    "en": "KiotViet",
+    "ro": "KiotViet"
    },
    "description": {
-    "vi": "Hàng hoá, nhóm hàng, khách hàng, hoá đơn, trả hàng và chi nhánh từ KiotViet (bán lẻ và F&B). Dán Client ID, Client Secret và tên gian hàng là xong. Mỗi gian hàng một kết nối."
+    "vi": "Hàng hoá, nhóm hàng, khách hàng, hoá đơn, trả hàng và chi nhánh từ KiotViet (bán lẻ và F&B). Dán Client ID, Client Secret và tên gian hàng là xong. Mỗi gian hàng một kết nối.",
+    "en": "Products, product categories, customers, invoices, returns and branches from KiotViet (retail and food service). Paste the Client ID, Client Secret and store name to get started. One connection per store.",
+    "ro": "Produse, categorii de produse, clienți, facturi, retururi și sucursale din KiotViet (comerț cu amănuntul și alimentație publică). Introdu Client ID, Client Secret și numele magazinului pentru a începe. Este necesară o conexiune pentru fiecare magazin."
    },
    "version": "1.0.2",
    "author": {
@@ -309,10 +331,14 @@
    "id": "javis.sapo",
    "kind": "connector",
    "name": {
-    "vi": "Sapo"
+    "vi": "Sapo",
+    "en": "Sapo",
+    "ro": "Sapo"
    },
    "description": {
-    "vi": "Đơn hàng, sản phẩm, khách hàng, tồn kho, khuyến mãi và báo cáo doanh thu từ Sapo (Omni, Web). Tạo một ứng dụng riêng trong Sapo, dán API Key và API Secret là xong."
+    "vi": "Đơn hàng, sản phẩm, khách hàng, tồn kho, khuyến mãi và báo cáo doanh thu từ Sapo (Omni, Web). Tạo một ứng dụng riêng trong Sapo, dán API Key và API Secret là xong.",
+    "en": "Orders, products, customers, inventory, promotions and revenue reports from Sapo (Omni, Web). Create a separate app in Sapo, then paste the API Key and API Secret.",
+    "ro": "Comenzi, produse, clienți, stocuri, promoții și rapoarte de venituri din Sapo (Omni, Web). Creează o aplicație separată în Sapo, apoi introdu API Key și API Secret."
    },
    "version": "1.0.1",
    "author": {
@@ -344,10 +370,14 @@
    "id": "javis.haravan",
    "kind": "connector",
    "name": {
-    "vi": "Haravan"
+    "vi": "Haravan",
+    "en": "Haravan",
+    "ro": "Haravan"
    },
    "description": {
-    "vi": "Đơn hàng, sản phẩm, khách hàng, tồn kho và báo cáo doanh thu, phân nhóm khách, gợi ý nhập hàng từ Haravan. Tạo một ứng dụng riêng trong Haravan, dán Access Token là xong."
+    "vi": "Đơn hàng, sản phẩm, khách hàng, tồn kho và báo cáo doanh thu, phân nhóm khách, gợi ý nhập hàng từ Haravan. Tạo một ứng dụng riêng trong Haravan, dán Access Token là xong.",
+    "en": "Orders, products, customers, inventory and revenue reports, customer segmentation and restock suggestions from Haravan. Create a separate app in Haravan, then paste the Access Token.",
+    "ro": "Comenzi, produse, clienți, stocuri și rapoarte de venituri, segmentarea clienților și sugestii de reaprovizionare din Haravan. Creează o aplicație separată în Haravan, apoi introdu Access Token."
    },
    "version": "1.0.2",
    "author": {
@@ -379,10 +409,14 @@
    "id": "javis.nhanh",
    "kind": "connector",
    "name": {
-    "vi": "Nhanh.vn"
+    "vi": "Nhanh.vn",
+    "en": "Nhanh.vn",
+    "ro": "Nhanh.vn"
    },
    "description": {
-    "vi": "Đơn hàng, doanh thu, sản phẩm bán chạy, tồn kho và khách hàng từ Nhanh.vn. Chỉ đọc, không sửa được gì trên cửa hàng. Cần Access Token, App ID và Business ID."
+    "vi": "Đơn hàng, doanh thu, sản phẩm bán chạy, tồn kho và khách hàng từ Nhanh.vn. Chỉ đọc, không sửa được gì trên cửa hàng. Cần Access Token, App ID và Business ID.",
+    "en": "Orders, revenue, best-selling products, inventory and customers from Nhanh.vn. Read-only; it cannot make changes to your store. Requires an Access Token, App ID and Business ID.",
+    "ro": "Comenzi, venituri, cele mai bine vândute produse, stocuri și clienți din Nhanh.vn. Acces doar pentru citire; nu poate modifica magazinul. Necesită Access Token, App ID și Business ID."
    },
    "version": "1.0.2",
    "author": {
@@ -414,10 +448,14 @@
    "id": "javis.shopify",
    "kind": "connector",
    "name": {
-    "vi": "Shopify"
+    "vi": "Shopify",
+    "en": "Shopify",
+    "ro": "Shopify"
    },
    "description": {
-    "vi": "Tra cứu sản phẩm, giá, tồn kho và dựng sẵn giỏ hàng của MỘT cửa hàng Shopify qua MCP chính chủ (chuẩn UCP). Không cần API key, không cần cài app, không cần là chủ shop - chỉ cần địa chỉ cửa hàng."
+    "vi": "Tra cứu sản phẩm, giá, tồn kho và dựng sẵn giỏ hàng của MỘT cửa hàng Shopify qua MCP chính chủ (chuẩn UCP). Không cần API key, không cần cài app, không cần là chủ shop - chỉ cần địa chỉ cửa hàng.",
+    "en": "Look up products, prices and inventory, and build a draft cart for ONE Shopify store through the official MCP (UCP standard). No API key, app installation or store ownership required; you only need the store address.",
+    "ro": "Consultă produsele, prețurile și stocurile și creează un coș de cumpărături preliminar pentru UN SINGUR magazin Shopify, prin MCP-ul oficial (standardul UCP). Nu ai nevoie de cheie API, de instalarea unei aplicații sau de drepturi de proprietar asupra magazinului; este suficientă adresa magazinului."
    },
    "version": "1.0.3",
    "author": {
@@ -449,10 +487,14 @@
    "id": "javis.webcake-landing",
    "kind": "connector",
    "name": {
-    "vi": "Webcake Landing"
+    "vi": "Webcake Landing",
+    "en": "Webcake Landing",
+    "ro": "Webcake Landing"
    },
    "description": {
-    "vi": "Để AI tự thiết kế và sửa landing page Webcake bằng lời nói (tạo trang, sửa section, publish...). Chạy local qua npx, mỗi tài khoản 1 JWT."
+    "vi": "Để AI tự thiết kế và sửa landing page Webcake bằng lời nói (tạo trang, sửa section, publish...). Chạy local qua npx, mỗi tài khoản 1 JWT.",
+    "en": "Let AI design and edit Webcake landing pages using natural language (create pages, edit sections, publish...). Runs locally through npx; one JWT per account.",
+    "ro": "Lasă AI-ul să creeze și să editeze pagini de destinație Webcake prin instrucțiuni în limbaj natural (crearea paginilor, editarea secțiunilor, publicarea...). Rulează local prin npx; este necesar un JWT pentru fiecare cont."
    },
    "version": "1.0.1",
    "author": {
@@ -484,10 +526,14 @@
    "id": "javis.webcake-landing-web",
    "kind": "connector",
    "name": {
-    "vi": "Webcake Landing (đăng nhập web)"
+    "vi": "Webcake Landing (đăng nhập web)",
+    "en": "Webcake Landing (web login)",
+    "ro": "Webcake Landing (autentificare web)"
    },
    "description": {
-    "vi": "Cùng bộ công cụ landing Webcake nhưng chạy trên máy chủ sẵn: bấm Kết nối rồi đăng nhập, không dán JWT, không cần Node.js trên máy."
+    "vi": "Cùng bộ công cụ landing Webcake nhưng chạy trên máy chủ sẵn: bấm Kết nối rồi đăng nhập, không dán JWT, không cần Node.js trên máy.",
+    "en": "The same Webcake landing page tools, hosted on a ready-to-use server: click Connect and sign in. No JWT to paste and no Node.js required on your computer.",
+    "ro": "Aceleași instrumente pentru paginile de destinație Webcake, găzduite pe un server gata de utilizare: apasă Conectare și autentifică-te. Nu trebuie să introduci un JWT și nu ai nevoie de Node.js pe computer."
    },
    "version": "1.0.0",
    "author": {
@@ -519,10 +565,14 @@
    "id": "javis.google-sheets",
    "kind": "connector",
    "name": {
-    "vi": "Google Sheets"
+    "vi": "Google Sheets",
+    "en": "Google Sheets",
+    "ro": "Google Sheets"
    },
    "description": {
-    "vi": "Đọc/ghi bảng tính Google: đổ báo cáo doanh thu, tồn kho, công nợ ra Sheets tự động. Đấu bằng service account - không cần đăng nhập."
+    "vi": "Đọc/ghi bảng tính Google: đổ báo cáo doanh thu, tồn kho, công nợ ra Sheets tự động. Đấu bằng service account - không cần đăng nhập.",
+    "en": "Read and write Google spreadsheets: automatically send revenue, inventory and accounts receivable reports to Sheets. Connect with a service account; no sign-in required.",
+    "ro": "Citește și modifică foi de calcul Google: trimite automat în Sheets rapoarte despre venituri, stocuri și creanțe. Conectarea se face printr-un cont de serviciu, fără autentificare."
    },
    "version": "1.0.2",
    "author": {
@@ -554,10 +604,14 @@
    "id": "javis.google-search-console",
    "kind": "connector",
    "name": {
-    "vi": "Google Search Console"
+    "vi": "Google Search Console",
+    "en": "Google Search Console",
+    "ro": "Google Search Console"
    },
    "description": {
-    "vi": "Số liệu SEO website: khách tìm từ khoá gì ra trang của bạn, lượt hiển thị, lượt bấm, trang top."
+    "vi": "Số liệu SEO website: khách tìm từ khoá gì ra trang của bạn, lượt hiển thị, lượt bấm, trang top.",
+    "en": "Website SEO metrics: what people search for to find your site, impressions, clicks, and top pages.",
+    "ro": "Indicatori SEO ai site-ului: ce caută oamenii pentru a ajunge la site, afișări, clicuri și pagini de top."
    },
    "version": "1.0.4",
    "author": {
@@ -589,10 +643,14 @@
    "id": "javis.google-workspace",
    "kind": "connector",
    "name": {
-    "vi": "Google Workspace (Gmail, Lịch, Drive, Docs)"
+    "vi": "Google Workspace (Gmail, Lịch, Drive, Docs)",
+    "en": "Google Workspace (Gmail, Calendar, Drive, Docs)",
+    "ro": "Google Workspace (Gmail, Calendar, Drive, Docs)"
    },
    "description": {
-    "vi": "Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Tasks... trong MỘT kết nối. Tạo OAuth client 1 lần, khoảng 10 phút, có hướng dẫn từng bước. Lần đầu gọi tool Google, trình duyệt TRÊN MÁY CHẠY JAVIS mở ra để bấm đồng ý, nên máy phải có màn hình."
+    "vi": "Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Tasks... trong MỘT kết nối. Tạo OAuth client 1 lần, khoảng 10 phút, có hướng dẫn từng bước. Lần đầu gọi tool Google, trình duyệt TRÊN MÁY CHẠY JAVIS mở ra để bấm đồng ý, nên máy phải có màn hình.",
+    "en": "Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Tasks, and more in ONE connection. Create an OAuth client once; setup takes about 10 minutes and includes step-by-step instructions. The first time you use a Google tool, a browser opens on the machine running Dexter so you can approve access, so that machine needs a display.",
+    "ro": "Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Tasks și altele, într-o SINGURĂ conexiune. Creezi un client OAuth o singură dată; configurarea durează aproximativ 10 minute și include instrucțiuni pas cu pas. La prima folosire a unui instrument Google, se deschide un browser pe calculatorul pe care rulează Dexter, ca să aprobi accesul, deci acel calculator trebuie să aibă un ecran."
    },
    "version": "1.0.4",
    "author": {
@@ -624,10 +682,14 @@
    "id": "javis.google-tasks",
    "kind": "connector",
    "name": {
-    "vi": "Google Tasks"
+    "vi": "Google Tasks",
+    "en": "Google Tasks",
+    "ro": "Google Tasks"
    },
    "description": {
-    "vi": "Việc cần làm trong Google Tasks: xem danh sách, thêm việc, đặt hạn, đánh dấu xong. Chỉ xin quyền Tasks, không đụng Gmail hay Drive. Đăng nhập Google bằng OAuth client tự tạo (~10 phút, có hướng dẫn)."
+    "vi": "Việc cần làm trong Google Tasks: xem danh sách, thêm việc, đặt hạn, đánh dấu xong. Chỉ xin quyền Tasks, không đụng Gmail hay Drive. Đăng nhập Google bằng OAuth client tự tạo (~10 phút, có hướng dẫn).",
+    "en": "Manage tasks in Google Tasks: view lists, add tasks, set due dates, and mark tasks complete. Requests access to Tasks only, not Gmail or Drive. Sign in to Google with your own OAuth client (about 10 minutes to set up, with instructions included).",
+    "ro": "Gestionează sarcinile din Google Tasks: consultă listele, adaugă sarcini, stabilește termene și marchează sarcinile ca finalizate. Solicită acces doar la Tasks, nu și la Gmail sau Drive. Conectează-te la Google folosind propriul client OAuth (configurarea durează aproximativ 10 minute și include instrucțiuni)."
    },
    "version": "1.0.5",
    "author": {
@@ -659,10 +721,14 @@
    "id": "javis.meta-ads-graph",
    "kind": "connector",
    "name": {
-    "vi": "Meta Ads (Facebook & Instagram)"
+    "vi": "Meta Ads (Facebook & Instagram)",
+    "en": "Meta Ads (Facebook & Instagram)",
+    "ro": "Meta Ads (Facebook și Instagram)"
    },
    "description": {
-    "vi": "Xem tài khoản quảng cáo, chiến dịch và hiệu suất Facebook, Instagram bằng app Meta của chính bạn (dán App ID và App Secret). Chỉ đọc: không tạo, không sửa chiến dịch, không tiêu tiền. Một app Meta dùng chung được cho mọi thẻ Meta và kênh Messenger."
+    "vi": "Xem tài khoản quảng cáo, chiến dịch và hiệu suất Facebook, Instagram bằng app Meta của chính bạn (dán App ID và App Secret). Chỉ đọc: không tạo, không sửa chiến dịch, không tiêu tiền. Một app Meta dùng chung được cho mọi thẻ Meta và kênh Messenger.",
+    "en": "View your Facebook and Instagram ad accounts, campaigns, and performance using your own Meta app (paste your App ID and App Secret). Read-only: it cannot create or edit campaigns or spend money. One Meta app can be shared across all Meta cards and Messenger channels.",
+    "ro": "Consultă conturile de publicitate, campaniile și performanța Facebook și Instagram folosind propria aplicație Meta (introdu App ID și App Secret). Acces doar pentru citire: nu poate crea sau modifica campanii și nu cheltuie bani. Poți folosi aceeași aplicație Meta pentru toate cardurile Meta și canalele Messenger."
    },
    "version": "1.0.1",
    "author": {
@@ -695,11 +761,13 @@
    "kind": "connector",
    "name": {
     "vi": "Theo dõi Facebook (Apify)",
-    "en": "Facebook monitor (Apify)"
+    "en": "Facebook monitor (Apify)",
+    "ro": "Monitorizare Facebook (Apify)"
    },
    "description": {
     "vi": "Theo dõi Trang và Nhóm CÔNG KHAI trên Facebook để tìm bài viral (nhiều share), qua dịch vụ quét Apify. KHÔNG dùng tài khoản cá nhân của bạn nên không lo khoá; chạy tốt trên VPS 24/7. Trả về bài kèm số share/react/bình luận để lọc bài hot. Cần token Apify (đăng ký free, trả theo lượt quét ~2.6 USD/1000 bài). Nhóm KÍN là bước sau (cần thêm cookie). Từ bản 1.1.0 gói mang luôn công cụ quét (tool fb_monitor), cần Javis 0.549.0 trở lên.",
-    "en": "Watches PUBLIC Facebook Pages and Groups for viral posts (many shares) through the Apify scraping service. It does NOT use your personal account, so there is no lock-out risk, and it runs fine on a VPS around the clock. Returns posts with share, reaction and comment counts to filter the hot ones. Needs an Apify token (free sign-up, pay per scan, about 2.6 USD per 1,000 posts). Private groups come later (they need a cookie). Since 1.1.0 the pack carries the scanning tool itself (fb_monitor) and needs Dexter 0.549.0 or newer."
+    "en": "Watches PUBLIC Facebook Pages and Groups for viral posts (many shares) through the Apify scraping service. It does NOT use your personal account, so there is no lock-out risk, and it runs fine on a VPS around the clock. Returns posts with share, reaction and comment counts to filter the hot ones. Needs an Apify token (free sign-up, pay per scan, about 2.6 USD per 1,000 posts). Private groups come later (they need a cookie). Since 1.1.0 the pack carries the scanning tool itself (fb_monitor) and needs Dexter 0.549.0 or newer.",
+    "ro": "Monitorizează paginile și grupurile publice de Facebook pentru a găsi postări virale (cu multe distribuiri), folosind serviciul de colectare Apify. Nu folosește contul tău personal, deci nu există riscul blocării acestuia, și funcționează fără probleme permanent pe un VPS. Afișează postările împreună cu numărul de distribuiri, reacții și comentarii, pentru a te ajuta să găsești postările populare. Necesită un token Apify (înregistrare gratuită; plata se face per scanare, aproximativ 2,6 USD pentru 1.000 de postări). Grupurile private ar putea fi acceptate ulterior și necesită un cookie suplimentar. Începând cu versiunea 1.1.0, pachetul include instrumentul de scanare (fb_monitor) și necesită Dexter 0.549.0 sau o versiune mai nouă."
    },
    "version": "1.1.0",
    "author": {
@@ -734,10 +802,14 @@
    "id": "javis.google-ads",
    "kind": "connector",
    "name": {
-    "vi": "Google Ads"
+    "vi": "Google Ads",
+    "en": "Google Ads",
+    "ro": "Google Ads"
    },
    "description": {
-    "vi": "Số liệu Google Ads qua MCP chính chủ của Google: chiến dịch, chi phí, chuyển đổi, từ khoá, lịch sử thay đổi qua truy vấn GAQL. Mặc định chỉ đọc. Chạy local; cần Google Cloud project + OAuth client, không cần developer token, cài 1 lần khoảng 10 phút."
+    "vi": "Số liệu Google Ads qua MCP chính chủ của Google: chiến dịch, chi phí, chuyển đổi, từ khoá, lịch sử thay đổi qua truy vấn GAQL. Mặc định chỉ đọc. Chạy local; cần Google Cloud project + OAuth client, không cần developer token, cài 1 lần khoảng 10 phút.",
+    "en": "Google Ads metrics through Google's official MCP: campaigns, costs, conversions, keywords, and change history via GAQL queries. Read-only by default. Runs locally; requires a Google Cloud project and OAuth client, but no developer token. Set up once in about 10 minutes.",
+    "ro": "Indicatori Google Ads prin MCP-ul oficial Google: campanii, costuri, conversii, cuvinte-cheie și istoricul modificărilor prin interogări GAQL. Acces doar pentru citire în mod implicit. Rulează local; necesită un proiect Google Cloud și un client OAuth, dar nu și un token de dezvoltator. Configurarea inițială durează aproximativ 10 minute."
    },
    "version": "1.0.2",
    "author": {
@@ -770,11 +842,13 @@
    "kind": "connector",
    "name": {
     "vi": "Google Merchant Center",
-    "en": "Google Merchant Center"
+    "en": "Google Merchant Center",
+    "ro": "Google Merchant Center"
    },
    "description": {
     "vi": "Gian hàng Google Merchant Center qua MCP chính chủ của Google (bản alpha): sản phẩm, trạng thái duyệt, lỗi tài khoản, nguồn dữ liệu (feed), báo cáo hiệu suất. Mặc định chỉ đọc. Đăng nhập Google trong dashboard, chạy được cả trên VPS, không cài gì trên máy.",
-    "en": "Google Merchant Center through Google's own MCP server (alpha): products, approval status, account issues, data sources (feeds), performance reports. Read-only by default. Sign in with Google in the dashboard, works on a VPS, nothing to install."
+    "en": "Google Merchant Center through Google's own MCP server (alpha): products, approval status, account issues, data sources (feeds), performance reports. Read-only by default. Sign in with Google in the dashboard, works on a VPS, nothing to install.",
+    "ro": "Google Merchant Center prin serverul MCP propriu al Google (alfa): produse, starea aprobării, probleme ale contului, surse de date (feed-uri) și rapoarte de performanță. Acces doar pentru citire în mod implicit. Conectează-te cu Google din tabloul de bord; funcționează pe un VPS și nu necesită instalare pe calculatorul tău."
    },
    "version": "1.0.0",
    "author": {
@@ -807,11 +881,13 @@
    "kind": "connector",
    "name": {
     "vi": "Google Analytics (GA4)",
-    "en": "Google Analytics (GA4)"
+    "en": "Google Analytics (GA4)",
+    "ro": "Google Analytics (GA4)"
    },
    "description": {
     "vi": "Số liệu website qua MCP chính chủ của Google cho GA4 (chỉ đọc): phiên truy cập, nguồn và chiến dịch (UTM), sự kiện, chuyển đổi, báo cáo thời gian thực. Chạy local, đăng nhập Google 1 lần.",
-    "en": "Website numbers through Google's official GA4 MCP (read-only): sessions, sources and campaigns (UTM), events, conversions and realtime reports. Runs locally; one Google sign-in."
+    "en": "Website numbers through Google's official GA4 MCP (read-only): sessions, sources and campaigns (UTM), events, conversions and realtime reports. Runs locally; one Google sign-in.",
+    "ro": "Indicatori ai site-ului prin MCP-ul oficial Google pentru GA4 (acces doar pentru citire): sesiuni, surse și campanii (UTM), evenimente, conversii și rapoarte în timp real. Rulează local; conectează-te la Google o singură dată."
    },
    "version": "1.0.0",
    "author": {
@@ -844,11 +920,13 @@
    "kind": "connector",
    "name": {
     "vi": "Google Tag Manager",
-    "en": "Google Tag Manager"
+    "en": "Google Tag Manager",
+    "ro": "Google Tag Manager"
    },
    "description": {
     "vi": "Xem và sửa Google Tag Manager: thẻ, trình kích hoạt, biến, phiên bản, xuất bản khi bạn cho phép. Chạy trên máy cài Javis, đăng nhập Google 1 lần, dùng lại được key Google đã lưu ở dịch vụ Google khác.",
-    "en": "Read and edit Google Tag Manager: tags, triggers, variables, versions, and publishing when you allow it. Runs on the Dexter machine; one Google sign-in, and it can reuse a Google key saved for another Google service."
+    "en": "Read and edit Google Tag Manager: tags, triggers, variables, versions, and publishing when you allow it. Runs on the Dexter machine; one Google sign-in, and it can reuse a Google key saved for another Google service.",
+    "ro": "Consultă și modifică Google Tag Manager: etichete, declanșatoare, variabile, versiuni și publicare, atunci când îi permiți. Rulează pe calculatorul cu Dexter; conectează-te la Google o singură dată, iar instrumentul poate reutiliza o cheie Google salvată pentru un alt serviciu Google."
    },
    "version": "1.0.0",
    "author": {
@@ -881,11 +959,13 @@
    "kind": "connector",
    "name": {
     "vi": "TikTok Ads",
-    "en": "TikTok Ads"
+    "en": "TikTok Ads",
+    "ro": "TikTok Ads"
    },
    "description": {
     "vi": "Quản lý quảng cáo TikTok qua MCP chính chủ của TikTok for Business: xem tài khoản, số dư, chiến dịch, nhóm quảng cáo, quảng cáo, Smart+, GMV Max, báo cáo hiệu suất, đối tượng, catalog và chẩn đoán tài khoản. Đăng nhập TikTok for Business 1 chạm - không cần tạo app hay dán token. Mặc định chỉ đọc; tạo, sửa, bật tắt chiến dịch và đổi ngân sách tiêu tiền thật nên chỉ chạy ở mức Toàn quyền.",
-    "en": "Manage TikTok ads through TikTok for Business's official MCP: accounts, balance, campaigns, ad groups, ads, Smart+, GMV Max, performance reports, audiences, catalogs and account diagnosis. One-tap TikTok for Business sign-in, no app to create and no token to paste. Read-only by default; creating, editing, pausing or resuming campaigns and changing budgets spend real money, so they only run at Full access."
+    "en": "Manage TikTok ads through TikTok for Business's official MCP: accounts, balance, campaigns, ad groups, ads, Smart+, GMV Max, performance reports, audiences, catalogs and account diagnosis. One-tap TikTok for Business sign-in, no app to create and no token to paste. Read-only by default; creating, editing, pausing or resuming campaigns and changing budgets spend real money, so they only run at Full access.",
+    "ro": "Gestionează reclamele TikTok prin MCP-ul oficial TikTok for Business: conturi, solduri, campanii, grupuri de anunțuri, reclame, Smart+, GMV Max, rapoarte de performanță, audiențe, cataloage și diagnosticarea contului. Conectează-te la TikTok for Business cu o singură atingere; nu trebuie să creezi o aplicație sau să introduci un token. Acces doar pentru citire în mod implicit. Crearea, modificarea, suspendarea sau reluarea campaniilor și schimbarea bugetelor implică cheltuirea banilor, așa că aceste acțiuni sunt disponibile doar cu acces complet."
    },
    "version": "2.0.0",
    "author": {
@@ -917,10 +997,14 @@
    "id": "javis.google-calendar",
    "kind": "connector",
    "name": {
-    "vi": "Google Calendar"
+    "vi": "Google Calendar",
+    "en": "Google Calendar",
+    "ro": "Google Calendar"
    },
    "description": {
-    "vi": "Lịch Google qua MCP chính chủ của Google: xem lịch, tìm chỗ trống, tạo/sửa sự kiện, nhắc hẹn. Đăng nhập Google trong dashboard, chạy được cả trên VPS. Cần tạo OAuth client + ghi danh Developer Preview của Google 1 lần (~10 phút)."
+    "vi": "Lịch Google qua MCP chính chủ của Google: xem lịch, tìm chỗ trống, tạo/sửa sự kiện, nhắc hẹn. Đăng nhập Google trong dashboard, chạy được cả trên VPS. Cần tạo OAuth client + ghi danh Developer Preview của Google 1 lần (~10 phút).",
+    "en": "Google Calendar through Google's official MCP: view your calendar, find available times, create or edit events, and set reminders. Sign in with Google in the dashboard; it also works on a VPS. Requires creating an OAuth client and enrolling in Google's Developer Preview once (about 10 minutes).",
+    "ro": "Google Calendar prin MCP-ul oficial Google: consultă calendarul, găsește intervale libere, creează sau modifică evenimente și setează mementouri. Conectează-te cu Google din tabloul de bord; funcționează și pe un VPS. Necesită crearea unui client OAuth și înscrierea o singură dată în Developer Preview al Google (aproximativ 10 minute)."
    },
    "version": "1.0.1",
    "author": {
@@ -952,10 +1036,14 @@
    "id": "javis.gmail",
    "kind": "connector",
    "name": {
-    "vi": "Gmail"
+    "vi": "Gmail",
+    "en": "Gmail",
+    "ro": "Gmail"
    },
    "description": {
-    "vi": "Gmail qua MCP chính chủ của Google: đọc và tìm thư, soạn NHÁP, gắn nhãn sắp xếp hộp thư. Gửi, trả lời, chuyển tiếp và bỏ thư vào thùng rác chỉ chạy ở mức Toàn quyền. Cần tạo OAuth client của Google 1 lần, khoảng 10 phút."
+    "vi": "Gmail qua MCP chính chủ của Google: đọc và tìm thư, soạn NHÁP, gắn nhãn sắp xếp hộp thư. Gửi, trả lời, chuyển tiếp và bỏ thư vào thùng rác chỉ chạy ở mức Toàn quyền. Cần tạo OAuth client của Google 1 lần, khoảng 10 phút.",
+    "en": "Use Gmail through Google's official MCP to read and search email, compose drafts, and apply labels to organize your inbox. Sending, replying, forwarding, and deleting messages are available only with Full access. Requires creating a Google OAuth client once; setup takes about 10 minutes.",
+    "ro": "Folosește Gmail prin MCP-ul oficial Google pentru a citi și căuta mesaje, a redacta ciorne și a aplica etichete pentru organizarea căsuței poștale. Trimiterea, răspunsul, redirecționarea și ștergerea mesajelor sunt disponibile doar cu acces complet. Necesită crearea unui client OAuth Google o singură dată; configurarea durează aproximativ 10 minute."
    },
    "version": "1.0.2",
    "author": {
@@ -987,10 +1075,14 @@
    "id": "javis.resend",
    "kind": "connector",
    "name": {
-    "vi": "Resend"
+    "vi": "Resend",
+    "en": "Resend",
+    "ro": "Resend"
    },
    "description": {
-    "vi": "Gửi và quản lý email qua MCP chính chủ của Resend: email giao dịch, broadcast, mẫu email, danh bạ và phân khúc, tên miền gửi, thống kê và nhật ký. Chạy trên máy chủ của Resend, chỉ cần dán API key. Mặc định Chỉ đọc."
+    "vi": "Gửi và quản lý email qua MCP chính chủ của Resend: email giao dịch, broadcast, mẫu email, danh bạ và phân khúc, tên miền gửi, thống kê và nhật ký. Chạy trên máy chủ của Resend, chỉ cần dán API key. Mặc định Chỉ đọc.",
+    "en": "Send and manage email through Resend's official MCP: transactional email, broadcasts, email templates, contacts and segments, sending domains, analytics, and logs. Runs on Resend's servers; just paste an API key. Read-only by default.",
+    "ro": "Trimite și gestionează e-mailuri prin MCP-ul oficial Resend: e-mailuri tranzacționale, mesaje în masă, șabloane, contacte și segmente, domenii de trimitere, statistici și jurnale. Rulează pe serverele Resend; trebuie doar să introduci o cheie API. Acces doar pentru citire în mod implicit."
    },
    "version": "1.0.0",
    "author": {
@@ -1022,10 +1114,14 @@
    "id": "javis.slack",
    "kind": "connector",
    "name": {
-    "vi": "Slack"
+    "vi": "Slack",
+    "en": "Slack",
+    "ro": "Slack"
    },
    "description": {
-    "vi": "Tìm kiếm và đọc/gửi tin nhắn Slack, xem kênh và thành viên, quản lý canvas qua MCP chính chủ của Slack. Cần tạo một Slack app trong workspace và được admin duyệt (đây là yêu cầu bắt buộc của Slack)."
+    "vi": "Tìm kiếm và đọc/gửi tin nhắn Slack, xem kênh và thành viên, quản lý canvas qua MCP chính chủ của Slack. Cần tạo một Slack app trong workspace và được admin duyệt (đây là yêu cầu bắt buộc của Slack).",
+    "en": "Search, read, and send Slack messages; view channels and members; and manage canvases through Slack's official MCP. Requires creating a Slack app in your workspace and getting admin approval, as required by Slack.",
+    "ro": "Caută, citește și trimite mesaje Slack; consultă canale și membri; și gestionează canvas-uri prin MCP-ul oficial Slack. Necesită crearea unei aplicații Slack în spațiul tău de lucru și aprobarea unui administrator, conform cerințelor Slack."
    },
    "version": "1.0.0",
    "author": {
@@ -1057,10 +1153,14 @@
    "id": "javis.systeme-io",
    "kind": "connector",
    "name": {
-    "vi": "Systeme.io"
+    "vi": "Systeme.io",
+    "en": "Systeme.io",
+    "ro": "Systeme.io"
    },
    "description": {
-    "vi": "Quản lý liên hệ, tag, trường tuỳ biến, newsletter và phễu từ Systeme.io qua MCP chính chủ. Dán MCP key là xong (key có hạn tối đa 90 ngày, tối đa 2 key mỗi tài khoản)."
+    "vi": "Quản lý liên hệ, tag, trường tuỳ biến, newsletter và phễu từ Systeme.io qua MCP chính chủ. Dán MCP key là xong (key có hạn tối đa 90 ngày, tối đa 2 key mỗi tài khoản).",
+    "en": "Manage contacts, tags, custom fields, newsletters, and funnels in Systeme.io through its official MCP. Just paste an MCP key (valid for up to 90 days; each account can have up to two keys).",
+    "ro": "Gestionează contactele, etichetele, câmpurile personalizate, buletinele informative și pâlniile de vânzare din Systeme.io prin MCP-ul oficial. Trebuie doar să introduci o cheie MCP (valabilă cel mult 90 de zile; fiecare cont poate avea maximum două chei)."
    },
    "version": "1.0.0",
    "author": {
@@ -1092,10 +1192,14 @@
    "id": "javis.lark",
    "kind": "connector",
    "name": {
-    "vi": "Lark"
+    "vi": "Lark",
+    "en": "Lark",
+    "ro": "Lark"
    },
    "description": {
-    "vi": "Nhắn tin, tài liệu (Docs), bảng dữ liệu (Base/Bitable), wiki và danh bạ trong Lark qua MCP chính chủ. Chạy local bằng app của bạn (dán App ID + App Secret). Cần tạo một Lark app và cấp quyền tương ứng."
+    "vi": "Nhắn tin, tài liệu (Docs), bảng dữ liệu (Base/Bitable), wiki và danh bạ trong Lark qua MCP chính chủ. Chạy local bằng app của bạn (dán App ID + App Secret). Cần tạo một Lark app và cấp quyền tương ứng.",
+    "en": "Send messages and work with documents (Docs), data tables (Base/Bitable), wikis and contacts in Lark through its official MCP. Run locally with your app (paste the App ID and App Secret). You need to create a Lark app and grant the required permissions.",
+    "ro": "Trimite mesaje și lucrează cu documente (Docs), tabele de date (Base/Bitable), wiki-uri și contacte în Lark prin MCP-ul oficial. Rulează local cu aplicația ta (introdu App ID și App Secret). Trebuie să creezi o aplicație Lark și să îi acorzi permisiunile necesare."
    },
    "version": "1.0.1",
    "author": {
@@ -1127,10 +1231,14 @@
    "id": "javis.higgsfield",
    "kind": "connector",
    "name": {
-    "vi": "Higgsfield"
+    "vi": "Higgsfield",
+    "en": "Higgsfield",
+    "ro": "Higgsfield"
    },
    "description": {
-    "vi": "Tạo và chỉnh ảnh/video bằng AI của Higgsfield qua MCP chính chủ: sinh ảnh, sinh video, nâng nét (upscale), mở rộng khung hình, xoá nền, cắt nhân vật, điều khiển chuyển động. Đăng nhập Higgsfield 1 chạm - không cần tạo app hay dán key. Lưu ý: mỗi lần tạo/chỉnh tiêu credit Higgsfield của bạn."
+    "vi": "Tạo và chỉnh ảnh/video bằng AI của Higgsfield qua MCP chính chủ: sinh ảnh, sinh video, nâng nét (upscale), mở rộng khung hình, xoá nền, cắt nhân vật, điều khiển chuyển động. Đăng nhập Higgsfield 1 chạm - không cần tạo app hay dán key. Lưu ý: mỗi lần tạo/chỉnh tiêu credit Higgsfield của bạn.",
+    "en": "Create and edit images and videos with Higgsfield AI through its official MCP: generate images and videos, upscale, expand frames, remove backgrounds, cut out subjects and control motion. Sign in to Higgsfield with one tap; no app creation or key pasting required. Note: each generation or edit uses your Higgsfield credits.",
+    "ro": "Creează și editează imagini și videoclipuri cu AI-ul Higgsfield prin MCP-ul oficial: generează imagini și videoclipuri, mărește rezoluția, extinde cadrul, elimină fundalul, decupează subiecte și controlează mișcarea. Conectează-te la Higgsfield dintr-o singură atingere; nu trebuie să creezi o aplicație sau să introduci o cheie. Notă: fiecare generare sau editare consumă creditele tale Higgsfield."
    },
    "version": "1.0.0",
    "author": {
@@ -1163,11 +1271,13 @@
    "kind": "connector",
    "name": {
     "vi": "Google Flow",
-    "en": "Google Flow"
+    "en": "Google Flow",
+    "ro": "Google Flow"
    },
    "description": {
     "vi": "Quản lý dự án video AI trên Google Flow (Veo, Omni): xem credit, liệt kê và tạo, đổi tên, xoá dự án, xem video và ảnh trong dự án, chờ video dựng xong, tải về máy chạy Javis, đưa vào hoặc lấy ra khỏi Thùng rác. Chạy được trên máy chủ. LƯU Ý: Flow chưa có API chính chủ nên phải mượn PHIÊN ĐĂNG NHẬP trình duyệt (cookie Google), và lệnh tạo video vẫn gửi từ trang Flow.",
-    "en": "Manage AI video projects on Google Flow (Veo, Omni): credit balance, list, create, rename and delete projects, see the videos and images in a project, wait for a render, download to the machine running Dexter, move to or out of Trash. Runs on a server. NOTE: Flow has no official API, so this borrows your browser SIGN-IN (Google cookies), and a generation is still submitted from the Flow page."
+    "en": "Manage AI video projects on Google Flow (Veo, Omni): credit balance, list, create, rename and delete projects, see the videos and images in a project, wait for a render, download to the machine running Dexter, move to or out of Trash. Runs on a server. NOTE: Flow has no official API, so this borrows your browser SIGN-IN (Google cookies), and a generation is still submitted from the Flow page.",
+    "ro": "Gestionează proiectele video AI din Google Flow (Veo, Omni): verifică soldul creditelor, listează, creează, redenumește și șterge proiecte, consultă videoclipurile și imaginile dintr-un proiect, așteaptă finalizarea randării, descarcă pe mașina pe care rulează Dexter și mută elemente în Coș sau le restaurează. Rulează pe un server. NOTĂ: Flow nu are API oficial, așa că folosește sesiunea ta de conectare din browser (cookie-uri Google), iar generarea este trimisă în continuare din pagina Flow."
    },
    "version": "1.0.0",
    "author": {
@@ -1199,10 +1309,14 @@
    "id": "javis.capcut",
    "kind": "connector",
    "name": {
-    "vi": "CapCut"
+    "vi": "CapCut",
+    "en": "CapCut",
+    "ro": "CapCut"
    },
    "description": {
-    "vi": "Tạo ảnh và video bằng AI của CapCut từ mô tả chữ, tìm template CapCut theo ý tưởng, qua MCP chính chủ của CapCut. Đăng nhập CapCut 1 chạm - không cần tạo app hay dán key. Lưu ý: mỗi lần tạo tiêu credit CapCut của bạn, CapCut không phục vụ mạng đặt ở Mỹ, và chưa hỗ trợ tải file từ máy lên để dựng."
+    "vi": "Tạo ảnh và video bằng AI của CapCut từ mô tả chữ, tìm template CapCut theo ý tưởng, qua MCP chính chủ của CapCut. Đăng nhập CapCut 1 chạm - không cần tạo app hay dán key. Lưu ý: mỗi lần tạo tiêu credit CapCut của bạn, CapCut không phục vụ mạng đặt ở Mỹ, và chưa hỗ trợ tải file từ máy lên để dựng.",
+    "en": "Create AI images and videos in CapCut from text prompts, find CapCut templates by idea, through CapCut's official MCP. Sign in to CapCut with one tap; no app creation or key pasting required. Note: each generation uses your CapCut credits. CapCut does not serve networks located in the US, and uploading files from your machine for editing is not supported yet.",
+    "ro": "Creează imagini și videoclipuri cu AI în CapCut, pornind de la descrieri text, și găsește șabloane CapCut după idee, prin MCP-ul oficial CapCut. Conectează-te la CapCut dintr-o singură atingere; nu trebuie să creezi o aplicație sau să introduci o cheie. Notă: fiecare generare consumă creditele tale CapCut. CapCut nu deservește rețele din SUA, iar încărcarea fișierelor de pe calculator pentru editare nu este încă acceptată."
    },
    "version": "1.0.0",
    "author": {
@@ -1235,11 +1349,13 @@
    "kind": "connector",
    "name": {
     "vi": "Topview",
-    "en": "Topview"
+    "en": "Topview",
+    "ro": "Topview"
    },
    "description": {
     "vi": "Trợ lý marketing AI của Topview qua MCP chính chủ: tra dữ liệu thị trường Amazon, Shopee, TikTok Shop và kho KOL YouTube, rồi tạo ảnh, video, video avatar nói, ảnh người mẫu cầm sản phẩm, giọng đọc và nhạc bằng Seedance, Kling, Veo, Nano Banana, GPT Image. Đăng nhập Topview 1 chạm - không cần tạo app hay dán key. Lưu ý: mỗi lần tạo tiêu credit Topview của bạn, và gói Unlimited của Topview không dùng được với MCP.",
-    "en": "Topview's AI marketing agent through its official MCP: look up market data from Amazon, Shopee, TikTok Shop and a YouTube creator pool, then generate images, videos, talking avatar videos, product model shots, voiceovers and music with Seedance, Kling, Veo, Nano Banana and GPT Image. One-tap Topview sign-in, no app to create and no key to paste. Note: every generation spends your Topview credits, and Topview's Unlimited plan does not work with MCP."
+    "en": "Topview's AI marketing agent through its official MCP: look up market data from Amazon, Shopee, TikTok Shop and a YouTube creator pool, then generate images, videos, talking avatar videos, product model shots, voiceovers and music with Seedance, Kling, Veo, Nano Banana and GPT Image. One-tap Topview sign-in, no app to create and no key to paste. Note: every generation spends your Topview credits, and Topview's Unlimited plan does not work with MCP.",
+    "ro": "Agentul de marketing AI Topview, prin MCP-ul oficial: caută date de piață de pe Amazon, Shopee și TikTok Shop, precum și în baza de creatori YouTube, apoi generează imagini, videoclipuri, videoclipuri cu avataruri vorbitoare, imagini cu modele care prezintă produse, voci și muzică folosind Seedance, Kling, Veo, Nano Banana și GPT Image. Conectare la Topview dintr-o singură atingere, fără să creezi o aplicație sau să introduci o cheie. Notă: fiecare generare consumă creditele tale Topview, iar planul Unlimited de la Topview nu funcționează cu MCP."
    },
    "version": "1.0.0",
    "author": {
@@ -1271,10 +1387,14 @@
    "id": "javis.mineflow",
    "kind": "connector",
    "name": {
-    "vi": "Mineflow"
+    "vi": "Mineflow",
+    "en": "Mineflow",
+    "ro": "Mineflow"
    },
    "description": {
-    "vi": "Nền tảng dữ liệu khách hàng (CDP) & tự động hóa marketing all-in-one trên Zalo, qua MCP chính chủ của Mineflow. Để AI xem và dựng landing page, mini app, biểu mẫu, bảng dữ liệu khách hàng và workflow tự động hóa trên Zalo. Đăng nhập Mineflow 1 chạm - không cần dán key. Ưu đãi riêng cho người dùng Javis: tặng 3 tháng gói Pro và các gói setup Zalo OA, ZNS, Mini App - xem hướng dẫn."
+    "vi": "Nền tảng dữ liệu khách hàng (CDP) & tự động hóa marketing all-in-one trên Zalo, qua MCP chính chủ của Mineflow. Để AI xem và dựng landing page, mini app, biểu mẫu, bảng dữ liệu khách hàng và workflow tự động hóa trên Zalo. Đăng nhập Mineflow 1 chạm - không cần dán key. Ưu đãi riêng cho người dùng Javis: tặng 3 tháng gói Pro và các gói setup Zalo OA, ZNS, Mini App - xem hướng dẫn.",
+    "en": "Mineflow's all-in-one customer data platform (CDP) and marketing automation for Zalo, through its official MCP. Let AI view and build landing pages, mini apps, forms, customer data tables and automated workflows on Zalo. Sign in to Mineflow with one tap; no key pasting required. Exclusive offer for Dexter users: three months of the Pro plan and setup packages for Zalo OA, ZNS and Mini App. See the guide.",
+    "ro": "Platformă completă de date despre clienți (CDP) și automatizare de marketing pentru Zalo, prin MCP-ul oficial Mineflow. Permite-i AI-ului să consulte și să creeze pagini de prezentare, miniaplicații, formulare, tabele cu date despre clienți și fluxuri de lucru automatizate în Zalo. Conectează-te la Mineflow dintr-o singură atingere; nu trebuie să introduci o cheie. Ofertă exclusivă pentru utilizatorii Dexter: trei luni de abonament Pro și pachete de configurare pentru Zalo OA, ZNS și Mini App. Consultă ghidul."
    },
    "version": "1.0.1",
    "author": {
@@ -1307,11 +1427,13 @@
    "kind": "connector",
    "name": {
     "vi": "TikTok",
-    "en": "TikTok"
+    "en": "TikTok",
+    "ro": "TikTok"
    },
    "description": {
     "vi": "Quản lý kênh TikTok của bạn qua MCP chính chủ của TikTok: xem số liệu tài khoản và từng video, đọc và trả lời bình luận, theo dõi bài nhắc tới thương hiệu, tìm từ khoá, hashtag và nhạc đang thịnh hành để lên ý tưởng nội dung. Đăng nhập TikTok 1 chạm - không cần tạo app hay dán key. Chưa đăng được video hay ảnh qua kết nối này.",
-    "en": "Run your TikTok account through TikTok's official Social MCP: account and per-video analytics, read and reply to comments, track posts that mention your brand, and find trending keywords, hashtags and music for content ideas. One-tap TikTok sign-in, no app to create and no key to paste. Publishing videos or photos is not available through this connection yet."
+    "en": "Run your TikTok account through TikTok's official Social MCP: account and per-video analytics, read and reply to comments, track posts that mention your brand, and find trending keywords, hashtags and music for content ideas. One-tap TikTok sign-in, no app to create and no key to paste. Publishing videos or photos is not available through this connection yet.",
+    "ro": "Gestionează-ți contul TikTok prin Social MCP-ul oficial TikTok: consultă statisticile contului și ale fiecărui videoclip, citește comentarii și răspunde la ele, urmărește postările care îți menționează marca și găsește cuvinte-cheie, hashtaguri și muzică în tendințe pentru idei de conținut. Conectare la TikTok dintr-o singură atingere, fără să creezi o aplicație sau să introduci o cheie. Deocamdată, această conexiune nu permite publicarea videoclipurilor sau fotografiilor."
    },
    "version": "1.0.0",
    "author": {
@@ -1343,10 +1465,14 @@
    "id": "javis.x-twitter",
    "kind": "connector",
    "name": {
-    "vi": "X (Twitter)"
+    "vi": "X (Twitter)",
+    "en": "X (Twitter)",
+    "ro": "X (Twitter)"
    },
    "description": {
-    "vi": "Tìm kiếm và đọc bài đăng, xem hồ sơ và số liệu công khai trên X (Twitter) qua MCP chính chủ của X. Dán Bearer Token (App-only) từ X Developer Portal - dùng để đọc/tìm; đăng bài cần OAuth người dùng (sẽ bổ sung nếu cần)."
+    "vi": "Tìm kiếm và đọc bài đăng, xem hồ sơ và số liệu công khai trên X (Twitter) qua MCP chính chủ của X. Dán Bearer Token (App-only) từ X Developer Portal - dùng để đọc/tìm; đăng bài cần OAuth người dùng (sẽ bổ sung nếu cần).",
+    "en": "Search and read posts, and view public profiles and metrics on X (Twitter) through X's official MCP. Paste a Bearer Token (App-only) from the X Developer Portal; it supports reading and searching. Posting requires user OAuth (to be added if needed).",
+    "ro": "Caută și citește postări, apoi consultă profiluri publice și statistici pe X (Twitter), prin MCP-ul oficial X. Introdu un Bearer Token (doar pentru aplicație) din X Developer Portal; acesta permite citirea și căutarea. Pentru publicare este necesar OAuth pentru utilizator (se va adăuga dacă este nevoie)."
    },
    "version": "1.0.0",
    "author": {
@@ -1379,11 +1505,13 @@
    "kind": "connector",
    "name": {
     "vi": "Zernio: Đăng bài và nhắn tin đa kênh",
-    "en": "Zernio: Multi-channel posting and messaging"
+    "en": "Zernio: Multi-channel posting and messaging",
+    "ro": "Zernio: publicare și mesagerie pe mai multe canale"
    },
    "description": {
     "vi": "Đăng bài khắp mạng xã hội qua MCP chính chủ của Zernio, và đưa tin nhắn TikTok, WeChat, LINE, X... của các tài khoản đã nối trong Zernio vào Hộp thư của Javis để bot trả lời khách, không cần tên miền. Xem số liệu, giờ đăng tốt nhất, trả lời bình luận. Đăng ký miễn phí qua link của Javis, dán API key là xong.",
-    "en": "Post across social networks through Zernio's official MCP, and bring the TikTok, WeChat, LINE, X... messages of the accounts connected in Zernio into the Dexter inbox so a bot answers customers, no domain needed. See analytics and best times to post, reply to comments. Sign up free through Dexter's link and paste an API key."
+    "en": "Post across social networks through Zernio's official MCP, and bring the TikTok, WeChat, LINE, X... messages of the accounts connected in Zernio into the Dexter inbox so a bot answers customers, no domain needed. See analytics and best times to post, reply to comments. Sign up free through Dexter's link and paste an API key.",
+    "ro": "Publică pe rețele sociale prin MCP-ul oficial Zernio și adu în căsuța de mesaje Dexter mesajele de pe TikTok, WeChat, LINE, X... primite de conturile conectate în Zernio, pentru ca un bot să răspundă clienților, fără să fie nevoie de un domeniu. Consultă statisticile și orele potrivite pentru publicare și răspunde la comentarii. Creează gratuit un cont prin linkul Dexter și introdu o cheie API."
    },
    "version": "1.2.1",
    "author": {
@@ -1421,10 +1549,14 @@
    "id": "javis.google-keep",
    "kind": "connector",
    "name": {
-    "vi": "Google Keep"
+    "vi": "Google Keep",
+    "en": "Google Keep",
+    "ro": "Google Keep"
    },
    "description": {
-    "vi": "Đọc và sửa ghi chú Google Keep: tìm note, tạo note và danh sách việc, gắn nhãn, ghim, lưu trữ. LƯU Ý: Keep không có API chính chủ nên phải dùng master token có TOÀN QUYỀN tài khoản Google, không phải OAuth giới hạn phạm vi như Gmail hay Lịch. Javis chỉ thao tác được ghi chú, nhưng token thì mở cả tài khoản nếu bị lộ."
+    "vi": "Đọc và sửa ghi chú Google Keep: tìm note, tạo note và danh sách việc, gắn nhãn, ghim, lưu trữ. LƯU Ý: Keep không có API chính chủ nên phải dùng master token có TOÀN QUYỀN tài khoản Google, không phải OAuth giới hạn phạm vi như Gmail hay Lịch. Javis chỉ thao tác được ghi chú, nhưng token thì mở cả tài khoản nếu bị lộ.",
+    "en": "Read and edit Google Keep notes: find notes, create notes and task lists, label, pin and archive them. NOTE: Keep has no official API, so it requires a master token with FULL ACCESS to your Google account, not scope-limited OAuth like Gmail or Calendar. Dexter can only work with notes, but the token unlocks the whole account if exposed.",
+    "ro": "Citește și editează notițe Google Keep: caută notițe, creează notițe și liste de sarcini, adaugă etichete, fixează și arhivează elemente. NOTĂ: Keep nu are API oficial, așa că este necesar un token principal cu ACCES COMPLET la contul Google, nu OAuth cu acces limitat, ca în cazul Gmail sau Calendar. Dexter poate lucra doar cu notițele, dar dacă tokenul este expus, acesta oferă acces la întregul cont."
    },
    "version": "1.0.4",
    "author": {
@@ -1456,10 +1588,14 @@
    "id": "javis.notebooklm",
    "kind": "connector",
    "name": {
-    "vi": "Google NotebookLM"
+    "vi": "Google NotebookLM",
+    "en": "Google NotebookLM",
+    "ro": "Google NotebookLM"
    },
    "description": {
-    "vi": "Đọc và thao tác notebook trên Google NotebookLM: liệt kê notebook, đọc nguồn, hỏi đáp ngay trong notebook, thêm nguồn, lưu ghi chú, tạo tóm tắt/audio ở Studio. LƯU Ý: NotebookLM chưa có API chính chủ nên phải mượn PHIÊN ĐĂNG NHẬP trình duyệt (cookie Google), không phải OAuth giới hạn phạm vi như Gmail hay Lịch."
+    "vi": "Đọc và thao tác notebook trên Google NotebookLM: liệt kê notebook, đọc nguồn, hỏi đáp ngay trong notebook, thêm nguồn, lưu ghi chú, tạo tóm tắt/audio ở Studio. LƯU Ý: NotebookLM chưa có API chính chủ nên phải mượn PHIÊN ĐĂNG NHẬP trình duyệt (cookie Google), không phải OAuth giới hạn phạm vi như Gmail hay Lịch.",
+    "en": "Read and work with notebooks in Google NotebookLM: list notebooks, read sources, ask questions within a notebook, add sources, save notes, and create summaries or audio in Studio. NOTE: NotebookLM has no official API, so this borrows your browser SIGN-IN (Google cookies), not scope-limited OAuth like Gmail or Calendar.",
+    "ro": "Citește și folosește notebookuri în Google NotebookLM: listează notebookurile, citește sursele, pune întrebări în cadrul unui notebook, adaugă surse, salvează notițe și creează rezumate sau materiale audio în Studio. NOTĂ: NotebookLM nu are API oficial, așa că folosește sesiunea ta de conectare din browser (cookie-uri Google), nu OAuth cu acces limitat, ca în cazul Gmail sau Calendar."
    },
    "version": "1.0.3",
    "author": {
@@ -1491,10 +1627,14 @@
    "id": "javis.n8n",
    "kind": "connector",
    "name": {
-    "vi": "n8n"
+    "vi": "n8n",
+    "en": "n8n",
+    "ro": "n8n"
    },
    "description": {
-    "vi": "Điều khiển n8n của bạn: tìm và đọc workflow, xem lịch sử chạy, tạo và sửa workflow, chạy workflow - qua MCP chính chủ của n8n. Cần địa chỉ n8n của bạn + MCP Access Token."
+    "vi": "Điều khiển n8n của bạn: tìm và đọc workflow, xem lịch sử chạy, tạo và sửa workflow, chạy workflow - qua MCP chính chủ của n8n. Cần địa chỉ n8n của bạn + MCP Access Token.",
+    "en": "Control your n8n: find and read workflows, view run history, create and edit workflows, and run them through n8n's official MCP. Requires your n8n address and an MCP Access Token.",
+    "ro": "Controlează instanța ta n8n: caută și citește fluxuri de lucru, consultă istoricul execuțiilor, creează și editează fluxuri de lucru și rulează-le prin MCP-ul oficial n8n. Ai nevoie de adresa instanței n8n și de un MCP Access Token."
    },
    "version": "1.0.2",
    "author": {
@@ -1526,10 +1666,14 @@
    "id": "javis.hostinger",
    "kind": "connector",
    "name": {
-    "vi": "Hostinger"
+    "vi": "Hostinger",
+    "en": "Hostinger",
+    "ro": "Hostinger"
    },
    "description": {
-    "vi": "Quản lý hosting Hostinger ngay trong chat: xem tên miền và ngày hết hạn, sửa bản ghi DNS, xem website và WordPress, VPS, hộp thư, hoá đơn và gói đang chạy. MCP chính chủ của Hostinger, dán API token là xong."
+    "vi": "Quản lý hosting Hostinger ngay trong chat: xem tên miền và ngày hết hạn, sửa bản ghi DNS, xem website và WordPress, VPS, hộp thư, hoá đơn và gói đang chạy. MCP chính chủ của Hostinger, dán API token là xong.",
+    "en": "Manage Hostinger hosting right in chat: view domains and expiry dates, edit DNS records, and view websites and WordPress, VPS, mailboxes, invoices and active plans. Hostinger's official MCP; just paste an API token.",
+    "ro": "Gestionează găzduirea Hostinger direct în chat: consultă domeniile și datele de expirare, editează înregistrările DNS și verifică site-urile și WordPress, VPS-urile, căsuțele de e-mail, facturile și abonamentele active. MCP-ul oficial Hostinger; trebuie doar să introduci un token API."
    },
    "version": "1.0.3",
    "author": {
@@ -1562,11 +1706,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Sáng tạo & thiết kế",
-    "en": "Hermes: Creative & design"
+    "en": "Hermes: Creative & design",
+    "ro": "Hermes: creație și design"
    },
    "description": {
     "vi": "10 skill sáng tạo của Hermes Agent (Nous Research): sơ đồ kiến trúc SVG, infographic, HTML artifact, video Manim, sketch p5.js, 54 design system thật, viết lời nhạc Suno, và bộ lọc bỏ giọng văn AI.",
-    "en": "10 creative skills from Hermes Agent: SVG architecture diagrams, infographics, HTML artifacts, Manim videos, p5.js sketches, 54 real design systems, Suno song prompts, and an AI-slop remover."
+    "en": "10 creative skills from Hermes Agent: SVG architecture diagrams, infographics, HTML artifacts, Manim videos, p5.js sketches, 54 real design systems, Suno song prompts, and an AI-slop remover.",
+    "ro": "10 aptitudini creative de la Hermes Agent: diagrame de arhitectură SVG, infografice, materiale HTML, videoclipuri Manim, schițe p5.js, 54 de sisteme de design reale, prompturi pentru melodii Suno și un instrument care elimină formulările tipice textelor generate de AI."
    },
    "version": "1.0.0",
    "author": {
@@ -1610,11 +1756,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Tài liệu văn phòng",
-    "en": "Hermes: Office documents"
+    "en": "Hermes: Office documents",
+    "ro": "Hermes: documente de birou"
    },
    "description": {
     "vi": "6 skill xử lý tài liệu của Hermes Agent: Word .docx, Excel .xlsx, PowerPoint .pptx, PDF (tạo/ghép/OCR/điền form), và hai skill bóc việc cần làm kèm trích dẫn từ tài liệu hoặc biên bản họp.",
-    "en": "6 document skills from Hermes Agent: Word .docx, Excel .xlsx, PowerPoint .pptx, PDF (create, merge, OCR, fill), plus two skills that extract cited action items from documents and meeting notes."
+    "en": "6 document skills from Hermes Agent: Word .docx, Excel .xlsx, PowerPoint .pptx, PDF (create, merge, OCR, fill), plus two skills that extract cited action items from documents and meeting notes.",
+    "ro": "6 aptitudini pentru documente de la Hermes Agent: Word .docx, Excel .xlsx, PowerPoint .pptx și PDF (creare, îmbinare, OCR, completare), plus două aptitudini care extrag din documente și notițe de ședință acțiuni cu citate ca referință."
    },
    "version": "1.0.0",
    "author": {
@@ -1654,11 +1802,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Năng suất & công cụ",
-    "en": "Hermes: Productivity tools"
+    "en": "Hermes: Productivity tools",
+    "ro": "Hermes: Instrumente de productivitate"
    },
    "description": {
     "vi": "8 skill năng suất của Hermes Agent: Airtable, Box, Notion, Obsidian, Google Workspace, Microsoft Teams, bản đồ OpenStreetMap, và quy trình tổng kết tuần.",
-    "en": "8 productivity skills from Hermes Agent: Airtable, Box, Notion, Obsidian, Google Workspace, Microsoft Teams, OpenStreetMap routing, and a weekly review routine."
+    "en": "8 productivity skills from Hermes Agent: Airtable, Box, Notion, Obsidian, Google Workspace, Microsoft Teams, OpenStreetMap routing, and a weekly review routine.",
+    "ro": "8 competențe de productivitate de la Hermes Agent: Airtable, Box, Notion, Obsidian, Google Workspace, Microsoft Teams, navigare cu OpenStreetMap și o rutină de evaluare săptămânală."
    },
    "version": "1.0.0",
    "author": {
@@ -1700,11 +1850,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Nghiên cứu & theo dõi",
-    "en": "Hermes: Research & monitoring"
+    "en": "Hermes: Research & monitoring",
+    "ro": "Hermes: Cercetare și monitorizare"
    },
    "description": {
     "vi": "5 skill nghiên cứu của Hermes Agent: tìm bài arXiv, theo dõi tin đối thủ, canh giá sản phẩm/vé máy bay, dựng wiki kiến thức kiểu Karpathy, và ép mọi câu trả lời phải có nguồn kiểm chứng được.",
-    "en": "5 research skills from Hermes Agent: arXiv search, competitor news monitoring, price watching, a Karpathy-style LLM wiki, and grounding every answer in verifiable citations."
+    "en": "5 research skills from Hermes Agent: arXiv search, competitor news monitoring, price watching, a Karpathy-style LLM wiki, and grounding every answer in verifiable citations.",
+    "ro": "5 competențe de cercetare de la Hermes Agent: căutare pe arXiv, monitorizarea știrilor despre concurenți, urmărirea prețurilor, un wiki pentru LLM în stilul Karpathy și fundamentarea fiecărui răspuns pe citări verificabile."
    },
    "version": "1.0.0",
    "author": {
@@ -1743,11 +1895,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Quy trình lập trình",
-    "en": "Hermes: Dev workflow"
+    "en": "Hermes: Dev workflow",
+    "ro": "Hermes: Flux de lucru pentru dezvoltare"
    },
    "description": {
     "vi": "8 skill quy trình code của Hermes Agent: GitHub qua gh CLI, TDD RED-GREEN-REFACTOR, gỡ lỗi 4 pha tìm gốc rễ, review trước khi commit, dọn code, spike thử ý tưởng, đo quy mô codebase, và điều phối Kanban.",
-    "en": "8 engineering-workflow skills from Hermes Agent: GitHub via gh CLI, RED-GREEN-REFACTOR TDD, 4-phase root-cause debugging, pre-commit review, code cleanup, spikes, codebase sizing, and Kanban handoffs."
+    "en": "8 engineering-workflow skills from Hermes Agent: GitHub via gh CLI, RED-GREEN-REFACTOR TDD, 4-phase root-cause debugging, pre-commit review, code cleanup, spikes, codebase sizing, and Kanban handoffs.",
+    "ro": "8 competențe pentru fluxul de lucru tehnic de la Hermes Agent: GitHub prin gh CLI, TDD RED-GREEN-REFACTOR, depanare în 4 etape pentru găsirea cauzei principale, revizuire înainte de commit, curățarea codului, experimente tehnice, evaluarea dimensiunii bazei de cod și predări Kanban."
    },
    "version": "1.0.0",
    "author": {
@@ -1789,11 +1943,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Gỡ lỗi & kiểm thử",
-    "en": "Hermes: Debugging & QA"
+    "en": "Hermes: Debugging & QA",
+    "ro": "Hermes: Depanare și asigurarea calității"
    },
    "description": {
     "vi": "3 skill gỡ lỗi của Hermes Agent: debug Node.js qua --inspect và Chrome DevTools Protocol, debug Python bằng pdb + debugpy (DAP), và kiểm thử khám phá web app để tìm bug kèm bằng chứng.",
-    "en": "3 debugging skills from Hermes Agent: Node.js via --inspect and the Chrome DevTools Protocol, Python via pdb + debugpy (DAP), and exploratory QA of web apps with evidence-backed bug reports."
+    "en": "3 debugging skills from Hermes Agent: Node.js via --inspect and the Chrome DevTools Protocol, Python via pdb + debugpy (DAP), and exploratory QA of web apps with evidence-backed bug reports.",
+    "ro": "3 competențe de depanare de la Hermes Agent: Node.js prin --inspect și Chrome DevTools Protocol, Python prin pdb + debugpy (DAP) și testare exploratorie a aplicațiilor web, cu rapoarte de erori susținute de dovezi."
    },
    "version": "1.0.0",
    "author": {
@@ -1830,11 +1986,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Âm thanh & video",
-    "en": "Hermes: Audio & video"
+    "en": "Hermes: Audio & video",
+    "ro": "Hermes: Audio și video"
    },
    "description": {
     "vi": "3 skill media của Hermes Agent: lấy transcript YouTube rồi viết tóm tắt/thread/blog, tìm và tải GIF từ Tenor, và phân tích phổ âm thanh (mel, chroma, MFCC).",
-    "en": "3 media skills from Hermes Agent: turn YouTube transcripts into summaries, threads and blogs; search and download GIFs from Tenor; and analyse audio spectrograms (mel, chroma, MFCC)."
+    "en": "3 media skills from Hermes Agent: turn YouTube transcripts into summaries, threads and blogs; search and download GIFs from Tenor; and analyse audio spectrograms (mel, chroma, MFCC).",
+    "ro": "3 competențe media de la Hermes Agent: transformarea transcrierilor YouTube în rezumate, fire de discuție și articole de blog; căutarea și descărcarea de GIF-uri de pe Tenor; și analiza spectrogramelor audio (mel, chroma, MFCC)."
    },
    "version": "1.0.0",
    "author": {
@@ -1871,11 +2029,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Apple (chỉ macOS)",
-    "en": "Hermes: Apple (macOS only)"
+    "en": "Hermes: Apple (macOS only)",
+    "ro": "Hermes: Apple (doar pentru macOS)"
    },
    "description": {
     "vi": "4 skill Apple của Hermes Agent: Notes, Reminders, Find My và iMessage/SMS. CHỈ CHẠY TRÊN macOS - mỗi skill cần một CLI riêng cài sẵn trên máy (memo, remindctl, imsg).",
-    "en": "4 Apple skills from Hermes Agent: Notes, Reminders, Find My and iMessage/SMS. macOS ONLY - each one needs its own CLI installed on the machine (memo, remindctl, imsg)."
+    "en": "4 Apple skills from Hermes Agent: Notes, Reminders, Find My and iMessage/SMS. macOS ONLY - each one needs its own CLI installed on the machine (memo, remindctl, imsg).",
+    "ro": "4 competențe Apple de la Hermes Agent: Notes, Reminders, Find My și iMessage/SMS. DOAR PENTRU macOS — fiecare necesită instalarea propriului CLI pe computer (memo, remindctl, imsg)."
    },
    "version": "1.0.0",
    "author": {
@@ -1913,11 +2073,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Điều phối agent AI",
-    "en": "Hermes: AI agent orchestration"
+    "en": "Hermes: AI agent orchestration",
+    "ro": "Hermes: Coordonarea agenților AI"
    },
    "description": {
     "vi": "7 skill của Hermes Agent về giao việc cho agent khác: Claude Code, OpenAI Codex, OpenCode, computer use, cùng ba skill về chính Hermes Agent (cấu hình, viết skill, soi DOM desktop).",
-    "en": "7 Hermes Agent skills for delegating to other agents: Claude Code, OpenAI Codex, OpenCode, computer use, plus three about Hermes Agent itself (config, skill authoring, desktop DOM inspection)."
+    "en": "7 Hermes Agent skills for delegating to other agents: Claude Code, OpenAI Codex, OpenCode, computer use, plus three about Hermes Agent itself (config, skill authoring, desktop DOM inspection).",
+    "ro": "7 competențe Hermes Agent pentru delegarea sarcinilor către alți agenți: Claude Code, OpenAI Codex, OpenCode, controlul computerului și încă trei despre Hermes Agent (configurare, crearea competențelor și inspectarea DOM-ului desktopului)."
    },
    "version": "1.0.0",
    "author": {
@@ -1958,11 +2120,13 @@
    "kind": "skill",
    "name": {
     "vi": "Hermes: Hộp thư & web",
-    "en": "Hermes: Inbox & web"
+    "en": "Hermes: Inbox & web",
+    "ro": "Hermes: Mesaje primite și web"
    },
    "description": {
     "vi": "4 skill hộp thư và web của Hermes Agent: phân loại inbox rồi soạn thư nháp an toàn, đọc/gửi mail IMAP-SMTP bằng Himalaya CLI, dùng X/Twitter qua xurl, và cứu trang bị chặn 403/429/paywall/WAF.",
-    "en": "4 inbox and web skills from Hermes Agent: triage an inbox and draft replies safely, IMAP/SMTP mail via the Himalaya CLI, X/Twitter via xurl, and recovering pages blocked by 403/429, paywalls or WAFs."
+    "en": "4 inbox and web skills from Hermes Agent: triage an inbox and draft replies safely, IMAP/SMTP mail via the Himalaya CLI, X/Twitter via xurl, and recovering pages blocked by 403/429, paywalls or WAFs.",
+    "ro": "4 competențe pentru mesaje primite și web de la Hermes Agent: trierea mesajelor și redactarea în siguranță a răspunsurilor, e-mail prin IMAP/SMTP cu Himalaya CLI, X/Twitter prin xurl și accesarea paginilor blocate de 403/429, sisteme paywall sau WAF."
    },
    "version": "1.0.0",
    "author": {
@@ -2000,11 +2164,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude: Viết plugin",
-    "en": "Claude: Plugin development"
+    "en": "Claude: Plugin development",
+    "ro": "Claude: Dezvoltarea pluginurilor"
    },
    "description": {
     "vi": "7 skill chính chủ Anthropic để viết plugin cho Claude Code: cấu trúc plugin, slash command, subagent, hook, tích hợp MCP, cài đặt người dùng chỉnh được, và cách viết SKILL.md.",
-    "en": "Anthropic's 7 official skills for building Claude Code plugins: plugin structure, slash commands, subagents, hooks, MCP integration, user-configurable settings, and writing SKILL.md files."
+    "en": "Anthropic's 7 official skills for building Claude Code plugins: plugin structure, slash commands, subagents, hooks, MCP integration, user-configurable settings, and writing SKILL.md files.",
+    "ro": "Cele 7 competențe oficiale Anthropic pentru crearea pluginurilor Claude Code: structura pluginului, comenzi slash, subagenți, hook-uri, integrare MCP, setări configurabile de utilizator și redactarea fișierelor SKILL.md."
    },
    "version": "1.0.0",
    "author": {
@@ -2045,11 +2211,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude: Viết MCP server",
-    "en": "Claude: MCP server development"
+    "en": "Claude: MCP server development",
+    "ro": "Claude: Dezvoltarea serverelor MCP"
    },
    "description": {
     "vi": "3 skill chính chủ Anthropic để dựng MCP server: bọc một API thành server (tool, resource, transport, test), thêm widget giao diện tương tác (MCP app), và đóng gói thành .mcpb cài một chạm.",
-    "en": "Anthropic's 3 official skills for MCP servers: wrap an API into a server (tools, resources, transports, testing), add interactive UI widgets (MCP apps), and package it as a one-click .mcpb bundle."
+    "en": "Anthropic's 3 official skills for MCP servers: wrap an API into a server (tools, resources, transports, testing), add interactive UI widgets (MCP apps), and package it as a one-click .mcpb bundle.",
+    "ro": "Cele 3 competențe oficiale Anthropic pentru servere MCP: transformarea unui API într-un server (instrumente, resurse, transporturi, testare), adăugarea de elemente interactive de interfață (aplicații MCP) și împachetarea într-un pachet .mcpb instalabil cu un singur clic."
    },
    "version": "1.0.0",
    "author": {
@@ -2086,11 +2254,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude: Thiết lập & bảo mật",
-    "en": "Claude: Setup & security"
+    "en": "Claude: Setup & security",
+    "ro": "Claude: Configurare și securitate"
    },
    "description": {
     "vi": "5 skill chính chủ Anthropic để chỉnh chính Claude Code: tạo và đo hiệu quả skill, gợi ý tự động hoá cho một codebase, soát lại CLAUDE.md, viết luật hookify, và quét bảo mật repo hoặc nhánh.",
-    "en": "Anthropic's 5 official skills for tuning Claude Code itself: create and benchmark skills, recommend automations for a codebase, audit CLAUDE.md, write hookify rules, and run security scans."
+    "en": "Anthropic's 5 official skills for tuning Claude Code itself: create and benchmark skills, recommend automations for a codebase, audit CLAUDE.md, write hookify rules, and run security scans.",
+    "ro": "Cele 5 competențe oficiale Anthropic pentru configurarea Claude Code: crearea și evaluarea competențelor, recomandarea automatizărilor pentru o bază de cod, auditarea CLAUDE.md, scrierea regulilor hookify și scanarea de securitate."
    },
    "version": "1.0.0",
    "author": {
@@ -2129,11 +2299,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude: Giao diện & báo cáo",
-    "en": "Claude: UI & reports"
+    "en": "Claude: UI & reports",
+    "ro": "Claude: Interfață și rapoarte"
    },
    "description": {
     "vi": "5 skill chính chủ Anthropic về thứ nhìn được: định hướng thiết kế UI, playground HTML tương tác, trang trạng thái dự án nhiều tab, báo cáo phiên làm việc, và bản tổng kết mức dùng Claude Code.",
-    "en": "Anthropic's 5 official skills for visible output: deliberate UI design direction, interactive HTML playgrounds, tabbed project status pages, session usage reports, and Claude Code usage receipts."
+    "en": "Anthropic's 5 official skills for visible output: deliberate UI design direction, interactive HTML playgrounds, tabbed project status pages, session usage reports, and Claude Code usage receipts.",
+    "ro": "Cele 5 competențe oficiale Anthropic pentru conținut vizibil: definirea direcției de design a interfeței, medii HTML interactive, pagini cu file pentru starea proiectelor, rapoarte de utilizare a sesiunilor și rapoarte de utilizare Claude Code."
    },
    "version": "1.0.0",
    "author": {
@@ -2172,11 +2344,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude: Kênh chat (Discord/Telegram/iMessage)",
-    "en": "Claude: Chat channels (Discord/Telegram/iMessage)"
+    "en": "Claude: Chat channels (Discord/Telegram/iMessage)",
+    "ro": "Claude: Canale de chat (Discord/Telegram/iMessage)"
    },
    "description": {
     "vi": "6 skill từ plugin đối tác trong kho Anthropic: thiết lập và quản lý quyền truy cập cho ba kênh chat Discord, Telegram, iMessage - duyệt ghép cặp, sửa allowlist, đặt chính sách DM/nhóm.",
-    "en": "6 skills from partner plugins in Anthropic's directory: set up and manage access for the Discord, Telegram and iMessage channels - approve pairings, edit allowlists, set DM/group policy."
+    "en": "6 skills from partner plugins in Anthropic's directory: set up and manage access for the Discord, Telegram and iMessage channels - approve pairings, edit allowlists, set DM/group policy.",
+    "ro": "6 competențe din pluginuri partenere din directorul Anthropic: configurarea și gestionarea accesului la canalele Discord, Telegram și iMessage — aprobarea asocierilor, editarea listelor de permisiuni și stabilirea regulilor pentru mesaje directe și grupuri."
    },
    "version": "1.0.0",
    "author": {
@@ -2216,11 +2390,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude: Toán olympiad & phần cứng M5",
-    "en": "Claude: Math olympiad & M5 hardware"
+    "en": "Claude: Math olympiad & M5 hardware",
+    "ro": "Claude: Olimpiade de matematică și hardware M5"
    },
    "description": {
     "vi": "3 skill chính chủ Anthropic: giải toán olympiad (IMO, Putnam, USAMO) có bộ phản biện riêng và mức tin cậy hiệu chỉnh, cùng hai skill nạp firmware và lập trình MicroPython cho thiết bị M5Stack ESP32.",
-    "en": "3 Anthropic skills: solve olympiad problems (IMO, Putnam, USAMO) with an adversarial verifier and calibrated confidence, plus two for flashing and programming M5Stack ESP32 devices in MicroPython."
+    "en": "3 Anthropic skills: solve olympiad problems (IMO, Putnam, USAMO) with an adversarial verifier and calibrated confidence, plus two for flashing and programming M5Stack ESP32 devices in MicroPython.",
+    "ro": "3 competențe Anthropic: rezolvarea problemelor de olimpiadă (IMO, Putnam, USAMO) cu un verificator critic și un nivel de încredere calibrat, plus două pentru instalarea firmware-ului și programarea dispozitivelor M5Stack ESP32 în MicroPython."
    },
    "version": "1.0.0",
    "author": {
@@ -2257,11 +2433,13 @@
    "kind": "skill",
    "name": {
     "vi": "DeepSeek: Review & chuẩn viết",
-    "en": "DeepSeek: Review & prose standard"
+    "en": "DeepSeek: Review & prose standard",
+    "ro": "DeepSeek: Revizuire și standarde de redactare"
    },
    "description": {
     "vi": "4 skill dùng chung được, lọc từ deepseek-harness: review pull request theo thứ tự đúng-đắn trước, chuẩn viết comment và tài liệu, tìm chỗ code rút gọn được, và quay lại phiên trình duyệt thành GIF.",
-    "en": "4 reusable skills lifted from deepseek-harness: review a pull request correctness-first, an editorial standard for comments and docs, find code that can be simplified, and record a browser session as a GIF."
+    "en": "4 reusable skills lifted from deepseek-harness: review a pull request correctness-first, an editorial standard for comments and docs, find code that can be simplified, and record a browser session as a GIF.",
+    "ro": "4 competențe reutilizabile preluate din deepseek-harness: revizuirea pull request-urilor cu prioritate pentru corectitudine, un standard editorial pentru comentarii și documentație, identificarea codului care poate fi simplificat și înregistrarea unei sesiuni de browser ca GIF."
    },
    "version": "1.0.0",
    "author": {
@@ -2299,11 +2477,13 @@
    "kind": "skill",
    "name": {
     "vi": "Superpowers",
-    "en": "Superpowers"
+    "en": "Superpowers",
+    "ro": "Superpowers"
    },
    "description": {
     "vi": "Bộ skill quy trình làm việc nổi nhất cho dân lập trình (obra/superpowers): brainstorm trước khi code, viết và thực thi plan, TDD, gỡ lỗi có hệ thống, review code hai chiều, git worktree, kiểm chứng trước khi báo xong.",
-    "en": "The most popular workflow skills for developers (obra/superpowers): brainstorm before coding, write and execute plans, TDD, systematic debugging, both sides of code review, git worktrees, verify before claiming done."
+    "en": "The most popular workflow skills for developers (obra/superpowers): brainstorm before coding, write and execute plans, TDD, systematic debugging, both sides of code review, git worktrees, verify before claiming done.",
+    "ro": "Cele mai populare competențe de flux de lucru pentru dezvoltatori (obra/superpowers): brainstorming înainte de a scrie cod, redactarea și executarea planurilor, TDD, depanare sistematică, ambele perspective ale revizuirii codului, worktree-uri Git și verificare înainte de a declara că ai terminat."
    },
    "version": "1.0.1",
    "author": {
@@ -2358,11 +2538,13 @@
    "kind": "connector",
    "name": {
     "vi": "Playwright",
-    "en": "Playwright"
+    "en": "Playwright",
+    "ro": "Playwright"
    },
    "description": {
     "vi": "Điều khiển trình duyệt thật qua Playwright MCP chính chủ của Microsoft: mở trang, đọc cấu trúc trang, điền form, bấm nút, chụp màn hình, xuất PDF, chạy kiểm thử đầu-cuối. Không cần API key. Mặc định chạy hồ sơ TÁCH BIỆT và ẩn cửa sổ.",
-    "en": "Drive a real browser through Microsoft's official Playwright MCP: open pages, read page structure, fill forms, click, screenshot, export PDF, run end-to-end tests. No API key. Defaults to an isolated, headless profile."
+    "en": "Drive a real browser through Microsoft's official Playwright MCP: open pages, read page structure, fill forms, click, screenshot, export PDF, run end-to-end tests. No API key. Defaults to an isolated, headless profile.",
+    "ro": "Controlează un browser real prin MCP-ul oficial Playwright de la Microsoft: deschide pagini, citește structura acestora, completează formulare, apasă butoane, capturează ecranul, exportă PDF-uri și rulează teste end-to-end. Nu este necesară o cheie API. În mod implicit, folosește un profil izolat, fără interfață grafică."
    },
    "version": "1.0.3",
    "author": {
@@ -2398,11 +2580,13 @@
    "kind": "workflow",
    "name": {
     "vi": "Quảng cáo & số liệu",
-    "en": "Ads & analytics"
+    "en": "Ads & analytics",
+    "ro": "Publicitate și analiză"
    },
    "description": {
     "vi": "3 trợ lý và 3 quy trình đọc số quảng cáo: báo cáo Meta/Google/TikTok Ads hàng tuần, săn ngân sách đang đốt vô ích, và đọc Google Search Console hàng tháng. Mọi con số đều phải chỉ ra nguồn, và bước cuối luôn có một trợ lý kiểm chứng độc lập.",
-    "en": "3 agents and 3 workflows for ad analytics: weekly Meta/Google/TikTok reports, wasted-spend hunting, and a monthly Search Console read. Every number must cite its source, and an independent verifier checks the final step."
+    "en": "3 agents and 3 workflows for ad analytics: weekly Meta/Google/TikTok reports, wasted-spend hunting, and a monthly Search Console read. Every number must cite its source, and an independent verifier checks the final step.",
+    "ro": "3 agenți și 3 fluxuri de lucru pentru analiza reclamelor: rapoarte săptămânale Meta/Google/TikTok, identificarea cheltuielilor irosite și o analiză lunară a Search Console. Fiecare cifră trebuie să indice sursa, iar un verificator independent controlează etapa finală."
    },
    "version": "1.1.0",
    "author": {
@@ -2445,11 +2629,13 @@
    "kind": "workflow",
    "name": {
     "vi": "Nội dung & mạng xã hội",
-    "en": "Content & social"
+    "en": "Content & social",
+    "ro": "Conținut și rețele sociale"
    },
    "description": {
     "vi": "4 trợ lý và 3 quy trình làm nội dung: từ một ý tưởng ra bài đăng hoàn chỉnh, bẻ bài dài thành chuỗi post, và lên lịch nội dung một tháng. Có bước tìm góc tiếp cận trước khi viết, và bước biên tập cắt chữ thừa sau khi viết.",
-    "en": "4 agents and 3 workflows for content: turn one idea into a finished post, split a long piece into a post series, and plan a month of content. Angle-finding before writing, editing after."
+    "en": "4 agents and 3 workflows for content: turn one idea into a finished post, split a long piece into a post series, and plan a month of content. Angle-finding before writing, editing after.",
+    "ro": "4 agenți și 3 fluxuri de lucru pentru conținut: transformă o idee într-o postare finalizată, împarte un material lung într-o serie de postări și planifică o lună de conținut. Găsește perspectiva potrivită înainte de redactare și editează textul după aceea."
    },
    "version": "1.1.0",
    "author": {
@@ -2493,11 +2679,13 @@
    "kind": "workflow",
    "name": {
     "vi": "Email & phễu",
-    "en": "Email & funnel"
+    "en": "Email & funnel",
+    "ro": "E-mail și pâlnie de vânzări"
    },
    "description": {
     "vi": "3 trợ lý và 3 quy trình cho email marketing: chuỗi email nuôi dưỡng sau khi khách tải tài liệu miễn phí, chuỗi kích hoạt lại danh sách đã nguội, và chẩn đoán phễu đang rò ở khâu nào. Viết chuỗi mà không lộ hết nội dung sản phẩm trả phí.",
-    "en": "3 agents and 3 workflows for email marketing: a nurture sequence after a lead magnet, a re-engagement sequence for a cold list, and a funnel leak diagnosis."
+    "en": "3 agents and 3 workflows for email marketing: a nurture sequence after a lead magnet, a re-engagement sequence for a cold list, and a funnel leak diagnosis.",
+    "ro": "3 agenți și 3 fluxuri de lucru pentru marketing prin e-mail: o secvență de mesaje pentru potențialii clienți după descărcarea unui material gratuit, o secvență de reactivare a unei liste inactive și diagnosticarea punctelor în care pierde clienți pâlnia de vânzări."
    },
    "version": "1.1.0",
    "author": {
@@ -2540,11 +2728,13 @@
    "kind": "workflow",
    "name": {
     "vi": "Sản phẩm số & bán hàng",
-    "en": "Digital products & sales"
+    "en": "Digital products & sales",
+    "ro": "Produse digitale și vânzări"
    },
    "description": {
     "vi": "4 trợ lý và 3 quy trình cho sản phẩm số: từ kỹ năng sẵn có ra ý tưởng sản phẩm bán được, dựng trang bán hàng từ hồ sơ khách, và chuỗi chăm khách sau mua để đổi lấy lời chứng thực. Mọi lời hứa bán hàng đều bị soát lại xem sản phẩm có giao nổi không.",
-    "en": "4 agents and 3 workflows for digital products: turn existing skills into a sellable product, build a sales page from a customer profile, and run a post-purchase sequence that earns testimonials."
+    "en": "4 agents and 3 workflows for digital products: turn existing skills into a sellable product, build a sales page from a customer profile, and run a post-purchase sequence that earns testimonials.",
+    "ro": "4 agenți și 3 fluxuri de lucru pentru produse digitale: transformă competențele existente într-un produs vandabil, creează o pagină de vânzare pornind de la profilul clientului și derulează o secvență de mesaje după cumpărare pentru a obține mărturii de la clienți."
    },
    "version": "1.1.0",
    "author": {
@@ -2671,10 +2861,14 @@
    "id": "javis.tts-dropship",
    "kind": "connector",
    "name": {
-    "vi": "TTS Dropship (thitruongsi.com)"
+    "vi": "TTS Dropship (thitruongsi.com)",
+    "en": "TTS Dropship (thitruongsi.com)",
+    "ro": "TTS Dropship (thitruongsi.com)"
    },
    "description": {
-    "vi": "Bán dropship trên sàn TTS: tìm hàng theo lợi nhuận, thêm vào giỏ, tách địa chỉ từ tin nhắn khách, tạo khách, báo giá ship, LÊN ĐƠN, theo dõi vận đơn và xem tiền về. Sàn không phát hành API key nên đăng nhập bằng token lấy từ trình duyệt, dán thêm refresh token là tự gia hạn. Sàn đổi tên trường dữ liệu thì gói TỰ soi lược đồ và sửa lại truy vấn, không phải cài lại. Tạo đơn và huỷ đơn luôn phải xác nhận hai bước."
+    "vi": "Bán dropship trên sàn TTS: tìm hàng theo lợi nhuận, thêm vào giỏ, tách địa chỉ từ tin nhắn khách, tạo khách, báo giá ship, LÊN ĐƠN, theo dõi vận đơn và xem tiền về. Sàn không phát hành API key nên đăng nhập bằng token lấy từ trình duyệt, dán thêm refresh token là tự gia hạn. Sàn đổi tên trường dữ liệu thì gói TỰ soi lược đồ và sửa lại truy vấn, không phải cài lại. Tạo đơn và huỷ đơn luôn phải xác nhận hai bước.",
+    "en": "Run dropshipping on the TTS marketplace: find products by profit margin, add them to the cart, extract addresses from customer messages, create customers, quote shipping, place orders, track shipments, and check incoming payments. The marketplace does not issue API keys, so sign in with a token from the browser; add a refresh token for automatic renewal. If the marketplace changes data field names, the package inspects the schema and updates its queries without a reinstall. Creating and cancelling an order always require two-step confirmation.",
+    "ro": "Vinde prin dropshipping pe piața TTS: găsește produse după marja de profit, adaugă-le în coș, extrage adresele din mesajele clienților, creează clienți, estimează costul livrării, plasează comenzi, urmărește expedierile și verifică încasările. Piața nu oferă chei API, așa că autentificarea se face cu un token preluat din browser; adaugă un token de reîmprospătare pentru reînnoirea automată. Dacă piața schimbă numele câmpurilor de date, pachetul inspectează schema și își actualizează interogările fără reinstalare. Crearea și anularea unei comenzi necesită întotdeauna confirmare în doi pași."
    },
    "version": "1.1.2",
    "author": {
@@ -2707,11 +2901,13 @@
    "kind": "tool",
    "name": {
     "vi": "Javis Gate",
-    "en": "Dexter Gate"
+    "en": "Dexter Gate",
+    "ro": "Dexter Gate"
    },
    "description": {
     "vi": "Cổng cho ChatGPT, Claude, Gemini, Cursor, n8n và công cụ AI khác làm việc cùng Javis. AI đó đọc hội thoại của Javis, tư vấn cho bạn, và khi bạn đồng ý thì nhắn thẳng vào khung chat để Javis làm tiếp, chọn được cả model và effort. Bạn xem được tiến độ, chuông báo khi việc dài xong, Javis nhớ lại cho lần sau. Cần Javis 0.440.0 trở lên, mật khẩu quản trị và tên miền https.",
-    "en": "A gate for ChatGPT, Claude, Gemini, Cursor, n8n and other AI tools to work with Dexter. The AI reads your Dexter chats, advises you, and once you agree posts straight into the chat so Dexter carries on, with the model and effort it picks. You watch the progress, the bell rings when long work is done, Dexter remembers it next time. Needs Dexter 0.440.0 or newer, an admin password and an https domain."
+    "en": "A gate for ChatGPT, Claude, Gemini, Cursor, n8n and other AI tools to work with Dexter. The AI reads your Dexter chats, advises you, and once you agree posts straight into the chat so Dexter carries on, with the model and effort it picks. You watch the progress, the bell rings when long work is done, Dexter remembers it next time. Needs Dexter 0.440.0 or newer, an admin password and an https domain.",
+    "ro": "O poartă prin care ChatGPT, Claude, Gemini, Cursor, n8n și alte instrumente AI pot lucra cu Dexter. AI-ul citește conversațiile tale cu Dexter și îți oferă sfaturi; după ce îți dai acordul, scrie direct în conversație pentru ca Dexter să continue, folosind modelul și nivelul de efort alese. Poți urmări progresul, primești o notificare când se termină o sarcină de durată, iar Dexter își amintește pentru data viitoare. Necesită Dexter 0.440.0 sau o versiune mai nouă, o parolă de administrator și un domeniu HTTPS."
    },
    "version": "2.2.5",
    "author": {
@@ -2741,10 +2937,14 @@
    "id": "javis.github",
    "kind": "connector",
    "name": {
-    "vi": "GitHub"
+    "vi": "GitHub",
+    "en": "GitHub",
+    "ro": "GitHub"
    },
    "description": {
-    "vi": "Làm việc với code trên GitHub qua MCP chính chủ: đọc và sửa file, tạo nhánh, đẩy commit, mở và trộn Pull Request, issue, review, xem và chạy GitHub Actions, đọc log CI, cảnh báo bảo mật. Bật đủ mọi bộ công cụ, dán Personal Access Token là xong."
+    "vi": "Làm việc với code trên GitHub qua MCP chính chủ: đọc và sửa file, tạo nhánh, đẩy commit, mở và trộn Pull Request, issue, review, xem và chạy GitHub Actions, đọc log CI, cảnh báo bảo mật. Bật đủ mọi bộ công cụ, dán Personal Access Token là xong.",
+    "en": "Work with code on GitHub through the official MCP: read and edit files, create branches, push commits, open and merge pull requests, manage issues and reviews, inspect and run GitHub Actions, read CI logs, and review security alerts. Enable all toolsets and paste a Personal Access Token to get started.",
+    "ro": "Lucrează cu codul de pe GitHub prin MCP-ul oficial: citește și modifică fișiere, creează ramuri, trimite commituri, deschide și integrează pull request-uri, gestionează probleme și revizuiri, inspectează și rulează GitHub Actions, citește jurnalele CI și verifică alertele de securitate. Activează toate seturile de instrumente și adaugă un token Personal Access pentru a începe."
    },
    "version": "1.0.5",
    "author": {
@@ -2776,10 +2976,14 @@
    "id": "javis.supabase",
    "kind": "connector",
    "name": {
-    "vi": "Supabase"
+    "vi": "Supabase",
+    "en": "Supabase",
+    "ro": "Supabase"
    },
    "description": {
-    "vi": "Quản lý Supabase qua MCP chính chủ: xem dự án, bảng, chạy SQL, tạo migration, deploy Edge Function, nhánh cơ sở dữ liệu, storage, đọc log và cảnh báo bảo mật, sinh kiểu TypeScript. Dán Personal Access Token là xong."
+    "vi": "Quản lý Supabase qua MCP chính chủ: xem dự án, bảng, chạy SQL, tạo migration, deploy Edge Function, nhánh cơ sở dữ liệu, storage, đọc log và cảnh báo bảo mật, sinh kiểu TypeScript. Dán Personal Access Token là xong.",
+    "en": "Manage Supabase through the official MCP: inspect projects and tables, run SQL, create migrations, deploy Edge Functions, manage database branches and storage, read logs and security alerts, and generate TypeScript types. Paste a Personal Access Token to get started.",
+    "ro": "Gestionează Supabase prin MCP-ul oficial: inspectează proiecte și tabele, rulează SQL, creează migrări, publică Edge Functions, gestionează ramurile bazei de date și spațiul de stocare, citește jurnale și alerte de securitate și generează tipuri TypeScript. Adaugă un token Personal Access pentru a începe."
    },
    "version": "1.0.0",
    "author": {
@@ -2811,10 +3015,14 @@
    "id": "javis.cloudflare",
    "kind": "connector",
    "name": {
-    "vi": "Cloudflare"
+    "vi": "Cloudflare",
+    "en": "Cloudflare",
+    "ro": "Cloudflare"
    },
    "description": {
-    "vi": "Toàn bộ API Cloudflare ngay trong chat qua MCP chính chủ: DNS, Workers, Pages, KV, R2, D1, tường lửa, SSL, cache, thống kê lưu lượng, Zero Trust. Dán API token là xong, quyền của token quyết định Javis được làm gì."
+    "vi": "Toàn bộ API Cloudflare ngay trong chat qua MCP chính chủ: DNS, Workers, Pages, KV, R2, D1, tường lửa, SSL, cache, thống kê lưu lượng, Zero Trust. Dán API token là xong, quyền của token quyết định Javis được làm gì.",
+    "en": "The full Cloudflare API in chat through the official MCP: DNS, Workers, Pages, KV, R2, D1, firewall, SSL, cache, traffic analytics, and Zero Trust. Paste an API token to get started; its permissions determine what Dexter can do.",
+    "ro": "Întregul API Cloudflare direct în chat, prin MCP-ul oficial: DNS, Workers, Pages, KV, R2, D1, firewall, SSL, cache, statistici de trafic și Zero Trust. Adaugă un token API pentru a începe; permisiunile acestuia stabilesc ce poate face Dexter."
    },
    "version": "1.0.1",
    "author": {
@@ -2846,10 +3054,14 @@
    "id": "javis.cloudflare-oauth",
    "kind": "connector",
    "name": {
-    "vi": "Cloudflare (đăng nhập web)"
+    "vi": "Cloudflare (đăng nhập web)",
+    "en": "Cloudflare (web login)",
+    "ro": "Cloudflare (autentificare pe web)"
    },
    "description": {
-    "vi": "Cùng MCP chính chủ của Cloudflare nhưng không cần tạo API token: bấm Kết nối, đăng nhập Cloudflare rồi tick quyền muốn cấp ngay trên trang của Cloudflare."
+    "vi": "Cùng MCP chính chủ của Cloudflare nhưng không cần tạo API token: bấm Kết nối, đăng nhập Cloudflare rồi tick quyền muốn cấp ngay trên trang của Cloudflare.",
+    "en": "The same official Cloudflare MCP, without creating an API token: click Connect, sign in to Cloudflare, then select the permissions to grant on Cloudflare's page.",
+    "ro": "Același MCP oficial Cloudflare, fără să creezi un token API: apasă pe Conectare, autentifică-te în Cloudflare, apoi selectează permisiunile pe care vrei să le acorzi pe pagina Cloudflare."
    },
    "version": "1.0.0",
    "author": {
@@ -2881,10 +3093,14 @@
    "id": "javis.cloudflare-deploy",
    "kind": "tool",
    "name": {
-    "vi": "Cloudflare Deploy (Wrangler)"
+    "vi": "Cloudflare Deploy (Wrangler)",
+    "en": "Cloudflare Deploy (Wrangler)",
+    "ro": "Cloudflare Deploy (Wrangler)"
    },
    "description": {
-    "vi": "Deploy Worker và trang web tĩnh lên Cloudflare bằng Wrangler ngay trong chat, bộ não nào cũng dùng được. Dùng lại API token của kết nối Cloudflare (cách Dán API token), không phải dán lần hai. Deploy thật chỉ chạy khi kết nối Cloudflare ở mức Toàn quyền. Cần Node.js 20+ trên máy chạy Javis."
+    "vi": "Deploy Worker và trang web tĩnh lên Cloudflare bằng Wrangler ngay trong chat, bộ não nào cũng dùng được. Dùng lại API token của kết nối Cloudflare (cách Dán API token), không phải dán lần hai. Deploy thật chỉ chạy khi kết nối Cloudflare ở mức Toàn quyền. Cần Node.js 20+ trên máy chạy Javis.",
+    "en": "Deploy Workers and static websites to Cloudflare with Wrangler directly from chat; available to every brain. Reuses the API token from your Cloudflare connection (the API token method), so you do not need to paste it again. A live deployment runs only when the Cloudflare connection has full permissions. Requires Node.js 20+ on the machine running Dexter.",
+    "ro": "Publică Workers și site-uri statice pe Cloudflare cu Wrangler, direct din chat; este disponibil pentru orice creier. Reutilizează tokenul API din conexiunea Cloudflare (metoda cu token API), așa că nu trebuie să-l adaugi din nou. Publicarea efectivă are loc numai când conexiunea Cloudflare are permisiuni complete. Necesită Node.js 20+ pe mașina pe care rulează Dexter."
    },
    "version": "1.0.3",
    "author": {
@@ -2920,11 +3136,13 @@
    "kind": "tool",
    "name": {
     "vi": "Zalo mở rộng",
-    "en": "Zalo extras"
+    "en": "Zalo extras",
+    "ro": "Funcții suplimentare Zalo"
    },
    "description": {
     "vi": "Đi kèm kết nối Zalo: gửi ảnh và file, tag đúng người trong nhóm, tạo ghi chú, đọc và sửa ghi chú ghim (giữ nguyên ghim), nhắc hẹn, poll, đọc ảnh người ta gửi trong nhóm (ChatGPT trên gói của bạn tả lại nội dung ảnh cho mọi bộ não), và kết bạn: tìm người theo số điện thoại hay tên bạn bè, xem lời mời chờ duyệt và đã gửi, gửi, nhận, từ chối, rút lại lời mời, và đổi tên khách bằng tên gợi nhớ. Cần Javis 0.73.0 trở lên và đã quét QR Zalo ở trang Kết nối.",
-    "en": "Goes with the Zalo connection: send images and files, tag the right people in a group, create notes, read and edit pinned notes (the pin stays), reminders and polls, read the images people post in a group (ChatGPT on your plan describes them for every brain), and handle friends: find people by phone or by a friend's name, see pending and sent requests, send, accept, reject and withdraw requests, and rename a contact with a nickname. Needs Dexter 0.73.0 or newer and Zalo scanned on the Connections page."
+    "en": "Goes with the Zalo connection: send images and files, tag the right people in a group, create notes, read and edit pinned notes (the pin stays), reminders and polls, read the images people post in a group (ChatGPT on your plan describes them for every brain), and handle friends: find people by phone or by a friend's name, see pending and sent requests, send, accept, reject and withdraw requests, and rename a contact with a nickname. Needs Dexter 0.73.0 or newer and Zalo scanned on the Connections page.",
+    "ro": "Se folosește împreună cu conexiunea Zalo: trimite imagini și fișiere, etichetează persoanele potrivite într-un grup, creează notițe, citește și editează notițele fixate (fixarea se păstrează), gestionează mementouri și sondaje, citește imaginile publicate de ceilalți în grup (ChatGPT din abonamentul tău le descrie pentru fiecare creier) și gestionează prietenii: găsește persoane după numărul de telefon sau numele unui prieten, vezi cererile în așteptare și cele trimise, trimite, acceptă, refuză sau retrage cereri și redenumește un contact cu o poreclă. Necesită Dexter 0.73.0 sau o versiune mai nouă și scanarea codului QR Zalo pe pagina Conexiuni."
    },
    "version": "2.1.0",
    "author": {
@@ -2957,11 +3175,13 @@
    "kind": "connector",
    "name": {
     "vi": "WhatsApp cá nhân",
-    "en": "WhatsApp personal"
+    "en": "WhatsApp personal",
+    "ro": "WhatsApp personal"
    },
    "description": {
     "vi": "Đăng nhập WhatsApp cá nhân bằng quét mã QR: khách nhắn vào Hộp thư của Javis, bot trả lời bằng chính số của bạn, bạn tiếp quản khi cần. KHÔNG chính thức (thư viện Baileys): WhatsApp có thể khoá số, nên dùng số phụ. Không giới hạn số tin gửi: gửi nhiều hay nhắn người lạ càng dễ bị khoá, nên bắt đầu chậm. Đọc cảnh báo trước khi cài.",
-    "en": "Sign in to your personal WhatsApp by QR code: customers land in the Dexter inbox, a bot answers from your own number, you take over when needed. UNOFFICIAL (Baileys library): WhatsApp may ban the number, so use a spare one. No cap on messages sent: sending a lot, or to strangers, raises the ban risk, so start slow. Read the warnings before installing."
+    "en": "Sign in to your personal WhatsApp by QR code: customers land in the Dexter inbox, a bot answers from your own number, you take over when needed. UNOFFICIAL (Baileys library): WhatsApp may ban the number, so use a spare one. No cap on messages sent: sending a lot, or to strangers, raises the ban risk, so start slow. Read the warnings before installing.",
+    "ro": "Autentifică-te în contul tău personal WhatsApp prin scanarea unui cod QR: mesajele clienților ajung în căsuța de intrare Dexter, un bot răspunde de pe numărul tău, iar tu preiei conversația când este nevoie. NEOFICIAL (biblioteca Baileys): WhatsApp poate bloca numărul, așa că folosește unul secundar. Nu există o limită a mesajelor trimise: trimiterea unui număr mare de mesaje sau către necunoscuți crește riscul de blocare, deci începe treptat. Citește avertismentele înainte de instalare."
    },
    "version": "1.1.2",
    "author": {
@@ -3000,11 +3220,13 @@
    "kind": "connector",
    "name": {
     "vi": "WeChat cá nhân",
-    "en": "WeChat personal"
+    "en": "WeChat personal",
+    "ro": "WeChat personal"
    },
    "description": {
     "vi": "Đăng nhập WeChat cá nhân bằng quét mã QR: khách nhắn vào Hộp thư của Javis, bot trả lời bằng chính nick của bạn, bạn tiếp quản khi cần. KHÔNG chính thức (giao thức WeChat Web): WeChat có thể từ chối đăng nhập hoặc khoá nick, nên dùng nick phụ. Đọc cảnh báo trước khi cài.",
-    "en": "Sign in to your personal WeChat by QR code: customers land in the Dexter inbox, a bot answers from your own account, you take over when needed. UNOFFICIAL (WeChat Web protocol): WeChat may refuse the sign-in or ban the account, so use a spare one. Read the warnings before installing."
+    "en": "Sign in to your personal WeChat by QR code: customers land in the Dexter inbox, a bot answers from your own account, you take over when needed. UNOFFICIAL (WeChat Web protocol): WeChat may refuse the sign-in or ban the account, so use a spare one. Read the warnings before installing.",
+    "ro": "Conectează-te la contul tău personal WeChat prin scanarea unui cod QR: mesajele clienților ajung în căsuța de mesaje Dexter, un bot răspunde de pe contul tău, iar tu preiei conversația când este nevoie. NEOFICIAL (protocolul WeChat Web): WeChat poate refuza conectarea sau poate bloca contul, așa că folosește un cont secundar. Citește avertismentele înainte de instalare."
    },
    "version": "1.0.2",
    "author": {
@@ -3043,11 +3265,13 @@
    "kind": "skill",
    "name": {
     "vi": "ECC: Marketing & nội dung",
-    "en": "ECC: Marketing & content"
+    "en": "ECC: Marketing & content",
+    "ro": "ECC: Marketing și conținut"
    },
    "description": {
     "vi": "9 skill marketing của ECC: lên chiến dịch đa kênh, viết bài dài đúng giọng thương hiệu, phỏng vấn dựng brandbook, hệ thống nội dung social, đăng chéo nền tảng, SEO, tạo ảnh/video AI qua fal.ai, X API.",
-    "en": "9 marketing skills from ECC: multi-channel campaigns, long-form writing in a brand voice, a brandbook interview, social content systems, cross-posting, SEO, fal.ai media, the X API."
+    "en": "9 marketing skills from ECC: multi-channel campaigns, long-form writing in a brand voice, a brandbook interview, social content systems, cross-posting, SEO, fal.ai media, the X API.",
+    "ro": "9 competențe de marketing de la ECC: campanii pe mai multe canale, texte ample în tonul brandului, interviuri pentru crearea unui ghid de brand, sisteme de conținut pentru rețelele sociale, publicare pe mai multe platforme, SEO, materiale media prin fal.ai și API-ul X."
    },
    "version": "1.0.0",
    "author": {
@@ -3090,11 +3314,13 @@
    "kind": "skill",
    "name": {
     "vi": "ECC: Kinh doanh & chiến lược",
-    "en": "ECC: Business & strategy"
+    "en": "ECC: Business & strategy",
+    "ro": "ECC: Afaceri și strategie"
    },
    "description": {
     "vi": "12 skill kinh doanh của ECC: nghiên cứu thị trường, quy trình phân tích đối thủ 3 bước, thẩm định sản phẩm trước khi làm, tài liệu và thư gọi vốn, tìm khách tiềm năng, hội đồng 4 góc nhìn để ra quyết định, dự báo tồn kho, xử lý đổi trả.",
-    "en": "12 business skills from ECC: market research, a 3-step competitor analysis pipeline, product validation, investor materials and outreach, lead intelligence, a 4-voice decision council, demand planning, returns handling."
+    "en": "12 business skills from ECC: market research, a 3-step competitor analysis pipeline, product validation, investor materials and outreach, lead intelligence, a 4-voice decision council, demand planning, returns handling.",
+    "ro": "12 competențe de afaceri de la ECC: cercetare de piață, un proces în 3 pași pentru analiza concurenților, validarea produselor, materiale și mesaje pentru investitori, identificarea potențialilor clienți, un consiliu cu 4 perspective pentru luarea deciziilor, planificarea cererii și gestionarea retururilor."
    },
    "version": "1.1.0",
    "author": {
@@ -3143,11 +3369,13 @@
    "kind": "skill",
    "name": {
     "vi": "ECC: Nghiên cứu & thu thập dữ liệu",
-    "en": "ECC: Research & data collection"
+    "en": "ECC: Research & data collection",
+    "ro": "ECC: Cercetare și colectare de date"
    },
    "description": {
     "vi": "6 skill nghiên cứu của ECC: báo cáo nghiên cứu sâu có trích dẫn, tìm kiếm Exa, tổng quan tài liệu khoa học, chấm chất lượng bài nghiên cứu, dựng agent cào dữ liệu công khai theo lịch, bóc tách văn bản có cấu trúc rẻ mà chuẩn.",
-    "en": "6 research skills from ECC: cited deep-research reports, Exa search, literature reviews, scholarly evaluation, a scheduled public-data scraping agent, and cheap accurate structured-text extraction."
+    "en": "6 research skills from ECC: cited deep-research reports, Exa search, literature reviews, scholarly evaluation, a scheduled public-data scraping agent, and cheap accurate structured-text extraction.",
+    "ro": "6 competențe de cercetare de la ECC: rapoarte de cercetare aprofundată cu citări, căutare Exa, sinteze ale literaturii de specialitate, evaluarea lucrărilor academice, un agent programat pentru colectarea datelor publice și extragerea precisă și ieftină a textului structurat."
    },
    "version": "1.1.0",
    "author": {
@@ -3190,11 +3418,13 @@
    "kind": "skill",
    "name": {
     "vi": "ECC: Xây và vận hành AI agent",
-    "en": "ECC: Building and running AI agents"
+    "en": "ECC: Building and running AI agents",
+    "ro": "ECC: Crearea și operarea agenților AI"
    },
    "description": {
     "vi": "12 skill của ECC cho người dựng hệ thống AI agent: kiến trúc hệ điều hành đa agent, vòng lặp tự chạy có cổng kiểm, soát lỗi thiết kế vòng lặp, tự gỡ lỗi agent, thiết kế bộ tool, bảo mật agent, giảm chi phí LLM, prompt caching, eval, kiểm chéo hai người duyệt.",
-    "en": "12 ECC skills for people building AI agent systems: multi-agent OS architecture, gated autonomous loops, loop design review, agent self-debugging, tool design, agent security, LLM cost, prompt caching, evals, dual-reviewer verification."
+    "en": "12 ECC skills for people building AI agent systems: multi-agent OS architecture, gated autonomous loops, loop design review, agent self-debugging, tool design, agent security, LLM cost, prompt caching, evals, dual-reviewer verification.",
+    "ro": "12 competențe ECC pentru cei care construiesc sisteme cu agenți AI: arhitectura unui sistem de operare cu mai mulți agenți, bucle autonome cu puncte de control, revizuirea proiectării buclelor, depanarea automată a agenților, proiectarea instrumentelor, securitatea agenților, reducerea costurilor LLM, memorarea în cache a prompturilor, evaluări și verificare de către doi evaluatori."
    },
    "version": "1.0.0",
    "author": {
@@ -3240,11 +3470,13 @@
    "kind": "skill",
    "name": {
     "vi": "ECC: Code chất lượng",
-    "en": "ECC: Code quality"
+    "en": "ECC: Code quality",
+    "ro": "ECC: Calitatea codului"
    },
    "description": {
     "vi": "9 skill giữ chất lượng code của ECC: chuẩn viết code chung, xử lý lỗi, soát bảo mật, vòng kiểm chứng 6 bước trước khi mở PR, TDD, soát sẵn sàng chạy thật, tìm thư viện có sẵn trước khi tự viết, làm quen codebase lạ, quy trình git.",
-    "en": "9 code-quality skills from ECC: coding standards, error handling, security review, a 6-phase verification loop before a PR, TDD, production readiness audits, search before building, codebase onboarding, git workflow."
+    "en": "9 code-quality skills from ECC: coding standards, error handling, security review, a 6-phase verification loop before a PR, TDD, production readiness audits, search before building, codebase onboarding, git workflow.",
+    "ro": "9 competențe ECC pentru calitatea codului: standarde de programare, gestionarea erorilor, verificarea securității, un proces de verificare în 6 etape înaintea unui PR, dezvoltare ghidată de teste (TDD), audituri de pregătire pentru producție, căutare înainte de a construi, familiarizare cu o bază de cod și flux de lucru Git."
    },
    "version": "1.1.0",
    "author": {
@@ -3290,11 +3522,13 @@
    "kind": "skill",
    "name": {
     "vi": "ECC: Backend & web",
-    "en": "ECC: Backend & web"
+    "en": "ECC: Backend & web",
+    "ro": "ECC: Backend și web"
    },
    "description": {
     "vi": "11 skill mẫu thiết kế của ECC cho web app: REST API, backend Node, React/Next.js, Python và pytest, PostgreSQL, migration an toàn, triển khai CI/CD, Docker, test E2E bằng Playwright, viết MCP server.",
-    "en": "11 ECC pattern skills for web apps: REST APIs, Node backends, React/Next.js, Python and pytest, PostgreSQL, safe migrations, CI/CD deployment, Docker, Playwright E2E tests, MCP servers."
+    "en": "11 ECC pattern skills for web apps: REST APIs, Node backends, React/Next.js, Python and pytest, PostgreSQL, safe migrations, CI/CD deployment, Docker, Playwright E2E tests, MCP servers.",
+    "ro": "11 competențe ECC bazate pe modele de proiectare pentru aplicații web: API-uri REST, sisteme backend Node, React/Next.js, Python și pytest, PostgreSQL, migrări sigure, implementare CI/CD, Docker, teste de la un capăt la altul cu Playwright și servere MCP."
    },
    "version": "1.0.0",
    "author": {
@@ -3442,11 +3676,13 @@
    "kind": "skill",
    "name": {
     "vi": "Founder: Thử ý tưởng kinh doanh",
-    "en": "Founder: Test a business idea"
+    "en": "Founder: Test a business idea",
+    "ro": "Founder: Testează o idee de afaceri"
    },
    "description": {
     "vi": "11 skill của Jake Schincariol (founder-skill) thử một ý tưởng kinh doanh trước khi bỏ tiền: hội đồng quản trị 3 góc nhìn, dò đối thủ, hội đồng 100 người mua giả lập, định giá, dựng offer, CFO tính biên lợi nhuận và điểm hoà vốn, marketing, thương hiệu, vận hành, kế hoạch ra mắt, và bản kế hoạch kinh doanh có kết luận tính từ số.",
-    "en": "11 skills by Jake Schincariol (founder-skill) that test a business idea before you spend: a 3-lens board, a competitor scout, a panel of 100 simulated buyers, pricing, the offer, a CFO for margins and break-even, marketing, brand, operations, a launch plan, and a business plan with a computed verdict."
+    "en": "11 skills by Jake Schincariol (founder-skill) that test a business idea before you spend: a 3-lens board, a competitor scout, a panel of 100 simulated buyers, pricing, the offer, a CFO for margins and break-even, marketing, brand, operations, a launch plan, and a business plan with a computed verdict.",
+    "ro": "11 competențe create de Jake Schincariol (founder-skill) pentru a testa o idee de afaceri înainte să investești: un consiliu cu 3 perspective, analiza concurenților, un grup de 100 de cumpărători simulați, stabilirea prețurilor, oferta, un director financiar virtual pentru marje și pragul de rentabilitate, marketing, brand, operațiuni, un plan de lansare și un plan de afaceri cu o concluzie calculată pe baza datelor."
    },
    "version": "1.0.0",
    "author": {
@@ -3491,11 +3727,13 @@
    "kind": "skill",
    "name": {
     "vi": "Lemo-Opuscar: Phim ngắn bằng code",
-    "en": "Lemo-Opuscar: Short films in code"
+    "en": "Lemo-Opuscar: Short films in code",
+    "ro": "Lemo-Opuscar: Filme scurte create prin cod"
    },
    "description": {
     "vi": "Skill của Lemomo dựng phim ngắn hoàn toàn bằng code theo 59 phong cách (sơn dầu, màu nước, ukiyo-e, ảnh vệ tinh...): kịch bản, hình, nhạc, lồng tiếng. Cần Node 20+, ffmpeg, Python 3.11+; chạy tốt nhất với Claude.",
-    "en": "Lemomo's skill for short films made entirely in code in 59 styles (oil paint, watercolor, ukiyo-e, satellite...): story, picture, score, narration. Needs Node 20+, ffmpeg, Python 3.11+; tuned for Claude."
+    "en": "Lemomo's skill for short films made entirely in code in 59 styles (oil paint, watercolor, ukiyo-e, satellite...): story, picture, score, narration. Needs Node 20+, ffmpeg, Python 3.11+; tuned for Claude.",
+    "ro": "Competența Lemomo pentru realizarea integrală prin cod a unor filme scurte în 59 de stiluri (pictură în ulei, acuarelă, ukiyo-e, imagini satelitare etc.): poveste, imagine, coloană sonoră și narațiune. Necesită Node 20+, ffmpeg și Python 3.11+; optimizată pentru Claude."
    },
    "version": "1.0.0",
    "author": {
@@ -3536,11 +3774,13 @@
    "kind": "skill",
    "name": {
     "vi": "Remotion: Làm video bằng code",
-    "en": "Remotion: Videos in code"
+    "en": "Remotion: Videos in code",
+    "ro": "Remotion: Videoclipuri create prin cod"
    },
    "description": {
     "vi": "Bộ skill chính chủ của Remotion (remotion.dev): tạo dự án video bằng React, hoạt hình, chữ và hiệu ứng, phụ đề, bản đồ, xem trước và xuất video. Theo repo gốc, cập nhật mỗi khi Remotion sửa skill.",
-    "en": "Remotion's official skills (remotion.dev): create React video projects, animation, type and effects, captions, maps, preview and render. Follows the source repo and updates whenever Remotion changes its skills."
+    "en": "Remotion's official skills (remotion.dev): create React video projects, animation, type and effects, captions, maps, preview and render. Follows the source repo and updates whenever Remotion changes its skills.",
+    "ro": "Competențele oficiale Remotion (remotion.dev): creează proiecte video în React, animații, text și efecte, subtitrări, hărți, previzualizări și randări. Urmăresc depozitul sursă și se actualizează de fiecare dată când Remotion își modifică aceste competențe."
    },
    "version": "1.0.4",
    "author": {
@@ -3593,11 +3833,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude cho Marketing",
-    "en": "Claude for Marketing"
+    "en": "Claude for Marketing",
+    "ro": "Claude pentru marketing"
    },
    "description": {
     "vi": "8 skill marketing chính chủ Anthropic: lên kế hoạch chiến dịch, viết nội dung, chuỗi email, brief đối thủ, rà thương hiệu, kiểm tra SEO và báo cáo hiệu quả.",
-    "en": "8 official Anthropic marketing skills: campaign plans, content drafting, email sequences, competitive briefs, brand review, SEO audits and performance reports."
+    "en": "8 official Anthropic marketing skills: campaign plans, content drafting, email sequences, competitive briefs, brand review, SEO audits and performance reports.",
+    "ro": "8 competențe oficiale Anthropic pentru marketing: planuri de campanie, redactarea conținutului, serii de e-mailuri, analize ale concurenței, verificarea brandului, audituri SEO și rapoarte de performanță."
    },
    "version": "1.0.0",
    "author": {
@@ -3645,11 +3887,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude cho Bán hàng",
-    "en": "Claude for Sales"
+    "en": "Claude for Sales",
+    "ro": "Claude pentru vânzări"
    },
    "description": {
     "vi": "Skill bán hàng chính chủ Anthropic: nghiên cứu khách hàng, chuẩn bị cuộc gọi, tóm tắt cuộc gọi, viết tin tiếp cận, xử lý từ chối, rà pipeline, dự báo doanh số, kế hoạch chốt đơn và tổng kết tuần.",
-    "en": "Official Anthropic sales skills: account research, call prep and summaries, outreach drafts, objection handling, pipeline review, forecasting, close plans and weekly wraps."
+    "en": "Official Anthropic sales skills: account research, call prep and summaries, outreach drafts, objection handling, pipeline review, forecasting, close plans and weekly wraps.",
+    "ro": "Competențe oficiale Anthropic pentru vânzări: cercetarea conturilor, pregătirea și rezumarea apelurilor, ciorne pentru mesaje de contact, gestionarea obiecțiilor, analiza oportunităților de vânzare, prognoze, planuri de încheiere a vânzărilor și sinteze săptămânale."
    },
    "version": "1.0.0",
    "author": {
@@ -3725,11 +3969,13 @@
    "kind": "skill",
    "name": {
     "vi": "Anthropic Skills",
-    "en": "Anthropic Skills"
+    "en": "Anthropic Skills",
+    "ro": "Competențe Anthropic"
    },
    "description": {
     "vi": "12 skill chính chủ Anthropic (anthropics/skills): thiết kế giao diện đẹp, poster và ảnh nghệ thuật, nhận diện thương hiệu, bộ theme, văn bản nội bộ, dựng trang web, kiểm thử web, viết MCP và tự tạo skill mới.",
-    "en": "12 official Anthropic skills (anthropics/skills): polished front-end design, posters and generative art, brand guidelines, theme sets, internal comms, web artifacts, web app testing, building MCP servers and creating new skills."
+    "en": "12 official Anthropic skills (anthropics/skills): polished front-end design, posters and generative art, brand guidelines, theme sets, internal comms, web artifacts, web app testing, building MCP servers and creating new skills.",
+    "ro": "12 competențe oficiale Anthropic (anthropics/skills): design front-end finisat, postere și artă generativă, ghiduri de brand, seturi de teme, comunicare internă, materiale web, testarea aplicațiilor web, construirea serverelor MCP și crearea de competențe noi."
    },
    "version": "1.0.1",
    "author": {
@@ -3781,11 +4027,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude cho Doanh nghiệp nhỏ",
-    "en": "Claude for Small Business"
+    "en": "Claude for Small Business",
+    "ro": "Claude pentru afaceri mici"
    },
    "description": {
     "vi": "44 skill chính chủ Anthropic cho chủ doanh nghiệp nhỏ: tình hình kinh doanh, dòng tiền, đòi công nợ, trả hoá đơn, quảng cáo, nội dung mạng xã hội, tìm khách, tuyển người, tồn kho, chốt sổ tháng và thuế.",
-    "en": "44 official Anthropic skills for small business owners: business pulse, cash flow, invoice chasing, paying bills, ads, social content, finding leads, hiring, inventory, month-end close and taxes."
+    "en": "44 official Anthropic skills for small business owners: business pulse, cash flow, invoice chasing, paying bills, ads, social content, finding leads, hiring, inventory, month-end close and taxes.",
+    "ro": "44 de competențe oficiale Anthropic pentru proprietarii de afaceri mici: evaluarea situației afacerii, fluxul de numerar, urmărirea facturilor restante, plata facturilor, reclame, conținut pentru rețelele sociale, identificarea potențialilor clienți, recrutare, stocuri, închiderea contabilă lunară și taxe."
    },
    "version": "1.0.1",
    "author": {
@@ -3869,11 +4117,13 @@
    "kind": "skill",
    "name": {
     "vi": "GitNexus: Bản đồ mã nguồn",
-    "en": "GitNexus: Code knowledge graph"
+    "en": "GitNexus: Code knowledge graph",
+    "ro": "GitNexus: Graful de cunoștințe al codului"
    },
    "description": {
     "vi": "12 skill của GitNexus: dựng đồ thị phụ thuộc của cả codebase rồi dùng nó để khám phá mã, gỡ lỗi, đánh giá tác động trước khi sửa, refactor, review PR. Cần chạy npx gitnexus analyze. Giấy phép chỉ cho dùng phi thương mại.",
-    "en": "12 GitNexus skills: index the whole codebase into a dependency graph and use it to explore code, debug, check impact before an edit, refactor and review PRs. Needs npx gitnexus analyze. Licensed for noncommercial use only."
+    "en": "12 GitNexus skills: index the whole codebase into a dependency graph and use it to explore code, debug, check impact before an edit, refactor and review PRs. Needs npx gitnexus analyze. Licensed for noncommercial use only.",
+    "ro": "12 competențe GitNexus: indexează întreaga bază de cod într-un graf al dependențelor, apoi folosește-l pentru explorarea codului, depanare, evaluarea impactului înaintea unei modificări, refactorizare și revizuirea PR-urilor. Necesită comanda npx gitnexus analyze. Licențiat doar pentru uz necomercial."
    },
    "version": "1.0.2",
    "author": {
@@ -3925,11 +4175,13 @@
    "kind": "skill",
    "name": {
     "vi": "Humanizer: Bỏ giọng văn AI",
-    "en": "Humanizer: Remove AI writing tells"
+    "en": "Humanizer: Remove AI writing tells",
+    "ro": "Humanizer: Elimină indiciile textului scris de AI"
    },
    "description": {
     "vi": "Skill sửa văn bản cho bớt mùi AI: nhận ra và gỡ các dấu hiệu quen thuộc (từ sáo rỗng, câu ba vế, kết luận chung chung) để bài viết đọc như người thật viết. Dùng tốt nhất với nội dung tiếng Anh.",
-    "en": "Edits text so it stops sounding like AI: spots and removes the familiar tells (stock words, rule of three, vague wrap-ups) so the piece reads as written by a person. Works best on English."
+    "en": "Edits text so it stops sounding like AI: spots and removes the familiar tells (stock words, rule of three, vague wrap-ups) so the piece reads as written by a person. Works best on English.",
+    "ro": "Editează textul astfel încât să nu mai sune ca și cum ar fi scris de AI: identifică și elimină indiciile obișnuite (formulări clișeice, enumerări în trei puncte, încheieri vagi), astfel încât textul să pară scris de o persoană. Funcționează cel mai bine pentru texte în engleză."
    },
    "version": "1.0.0",
    "author": {
@@ -3970,11 +4222,13 @@
    "kind": "skill",
    "name": {
     "vi": "HyperFrames: Video từ HTML",
-    "en": "HyperFrames: Video from HTML"
+    "en": "HyperFrames: Video from HTML",
+    "ro": "HyperFrames: Videoclipuri din HTML"
    },
    "description": {
     "vi": "Bộ skill của HeyGen để AI làm video bằng HTML: lên ý tưởng, dựng cảnh, hoạt hình, slideshow, lấy thiết kế từ Figma, chuyển dự án Remotion sang, rồi xuất video. Cần Node 22+ và ffmpeg.",
-    "en": "HeyGen's skills for making video in HTML: plan, build scenes, animate, slideshows, pull designs from Figma, migrate Remotion projects, then render. Needs Node 22+ and ffmpeg."
+    "en": "HeyGen's skills for making video in HTML: plan, build scenes, animate, slideshows, pull designs from Figma, migrate Remotion projects, then render. Needs Node 22+ and ffmpeg.",
+    "ro": "Setul de competențe HeyGen pentru crearea videoclipurilor în HTML: planifică, construiește scene, adaugă animații și prezentări, preia designuri din Figma, migrează proiecte Remotion și apoi randează videoclipul. Necesită Node 22+ și ffmpeg."
    },
    "version": "1.0.0",
    "author": {
@@ -4021,11 +4275,13 @@
    "kind": "skill",
    "name": {
     "vi": "Marketing Skills",
-    "en": "Marketing Skills"
+    "en": "Marketing Skills",
+    "ro": "Competențe de marketing"
    },
    "description": {
     "vi": "52 skill marketing của Corey Haines, repo marketing nhiều sao nhất: viết copy, tối ưu chuyển đổi, SEO và SEO cho AI, quảng cáo, email, định giá, ra mắt sản phẩm, giới thiệu bạn bè, đo lường, chống rời bỏ.",
-    "en": "Corey Haines's 52 marketing skills, the most-starred marketing repo: copywriting, conversion, SEO and AI search, ads, email, pricing, launches, referrals, analytics and churn prevention."
+    "en": "Corey Haines's 52 marketing skills, the most-starred marketing repo: copywriting, conversion, SEO and AI search, ads, email, pricing, launches, referrals, analytics and churn prevention.",
+    "ro": "Cele 52 de competențe de marketing ale lui Corey Haines, din cel mai apreciat depozit de marketing: redactare publicitară, conversii, SEO și căutare cu AI, reclame, e-mail, stabilirea prețurilor, lansări, recomandări, analiză și reducerea pierderii clienților."
    },
    "version": "1.0.1",
    "author": {
@@ -4117,11 +4373,13 @@
    "kind": "skill",
    "name": {
     "vi": "Matt Pocock: Skill kỹ sư",
-    "en": "Matt Pocock: Engineering skills"
+    "en": "Matt Pocock: Engineering skills",
+    "ro": "Matt Pocock: Competențe de inginerie software"
    },
    "description": {
     "vi": "Bộ skill của Matt Pocock: thiết kế codebase, chẩn đoán lỗi, TDD, viết spec và chia ticket, review code, nguyên mẫu nhanh, cùng các skill làm việc như hỏi vặn ý tưởng (grill-me), bàn giao, viết cho AI agent.",
-    "en": "Matt Pocock's skills: codebase design, diagnosing bugs, TDD, writing specs and splitting tickets, code review, quick prototypes, plus working skills such as grill-me, handoffs and writing for agents."
+    "en": "Matt Pocock's skills: codebase design, diagnosing bugs, TDD, writing specs and splitting tickets, code review, quick prototypes, plus working skills such as grill-me, handoffs and writing for agents.",
+    "ro": "Competențele lui Matt Pocock: proiectarea bazelor de cod, diagnosticarea erorilor, TDD, redactarea specificațiilor și împărțirea sarcinilor, revizuirea codului și prototiparea rapidă, precum și competențe de lucru precum grill-me, predarea sarcinilor și redactarea pentru agenți."
    },
    "version": "1.0.2",
    "author": {
@@ -4188,11 +4446,13 @@
    "kind": "skill",
    "name": {
     "vi": "REA: Dịch ngược phần mềm",
-    "en": "REA: Reverse Engineer Anything"
+    "en": "REA: Reverse Engineer Anything",
+    "ro": "REA: Inginerie inversă pentru orice"
    },
    "description": {
     "vi": "Skill của REA (Reverse Engineer Anything), repo AI đang nổi nhất GitHub: phân tích app Electron/JavaScript, tệp chạy, firmware và trang web khi không có mã nguồn, so sánh phiên bản, dịch ngược. Cần cài công cụ rea (npm rea-agents).",
-    "en": "The REA (Reverse Engineer Anything) skill, GitHub's top trending AI repo: analyse Electron/JavaScript apps, binaries, firmware and web apps without their source, compare versions, decompile. Needs the rea tool (npm rea-agents)."
+    "en": "The REA (Reverse Engineer Anything) skill, GitHub's top trending AI repo: analyse Electron/JavaScript apps, binaries, firmware and web apps without their source, compare versions, decompile. Needs the rea tool (npm rea-agents).",
+    "ro": "Competența REA (Reverse Engineer Anything), din depozitul AI cu cea mai mare creștere pe GitHub: analizează aplicații Electron/JavaScript, fișiere binare, firmware și aplicații web fără codul sursă, compară versiuni și decompilează. Necesită instrumentul rea (npm rea-agents)."
    },
    "version": "1.0.10",
    "author": {
@@ -4233,11 +4493,13 @@
    "kind": "skill",
    "name": {
     "vi": "UI/UX Pro Max: Thiết kế giao diện",
-    "en": "UI/UX Pro Max: Interface design"
+    "en": "UI/UX Pro Max: Interface design",
+    "ro": "UI/UX Pro Max: Design de interfețe"
    },
    "description": {
     "vi": "Bộ skill thiết kế giao diện nổi nhất: kho phong cách, bảng màu, cặp font và quy tắc UX để AI dựng trang web, landing page, banner, slide và hệ thống thiết kế đẹp ngay lần đầu. Cần Python 3.",
-    "en": "The most popular interface design skills: a library of styles, palettes, font pairings and UX rules so the AI builds websites, landing pages, banners, slides and design systems that look right first time. Needs Python 3."
+    "en": "The most popular interface design skills: a library of styles, palettes, font pairings and UX rules so the AI builds websites, landing pages, banners, slides and design systems that look right first time. Needs Python 3.",
+    "ro": "Cele mai populare competențe de design pentru interfețe: o bibliotecă de stiluri, palete de culori, combinații de fonturi și reguli UX, pentru ca AI să creeze din prima site-uri, pagini de prezentare, bannere, diapozitive și sisteme de design cu aspect potrivit. Necesită Python 3."
    },
    "version": "1.0.0",
    "author": {
@@ -4284,11 +4546,13 @@
    "kind": "skill",
    "name": {
     "vi": "Vercel: React và web",
-    "en": "Vercel: React and the web"
+    "en": "Vercel: React and the web",
+    "ro": "Vercel: React și dezvoltare web"
    },
    "description": {
     "vi": "Skill chính chủ của Vercel: thực hành tốt nhất cho React và Next.js, React Native, hiệu ứng chuyển trang, nguyên tắc thiết kế giao diện web, viết nội dung rõ ràng, và triển khai lên Vercel.",
-    "en": "Vercel's official skills: React and Next.js best practices, React Native, view transitions, web interface design guidelines, clear writing, and deploying to Vercel."
+    "en": "Vercel's official skills: React and Next.js best practices, React Native, view transitions, web interface design guidelines, clear writing, and deploying to Vercel.",
+    "ro": "Competențele oficiale Vercel: bune practici pentru React și Next.js, React Native, tranziții între vizualizări, recomandări pentru designul interfețelor web, redactare clară și publicare pe Vercel."
    },
    "version": "1.0.0",
    "author": {
@@ -4337,11 +4601,13 @@
    "kind": "skill",
    "name": {
     "vi": "Video Use: Dựng video từ cảnh quay",
-    "en": "Video Use: Edit raw footage"
+    "en": "Video Use: Edit raw footage",
+    "ro": "Video Use: Editarea filmărilor brute"
    },
    "description": {
     "vi": "Skill của Browser Use để AI dựng video từ một thư mục cảnh quay thô: cắt chỗ ngập ngừng và khoảng lặng, chỉnh màu, chèn phụ đề, cùng skill làm video giải thích bằng Manim. Cần Python, ffmpeg.",
-    "en": "Browser Use's skill for editing a folder of raw footage: cut filler words and dead air, grade colour, burn in subtitles, plus a Manim explainer-video skill. Needs Python and ffmpeg."
+    "en": "Browser Use's skill for editing a folder of raw footage: cut filler words and dead air, grade colour, burn in subtitles, plus a Manim explainer-video skill. Needs Python and ffmpeg.",
+    "ro": "Competența Browser Use pentru editarea unui dosar cu filmări brute: elimină ezitările și pauzele, corectează culorile și inserează subtitrări, plus o competență pentru videoclipuri explicative realizate cu Manim. Necesită Python și ffmpeg."
    },
    "version": "1.0.0",
    "author": {
@@ -4383,11 +4649,13 @@
    "kind": "skill",
    "name": {
     "vi": "Lập kế hoạch bằng tệp",
-    "en": "Planning with files"
+    "en": "Planning with files",
+    "ro": "Planificare cu ajutorul fișierelor"
    },
    "description": {
     "vi": "Skill lập kế hoạch kiểu Manus: việc dài được chia thành kế hoạch, ghi chú và tiến độ trong tệp markdown, nên AI không quên mục tiêu giữa chừng và làm tiếp được sau khi gián đoạn.",
-    "en": "Manus-style planning: long tasks keep their plan, findings and progress in markdown files, so the AI does not lose the goal halfway and can pick up after an interruption."
+    "en": "Manus-style planning: long tasks keep their plan, findings and progress in markdown files, so the AI does not lose the goal halfway and can pick up after an interruption.",
+    "ro": "Planificare în stil Manus: sarcinile de durată își păstrează planul, constatările și progresul în fișiere Markdown, astfel încât AI să nu piardă obiectivul pe parcurs și să poată continua după o întrerupere."
    },
    "version": "1.0.0",
    "author": {
@@ -4428,11 +4696,13 @@
    "kind": "skill",
    "name": {
     "vi": "FlowKit: Làm video AI bằng Google Flow",
-    "en": "FlowKit: AI video with Google Flow"
+    "en": "FlowKit: AI video with Google Flow",
+    "ro": "FlowKit: Videoclipuri AI cu Google Flow"
    },
    "description": {
     "vi": "41 skill của FlowKit để AI làm video bằng Google Flow (Veo 3, Omni): viết kịch bản, nhân vật nhất quán, hình cảnh, clip 8 giây, lồng tiếng, nhạc Suno, ghép phim, thumbnail, đăng YouTube. Cần cài FlowKit (máy chủ Python + tiện ích Chrome).",
-    "en": "FlowKit's 41 skills for AI video with Google Flow (Veo 3, Omni): scripts, consistent characters, scene images, 8-second clips, narration, Suno music, final cut, thumbnails, YouTube upload. Needs FlowKit (Python server + Chrome extension)."
+    "en": "FlowKit's 41 skills for AI video with Google Flow (Veo 3, Omni): scripts, consistent characters, scene images, 8-second clips, narration, Suno music, final cut, thumbnails, YouTube upload. Needs FlowKit (Python server + Chrome extension).",
+    "ro": "Cele 41 de competențe FlowKit pentru videoclipuri cu AI în Google Flow (Veo 3, Omni): scenarii, personaje consecvente, imagini de scenă, clipuri de 8 secunde, narațiune, muzică Suno, montaj final, miniaturi și încărcare pe YouTube. Necesită FlowKit (server Python + extensie Chrome)."
    },
    "version": "1.0.0",
    "author": {
@@ -16200,11 +16470,13 @@
    "kind": "skill",
    "name": {
     "vi": "Claude SEO: Kiểm tra và tối ưu SEO",
-    "en": "Claude SEO: Audit and optimise SEO"
+    "en": "Claude SEO: Audit and optimise SEO",
+    "ro": "Claude SEO: Audit și optimizare SEO"
    },
    "description": {
     "vi": "24 skill SEO của Claude SEO: kiểm tra cả website, phân tích từng trang, SEO kỹ thuật và Core Web Vitals, schema, sitemap, nội dung E-E-A-T, SEO địa phương, thương mại điện tử, backlink, SEO cho AI (GEO). Cần Python 3.11 trở lên.",
-    "en": "24 Claude SEO skills: full site audits, single-page analysis, technical SEO and Core Web Vitals, schema, sitemaps, E-E-A-T content, local SEO, ecommerce, backlinks and AI search (GEO). Needs Python 3.11 or newer."
+    "en": "24 Claude SEO skills: full site audits, single-page analysis, technical SEO and Core Web Vitals, schema, sitemaps, E-E-A-T content, local SEO, ecommerce, backlinks and AI search (GEO). Needs Python 3.11 or newer.",
+    "ro": "24 de competențe Claude SEO: audituri complete de site, analiză de pagină, SEO tehnic și Core Web Vitals, date structurate, hărți de site, conținut E-E-A-T, SEO local, comerț electronic, backlinkuri și căutare cu AI (GEO). Necesită Python 3.11 sau o versiune mai nouă."
    },
    "version": "1.0.2",
    "author": {
@@ -16268,11 +16540,13 @@
    "kind": "connector",
    "name": {
     "vi": "Scrapling",
-    "en": "Scrapling"
+    "en": "Scrapling",
+    "ro": "Scrapling"
    },
    "description": {
     "vi": "Cào dữ liệu web bằng Scrapling, thư viện mã nguồn mở hơn 100 nghìn sao: tải trang nhanh giả dạng trình duyệt thật, mở trình duyệt ẩn danh cho trang chạy JavaScript hoặc có Cloudflare, lấy đúng phần cần bằng CSS selector và trả về Markdown gọn cho AI đọc. Chạy ngay trên máy bạn, không cần API key, không tốn phí theo lượt.",
-    "en": "Scrape the web with Scrapling, the 100k-star open-source library: fast fetches that impersonate a real browser, a stealth browser for JavaScript pages and Cloudflare, CSS selectors to keep only what you need, clean Markdown for the AI. Runs on your own machine, no API key, no per-call fees."
+    "en": "Scrape the web with Scrapling, the 100k-star open-source library: fast fetches that impersonate a real browser, a stealth browser for JavaScript pages and Cloudflare, CSS selectors to keep only what you need, clean Markdown for the AI. Runs on your own machine, no API key, no per-call fees.",
+    "ro": "Extrage date de pe web cu Scrapling, biblioteca open-source cu peste 100.000 de stele: descarcă rapid pagini imitând un browser real, folosește un browser discret pentru pagini JavaScript și Cloudflare, selectori CSS pentru a păstra doar informațiile necesare și Markdown curat pentru AI. Rulează pe propriul calculator, fără cheie API și fără taxe per solicitare."
    },
    "version": "1.0.0",
    "author": {
@@ -16308,11 +16582,13 @@
    "kind": "skill",
    "name": {
     "vi": "Scrapling: Skill cào dữ liệu web",
-    "en": "Scrapling: Web scraping skill"
+    "en": "Scrapling: Web scraping skill",
+    "ro": "Scrapling: Competență pentru extragerea datelor de pe web"
    },
    "description": {
     "vi": "Skill chính chủ của Scrapling, thư viện cào web hơn 100 nghìn sao: dạy AI viết mã cào đúng API mới nhất, từ tải một trang, vượt chống bot (Cloudflare), chạy JavaScript, tới spider cào cả site có tạm dừng và chạy tiếp. Cần Python 3.10 trở lên. Dùng tốt nhất với bộ não có shell.",
-    "en": "The official skill for Scrapling, the 100k-star web scraping library: teaches the AI to write scrapers against the current API, from a single fetch, anti-bot bypass (Cloudflare) and JavaScript rendering to full-site spiders with pause and resume. Needs Python 3.10+. Works best on an engine with a shell."
+    "en": "The official skill for Scrapling, the 100k-star web scraping library: teaches the AI to write scrapers against the current API, from a single fetch, anti-bot bypass (Cloudflare) and JavaScript rendering to full-site spiders with pause and resume. Needs Python 3.10+. Works best on an engine with a shell.",
+    "ro": "Competența oficială pentru Scrapling, biblioteca de extragere a datelor web cu peste 100.000 de stele: învață AI să scrie programe de extragere folosind API-ul actual, de la descărcarea unei singure pagini, ocolirea protecțiilor anti-bot (Cloudflare) și randarea JavaScript până la parcurgerea întregului site, cu posibilitatea de a întrerupe și relua. Necesită Python 3.10 sau o versiune mai nouă. Funcționează cel mai bine pe un motor cu shell."
    },
    "version": "1.0.0",
    "author": {
@@ -16353,11 +16629,13 @@
    "kind": "skill",
    "name": {
     "vi": "Paid Ads (Claude Ads): Kiểm tra và tối ưu quảng cáo",
-    "en": "Paid Ads (Claude Ads): Audit and optimise paid ads"
+    "en": "Paid Ads (Claude Ads): Audit and optimise paid ads",
+    "ro": "Paid Ads (Claude Ads): Audit și optimizare a reclamelor plătite"
    },
    "description": {
     "vi": "34 skill quảng cáo của Claude Ads: kiểm tra tài khoản trên 12 nền tảng (Google, Meta, TikTok...), tìm chỗ đốt tiền, tính ROAS và điểm hoà vốn, lên ngân sách, viết nội dung quảng cáo, soát trang đích. Mặc định chỉ đọc, không tự sửa tài khoản. Cần Python 3.11 trở lên.",
-    "en": "34 Claude Ads skills: audit ad accounts on 12 platforms (Google, Meta, TikTok...), find wasted spend, compute ROAS and break-even, plan budgets, write ad copy, review landing pages. Read-only by default, never changes your accounts on its own. Needs Python 3.11 or newer."
+    "en": "34 Claude Ads skills: audit ad accounts on 12 platforms (Google, Meta, TikTok...), find wasted spend, compute ROAS and break-even, plan budgets, write ad copy, review landing pages. Read-only by default, never changes your accounts on its own. Needs Python 3.11 or newer.",
+    "ro": "34 de competențe Claude Ads: auditează conturi de publicitate pe 12 platforme (Google, Meta, TikTok...), identifică cheltuielile irosite, calculează ROAS și pragul de rentabilitate, planifică bugete, redactează texte publicitare și verifică pagini de destinație. În mod implicit, funcționează doar în citire și nu modifică niciodată conturile de la sine. Necesită Python 3.11 sau o versiune mai nouă."
    },
    "version": "1.0.0",
    "author": {
@@ -16431,11 +16709,13 @@
    "kind": "connector",
    "name": {
     "vi": "KakaoTalk PC",
-    "en": "KakaoTalk PC"
+    "en": "KakaoTalk PC",
+    "ro": "KakaoTalk PC"
    },
    "description": {
     "vi": "Cho Javis lái KakaoTalk PC trên máy Windows của bạn: xem phòng chat đang mở, đọc tin, lấy link đã chia sẻ, gửi tin, gửi ảnh, gửi một tin cho nhiều phòng, canh từ khoá trong một phòng. Chỉ chạy khi Javis cài thẳng trên Windows và KakaoTalk PC đang mở, đã đăng nhập, giao diện tiếng Hàn. MCP cộng đồng, không chính thức: trong lúc làm nó mượn chuột, bàn phím và clipboard của máy.",
-    "en": "Let Dexter drive KakaoTalk PC on your Windows machine: see open chat rooms, read messages, pull shared links, send messages and images, send one message to several rooms, watch a room for keywords. Works only when Dexter is installed directly on Windows and KakaoTalk PC is open, signed in and set to Korean. Community MCP, unofficial: while it works it borrows the mouse, keyboard and clipboard."
+    "en": "Let Dexter drive KakaoTalk PC on your Windows machine: see open chat rooms, read messages, pull shared links, send messages and images, send one message to several rooms, watch a room for keywords. Works only when Dexter is installed directly on Windows and KakaoTalk PC is open, signed in and set to Korean. Community MCP, unofficial: while it works it borrows the mouse, keyboard and clipboard.",
+    "ro": "Lasă-l pe Dexter să controleze KakaoTalk PC pe calculatorul tău cu Windows: poate vedea conversațiile deschise, citi mesaje, prelua linkuri partajate, trimite mesaje și imagini, trimite același mesaj în mai multe conversații și urmări cuvinte-cheie într-o conversație. Funcționează numai când Dexter este instalat direct în Windows, iar KakaoTalk PC este deschis, conectat și configurat în coreeană. MCP comunitar, neoficial: cât timp funcționează, folosește mouse-ul, tastatura și clipboardul calculatorului."
    },
    "version": "1.0.0",
    "author": {
