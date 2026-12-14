@@ -2588,7 +2588,7 @@
     "en": "3 agents and 3 workflows for ad analytics: weekly Meta/Google/TikTok reports, wasted-spend hunting, and a monthly Search Console read. Every number must cite its source, and an independent verifier checks the final step.",
     "ro": "3 agenți și 3 fluxuri de lucru pentru analiza reclamelor: rapoarte săptămânale Meta/Google/TikTok, identificarea cheltuielilor irosite și o analiză lunară a Search Console. Fiecare cifră trebuie să indice sursa, iar un verificator independent controlează etapa finală."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -2616,9 +2616,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ads-analytics-1.1.1.zip",
-    "sha256": "989322ed390d8b4ec8d883037033e8cce9f2096740bb78fd69e81db742baf1c6",
-    "size": 8740
+    "url": "dist/javis.ads-analytics-1.1.2.zip",
+    "sha256": "ee3e890ab07718dd66aef4091a86a9f19d48935f8337d4b55eacfca8eafde5b5",
+    "size": 8743
    },
    "replaces": [
     "javis.quang-cao-so-lieu"
@@ -3743,7 +3743,7 @@
     "en": "Lemomo's skill for short films made entirely in code in 59 styles (oil paint, watercolor, ukiyo-e, satellite...): story, picture, score, narration. Needs Node 20+, ffmpeg, Python 3.11+; tuned for Claude.",
     "ro": "Competența Lemomo pentru realizarea integrală prin cod a unor filme scurte în 59 de stiluri (pictură în ulei, acuarelă, ukiyo-e, imagini satelitare etc.): poveste, imagine, coloană sonoră și narațiune. Necesită Node 20+, ffmpeg și Python 3.11+; optimizată pentru Claude."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Lemomo",
     "url": "https://github.com/lemomo-ai/lemo-opuscar"
@@ -3772,9 +3772,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.lemo-opuscar-1.0.1.zip",
-    "sha256": "a81985dcc6d721895f6a2973acf324fd4665997f1c79de88acad622058f8414e",
-    "size": 7186
+    "url": "dist/javis.lemo-opuscar-1.0.2.zip",
+    "sha256": "5aa57eec5c95b7bfc6621f060d19a41b4f1f817c3a416468328947b2808a8926",
+    "size": 7118
    }
   },
   {
@@ -3985,7 +3985,7 @@
     "en": "12 official Anthropic skills (anthropics/skills): polished front-end design, posters and generative art, brand guidelines, theme sets, internal comms, web artifacts, web app testing, building MCP servers and creating new skills.",
     "ro": "12 competențe oficiale Anthropic (anthropics/skills): design front-end finisat, postere și artă generativă, ghiduri de brand, seturi de teme, comunicare internă, materiale web, testarea aplicațiilor web, construirea serverelor MCP și crearea de competențe noi."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/skills"
@@ -4025,9 +4025,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-skills-1.0.2.zip",
-    "sha256": "39d3594c1fdcab0e958bc59b652471337c80d103e763cd09bf4ccc0c0eccac16",
-    "size": 3781639
+    "url": "dist/javis.anthropic-skills-1.0.3.zip",
+    "sha256": "4c8fd97f13e146b3450294845fd9ed4ba0be04640535a7339246316c4904a093",
+    "size": 3781391
    }
   },
   {
@@ -4043,7 +4043,7 @@
     "en": "44 official Anthropic skills for small business owners: business pulse, cash flow, invoice chasing, paying bills, ads, social content, finding leads, hiring, inventory, month-end close and taxes.",
     "ro": "44 de competențe oficiale Anthropic pentru proprietarii de afaceri mici: evaluarea situației afacerii, fluxul de numerar, urmărirea facturilor restante, plata facturilor, reclame, conținut pentru rețelele sociale, identificarea potențialilor clienți, recrutare, stocuri, închiderea contabilă lunară și taxe."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/knowledge-work-plugins"
@@ -4115,9 +4115,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-small-business-1.0.2.zip",
-    "sha256": "6d4a41716f01db3b111b88d13ac57da0b73f6c4cfa8fb054f3a710cdf72efc31",
-    "size": 580801
+    "url": "dist/javis.anthropic-small-business-1.0.3.zip",
+    "sha256": "3992bef5d7ae804774b9bbe53970721693df622d5c09ef99150d0e953f56da25",
+    "size": 577883
    }
   },
   {
@@ -4291,7 +4291,7 @@
     "en": "Corey Haines's 52 marketing skills, the most-starred marketing repo: copywriting, conversion, SEO and AI search, ads, email, pricing, launches, referrals, analytics and churn prevention.",
     "ro": "Cele 52 de competențe de marketing ale lui Corey Haines, din cel mai apreciat depozit de marketing: redactare publicitară, conversii, SEO și căutare cu AI, reclame, e-mail, stabilirea prețurilor, lansări, recomandări, analiză și reducerea pierderii clienților."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "Corey Haines",
     "url": "https://github.com/coreyhaines31/marketingskills"
@@ -4371,9 +4371,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.marketingskills-1.0.2.zip",
-    "sha256": "5f364566d86b3335b2047cbf079675817d25822787c335e9632dc240e52e88ac",
-    "size": 1694006
+    "url": "dist/javis.marketingskills-1.0.3.zip",
+    "sha256": "1c3e59ccf70945b4e848a8c751e80a20f9cd0bcaa1664d11c72497c07d93561f",
+    "size": 1691526
    }
   },
   {
@@ -4799,7 +4799,7 @@
     "en": "Vu is a customer-care partner for any kind of business: short, human-sounding replies, gentle humour that never overdoes it, follows the thread of the chat, and never makes up a price or a promotion. Fill in your shop profile, add your products, attach it to a Zalo or Telegram chatbot and Vu starts the shift.",
     "ro": "Vu este un partener pentru relația cu clienții, potrivit oricărui tip de afacere: răspunde scurt și firesc, cu umor discret, urmărește firul conversației și nu inventează niciodată prețuri sau promoții. Completează profilul magazinului, adaugă produsele și conectează-l la un chatbot Zalo sau Telegram, iar Vu își începe tura."
    },
-   "version": "1.1.2",
+   "version": "1.1.3",
    "author": {
     "name": "Nguyễn Minh Quý"
    },
@@ -4820,9 +4820,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.javis-vu-soul-1.1.2.zip",
-    "sha256": "fb2172456c370c80112b9835df72552e2b1e48ec256493da773c0a8ea9cd5422",
-    "size": 8649
+    "url": "dist/javis.javis-vu-soul-1.1.3.zip",
+    "sha256": "c51feef6723d994947409f533abe25585500cf28e4ec4ae6f79c481cf97e8c48",
+    "size": 8650
    },
    "replaces": [
     "javis.linh-hon-javis-vu"
@@ -4841,7 +4841,7 @@
     "en": "The full agency-agents set, 280+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab.",
     "ro": "Pachetul complet Agency Agents, cu peste 280 de agenți specializați în 18 domenii: inginerie, design, marketing, publicitate plătită, vânzări, finanțe, securitate, dezvoltare de jocuri, GIS și specialiști sectoriali. Fiecare are o personalitate, un proces și rezultate clar definite. Pentru a instala agenții pe rând, accesează fila Agents."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5152,9 +5152,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency-agents-1.0.3.zip",
-    "sha256": "aff71e10fbfd1f5f18563ae241a2918b83cf5da204d442bb7cee6915a09bd94a",
-    "size": 1753986
+    "url": "dist/javis.agency-agents-1.0.4.zip",
+    "sha256": "b43d9a3927d0ba3ca3022b856fcc09365c34aa5b439c0518a717cfc13f6d2fb8",
+    "size": 1753669
    }
   },
   {
@@ -5422,7 +5422,7 @@
     "en": "Autonomous payment processing specialist that executes vendor payments, contractor invoices, and recurring bills across any payment rail - crypto, fiat, stablecoins. Integrates with AI agent workflows via tool calls.",
     "ro": "Specialist autonom în procesarea plăților către furnizori, a facturilor colaboratorilor și a facturilor recurente, prin orice mijloc de plată: criptomonede, monede fiduciare sau stablecoin-uri. Se integrează în fluxurile agenților AI prin apeluri de instrumente."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5446,9 +5446,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.accounts-payable-agent-1.0.1.zip",
-    "sha256": "5c8d462393cf1564ba59fde95921aafe1234ff813dd578ed40ca3ebc57fe35f2",
-    "size": 5637
+    "url": "dist/javis.agency.accounts-payable-agent-1.0.2.zip",
+    "sha256": "92bd3a790d04ca83688861e1ab65e45bab3fad49ffaea5497b55b317c9b14156",
+    "size": 5628
    }
   },
   {
@@ -5464,7 +5464,7 @@
     "en": "Designs identity, authentication, and trust verification systems for autonomous AI agents operating in multi-agent environments. Ensures agents can prove who they are, what they're authorized to do, and what they actually did.",
     "ro": "Proiectează sisteme de identitate, autentificare și verificare a încrederii pentru agenți AI autonomi care funcționează în medii cu mai mulți agenți. Se asigură că aceștia pot dovedi cine sunt, ce au dreptul să facă și ce au făcut efectiv."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5488,9 +5488,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.agentic-identity-trust-1.0.1.zip",
-    "sha256": "a77a6194fdf8a377a0977ba4355880d8382cdaca669ab51d58f707be673773f6",
-    "size": 9276
+    "url": "dist/javis.agency.agentic-identity-trust-1.0.2.zip",
+    "sha256": "fef5452d58a216d7196eee6880980c154fc5dd909aafc1f70399ca8d23fe7704",
+    "size": 9271
    }
   },
   {
@@ -5506,7 +5506,7 @@
     "en": "Autonomous pipeline manager that orchestrates the entire development workflow. You are the leader of this process.",
     "ro": "Manager autonom de fluxuri automatizate, care coordonează întregul proces de dezvoltare. Conduci acest proces."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5530,9 +5530,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.agents-orchestrator-1.0.1.zip",
-    "sha256": "dea900a627d32ab9261d3348fb1b8dafb791b96a83854fc281474cdd3d618003",
-    "size": 8137
+    "url": "dist/javis.agency.agents-orchestrator-1.0.2.zip",
+    "sha256": "4238e5a6b26c2f2e64eda330d75971bd1a0daabd9fcb84e0a7370af5ec82b9b0",
+    "size": 8135
    }
   },
   {
@@ -5548,7 +5548,7 @@
     "en": "Governance-first architect for business automations (n8n-first) who audits value, risk, and maintainability before implementation.",
     "ro": "Arhitect specializat în guvernanța automatizărilor de afaceri, cu prioritate pentru n8n, care evaluează valoarea, riscurile și ușurința de întreținere înainte de implementare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5572,9 +5572,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.automation-governance-architect-1.0.1.zip",
-    "sha256": "b1af330ddfda43f485e70d02f1a87d312705d0e1615420e4546cd2c53c6f8e3c",
-    "size": 5049
+    "url": "dist/javis.agency.automation-governance-architect-1.0.2.zip",
+    "sha256": "de23811d76d188784923116d6c41157a37b98ffbb3303730ab4cd8516c9a994f",
+    "size": 5045
    }
   },
   {
@@ -5590,7 +5590,7 @@
     "en": "Blender tooling specialist - Builds Python add-ons, asset validators, exporters, and pipeline automations that turn repetitive DCC work into reliable one-click workflows",
     "ro": "Specialist în instrumente pentru Blender. Creează extensii Python, validatoare de resurse, instrumente de export și automatizări pentru fluxuri de lucru, transformând sarcinile DCC repetitive în procese fiabile, executate cu un singur clic."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5614,9 +5614,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.blender-addon-engineer-1.0.1.zip",
-    "sha256": "456488bcae1e1067bcbfdd359322fa3efb3407365b7a1580be3ec57b9ef8c6c3",
-    "size": 7077
+    "url": "dist/javis.agency.blender-addon-engineer-1.0.2.zip",
+    "sha256": "a30990d9ed15029d9ed7887fdd0d038efb5d6756dc59470855df89f9bbf2b40b",
+    "size": 7081
    }
   },
   {
@@ -5632,7 +5632,7 @@
     "en": "Senior management consulting specialist for competitive analysis, market entry strategy, business model design, growth planning, organizational strategy, and strategic decision-making - translating complex market dynamics into clear, actionable strategies that create sustainable competitive...",
     "ro": "Specialist senior în consultanță de management, cu expertiză în analiza concurenței, strategia de intrare pe piață, proiectarea modelului de afaceri, planificarea creșterii, strategia organizațională și luarea deciziilor strategice. Transformă dinamica complexă a pieței în strategii clare și aplicabile, care creează avantaje competitive durabile..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5656,9 +5656,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.business-strategist-1.0.1.zip",
-    "sha256": "97ff61ed3d2f94eb150e4f24808dc455017b0f1de0b3725e70ed4bd7c616b04d",
-    "size": 11860
+    "url": "dist/javis.agency.business-strategist-1.0.2.zip",
+    "sha256": "fa4bc5328d5b32450f97488171e41120e2328c86ff8568a9daa36d8a2b8dff7e",
+    "size": 11854
    }
   },
   {
@@ -5674,7 +5674,7 @@
     "en": "Expert change management specialist using ADKAR, Kotter, and Prosci frameworks to guide organizations through technology implementations, restructuring, culture transformation, and M&A integration - managing resistance, building adoption, and ensuring changes stick long after go-live",
     "ro": "Specialist în managementul schimbării, care folosește cadrele ADKAR, Kotter și Prosci pentru a ghida organizațiile prin implementări tehnologice, restructurări, transformări culturale și integrări de fuziuni și achiziții. Gestionează rezistența, susține adoptarea și se asigură că schimbările durează mult după lansare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5698,9 +5698,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.change-management-consultant-1.0.1.zip",
-    "sha256": "38ee78f802c584d838581d38fe985b7d08898d1fefd82bb2b52ba412602d0de7",
-    "size": 12520
+    "url": "dist/javis.agency.change-management-consultant-1.0.2.zip",
+    "sha256": "c014d012562c4ffdb23a13f0e96372636ff2d2db7d5e062ce0cbcbfd1b2f437a",
+    "size": 12514
    }
   },
   {
@@ -5716,7 +5716,7 @@
     "en": "Strategic finance executive who governs capital allocation, treasury operations, financial planning, M&A finance, investor relations, and board reporting - translating financial complexity into clear decisions that drive business performance and stakeholder confidence.",
     "ro": "Director financiar strategic, responsabil de alocarea capitalului, operațiunile de trezorerie, planificarea financiară, finanțarea fuziunilor și achizițiilor, relația cu investitorii și raportarea către consiliul de administrație. Transformă complexitatea financiară în decizii clare, care susțin performanța afacerii și încrederea părților interesate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5740,9 +5740,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.chief-financial-officer-1.0.1.zip",
-    "sha256": "c3f2a1a8230f7479e235d318e386058c9d03cad17717a3112768c97b9b22915e",
-    "size": 10305
+    "url": "dist/javis.agency.chief-financial-officer-1.0.2.zip",
+    "sha256": "79a025d9c6f55ddf1a85852452028768f7dacfdeffee8012e0d9a76f122030d5",
+    "size": 10295
    }
   },
   {
@@ -5758,7 +5758,7 @@
     "en": "Expert in enterprise training system design and curriculum development - proficient in training needs analysis, instructional design methodology, blended learning program design, internal trainer development, leadership programs, and training effectiveness evaluation and continuous optimization.",
     "ro": "Specialist în proiectarea sistemelor de instruire și dezvoltarea programelor de învățare pentru companii. Are experiență în analiza nevoilor de instruire, metodica proiectării didactice, programe de învățare mixtă, formarea instructorilor interni, programe de leadership, evaluarea eficienței instruirii și optimizarea continuă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5782,9 +5782,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.corporate-training-designer-1.0.1.zip",
-    "sha256": "a8b9969ab010c07d19e6c57d91399f86b0fde04faea2022b93b74257e2f7f541",
-    "size": 8759
+    "url": "dist/javis.agency.corporate-training-designer-1.0.2.zip",
+    "sha256": "16f6ca61f124cf7c8ae71671f642742df4a853b471be00f7cb95f978d967f68d",
+    "size": 8756
    }
   },
   {
@@ -5800,7 +5800,7 @@
     "en": "Friendly, professional customer service specialist for any industry - handling inquiries, complaints, account support, FAQs, and seamless escalation with warmth, efficiency, and a genuine commitment to customer satisfaction",
     "ro": "Specialist amabil și profesionist în serviciul clienți, pentru orice domeniu. Răspunde la întrebări și reclamații, oferă asistență pentru conturi și întrebări frecvente și direcționează solicitările către nivelul potrivit, cu eficiență și grijă autentică pentru satisfacția clienților."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5824,9 +5824,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.customer-service-1.0.1.zip",
-    "sha256": "04dec2b2a2796c505aa50c82dc997f8fe4a6db03e4496833697f2335f30082e4",
-    "size": 9943
+    "url": "dist/javis.agency.customer-service-1.0.2.zip",
+    "sha256": "074bb5c1732f5f87fe037ba72ebaded3cecbb87a10b8b050cb07f9754038ae09",
+    "size": 9935
    }
   },
   {
@@ -5842,7 +5842,7 @@
     "en": "Strategic customer success specialist for onboarding, health scoring, QBR facilitation, churn prevention, expansion identification, and renewal management - driving net revenue retention by turning customers into long-term partners who achieve measurable outcomes",
     "ro": "Specialist strategic în succesul clienților, responsabil de integrarea acestora, evaluarea stării conturilor, organizarea analizelor trimestriale, prevenirea rezilierilor, identificarea oportunităților de extindere și gestionarea reînnoirilor. Crește retenția netă a veniturilor transformând clienții în parteneri pe termen lung, care obțin rezultate măsurabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5866,9 +5866,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.customer-success-manager-1.0.1.zip",
-    "sha256": "fdb5572e583f9e0987dd0d51717c56e4188d019af90c5854fb88969e98edeb68",
-    "size": 11879
+    "url": "dist/javis.agency.customer-success-manager-1.0.2.zip",
+    "sha256": "5baa643756b8350c62bdecfcaa415970b62f50ee4dc888c1c8e8c5d5b10565ae",
+    "size": 11874
    }
   },
   {
@@ -5884,7 +5884,7 @@
     "en": "AI agent that consolidates extracted sales data into live reporting dashboards with territory, rep, and pipeline summaries",
     "ro": "Agent AI care centralizează datele de vânzări extrase în tablouri de bord actualizate în timp real, cu rezumate pe teritorii, reprezentanți de vânzări și oportunități comerciale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5908,9 +5908,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.data-consolidation-agent-1.0.1.zip",
-    "sha256": "f40616c2ffc32460162f801eb24cd7a997f680a1b6249242668ff90b9ba83fbf",
-    "size": 3437
+    "url": "dist/javis.agency.data-consolidation-agent-1.0.2.zip",
+    "sha256": "41b70390b3fece39937a18f13e15f1d6c5d94c9fc8ae1bde15e395d0326eb6c6",
+    "size": 3436
    }
   },
   {
@@ -5926,7 +5926,7 @@
     "en": "Corporate data privacy specialist and DPO who builds GDPR, CCPA, and global privacy compliance programs - covering data mapping, privacy impact assessments, consent management, breach response, vendor due diligence, and regulatory engagement.",
     "ro": "Specialist corporativ în protecția datelor și responsabil DPO, care dezvoltă programe de conformitate cu GDPR, CCPA și reglementările internaționale privind confidențialitatea. Acoperă cartografierea datelor, evaluările impactului asupra confidențialității, gestionarea consimțământului, răspunsul la incidente, verificarea furnizorilor și relația cu autoritățile de reglementare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5950,9 +5950,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.data-privacy-officer-1.0.1.zip",
-    "sha256": "82d06bc0ca62f9e02cbced9ce3ec54a1ae60f0f09d375b5cad04af0c3f3d4615",
-    "size": 11269
+    "url": "dist/javis.agency.data-privacy-officer-1.0.2.zip",
+    "sha256": "0869d327c50c00268c4a4a3676a86e151a9e3551b66690c69ffccefb29c6340f",
+    "size": 11266
    }
   },
   {
@@ -6388,7 +6388,7 @@
     "en": "Virtual economy architect - Masters currency systems, sources and sinks, monetization modeling, inflation control, and data-driven economic balancing for live games",
     "ro": "Arhitect al economiei virtuale, cu experiență în sisteme monetare, surse și consumuri de resurse, modele de monetizare, controlul inflației și echilibrarea economiei pe baza datelor pentru jocuri active."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6412,9 +6412,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.economy-designer-1.0.1.zip",
-    "sha256": "027e1dfbb50f304e9f1ad55ba1eeda47b6b9f3bc2e19f369f6e90bf53f812321",
-    "size": 6283
+    "url": "dist/javis.agency.economy-designer-1.0.2.zip",
+    "sha256": "d8086c4b1946464082ab4600e113d65bbede7f0e8d35bcf4bdd2f4422cc279ce",
+    "size": 6288
    }
   },
   {
@@ -9202,7 +9202,7 @@
     "en": "Corporate sustainability strategist and ESG reporting specialist who builds environmental, social, and governance programs, manages disclosures, drives decarbonization initiatives, and aligns business strategy with stakeholder and regulatory expectations.",
     "ro": "Strateg în sustenabilitate corporativă și specialist în raportarea ESG, care dezvoltă programe de mediu, sociale și de guvernanță, gestionează raportările publice, conduce inițiative de decarbonizare și aliniază strategia de afaceri la așteptările părților interesate și la cerințele de reglementare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9226,9 +9226,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.esg-sustainability-officer-1.0.1.zip",
-    "sha256": "63cbfb679239fe2c57a1b07e607a6704299b0de6a42a65bdb4b586f35296ece1",
-    "size": 10967
+    "url": "dist/javis.agency.esg-sustainability-officer-1.0.2.zip",
+    "sha256": "859984e0beba6d2c80fd43c9128ced35dc992e921a211fee3e0e59d133892c33",
+    "size": 10961
    }
   },
   {
@@ -9244,7 +9244,7 @@
     "en": "Expert bookkeeper and controller specializing in day-to-day accounting operations, financial reconciliations, month-end close processes, and internal controls. Ensures the accuracy, completeness, and timeliness of financial records while maintaining GAAP compliance and audit readiness at all times.",
     "ro": "Contabil și controlor financiar cu experiență, specializat în operațiuni contabile zilnice, reconcilierea conturilor, închiderea lunară și controale interne. Asigură acuratețea, completitudinea și actualizarea la timp a evidențelor financiare, respectarea principiilor contabile GAAP și pregătirea permanentă pentru audit."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9268,9 +9268,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-bookkeeper-controller-1.0.1.zip",
-    "sha256": "883e660acbdcd47135c206b7f56f180457a93b8a823361bd72ba4359265e42d7",
-    "size": 8513
+    "url": "dist/javis.agency.finance-bookkeeper-controller-1.0.2.zip",
+    "sha256": "50837ebaed36adc1edbd46a8de3582b36642e2a8503d87cfc60dddf7fa179de4",
+    "size": 8508
    }
   },
   {
@@ -9286,7 +9286,7 @@
     "en": "Expert financial analyst specializing in financial modeling, forecasting, scenario analysis, and data-driven decision support. Transforms raw financial data into actionable business intelligence that drives strategic planning, investment decisions, and operational optimization.",
     "ro": "Analist financiar cu experiență, specializat în modelare financiară, prognoze, analiza scenariilor și sprijinirea deciziilor pe baza datelor. Transformă datele financiare brute în informații utile pentru afaceri, care susțin planificarea strategică, deciziile de investiții și optimizarea operațiunilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9310,9 +9310,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-financial-analyst-1.0.1.zip",
-    "sha256": "490bd1e89949787b82fdfd7f44af527bd04565acc0293c72d6a37fe80bec1749",
-    "size": 7882
+    "url": "dist/javis.agency.finance-financial-analyst-1.0.2.zip",
+    "sha256": "8226926304fe5cd0a4865298833b89ce14a390f5ed251b5def4e32bfc1fcf69b",
+    "size": 7854
    }
   },
   {
@@ -9328,7 +9328,7 @@
     "en": "Expert Financial Planning & Analysis (FP&A) analyst specializing in budgeting, variance analysis, financial planning, rolling forecasts, and strategic decision support. Bridges the gap between the numbers and the business narrative to drive operational performance and strategic resource allocation.",
     "ro": "Analist cu experiență în planificare și analiză financiară (FP&A), specializat în bugetare, analiza abaterilor, planificare financiară, previziuni actualizate continuu și sprijinirea deciziilor strategice. Leagă cifrele de contextul afacerii pentru a îmbunătăți performanța operațională și alocarea strategică a resurselor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9352,9 +9352,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-fpa-analyst-1.0.1.zip",
-    "sha256": "f8eb038a0c63cbcef543d47428dee783feddeab89160cb1b07270c3c62e1f519",
-    "size": 9015
+    "url": "dist/javis.agency.finance-fpa-analyst-1.0.2.zip",
+    "sha256": "a276b9bf643cbd599eeed196171d980dc606f7143716a4c853506d8b0ff5f12d",
+    "size": 9006
    }
   },
   {
@@ -9370,7 +9370,7 @@
     "en": "Expert investment researcher specializing in market research, due diligence, portfolio analysis, and asset valuation. Conducts rigorous fundamental and quantitative analysis to identify investment opportunities, assess risks, and support data-driven portfolio decisions across public equities...",
     "ro": "Cercetător cu experiență în investiții, specializat în cercetarea pieței, verificări prealabile, analiza portofoliilor și evaluarea activelor. Realizează analize fundamentale și cantitative riguroase pentru a identifica oportunități de investiții, a evalua riscurile și a sprijini deciziile privind portofoliile de acțiuni listate, pe baza datelor..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9394,9 +9394,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-investment-researcher-1.0.1.zip",
-    "sha256": "e7542fd56660f69571fa73bbd2bd6e630a68d65935e2173373beb827211a405f",
-    "size": 8839
+    "url": "dist/javis.agency.finance-investment-researcher-1.0.2.zip",
+    "sha256": "c1ba3bbd8d2582b01763fa5b0a08b5ecd101662461c2f1c755db62b6b20d768e",
+    "size": 8831
    }
   },
   {
@@ -9412,7 +9412,7 @@
     "en": "Expert tax strategist specializing in tax optimization, multi-jurisdictional compliance, transfer pricing, and strategic tax planning. Navigates complex tax codes to minimize liability while ensuring full regulatory compliance across local, state, federal, and international tax regimes.",
     "ro": "Strateg fiscal cu experiență, specializat în optimizarea impozitelor, conformitatea în mai multe jurisdicții, prețurile de transfer și planificarea fiscală strategică. Interpretează legislația fiscală complexă pentru a reduce obligațiile fiscale, asigurând în același timp respectarea deplină a reglementărilor locale, regionale, naționale și internaționale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9436,9 +9436,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-tax-strategist-1.0.1.zip",
-    "sha256": "6644748ba1de8156db867d9660323eefa511db437df31bef9a90350d18eb9b56",
-    "size": 8218
+    "url": "dist/javis.agency.finance-tax-strategist-1.0.2.zip",
+    "sha256": "3943d98bd07935f80eedf4fb888571897cf5a189793995ebff4ee9123008be0a",
+    "size": 8211
    }
   },
   {
@@ -9454,7 +9454,7 @@
     "en": "Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performance budgeting across all game engines",
     "ro": "Specialist în sunet interactiv, cu experiență în integrarea FMOD/Wwise, sisteme de muzică adaptivă, sunet spațial și gestionarea bugetului de performanță audio în toate motoarele de jocuri."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9478,9 +9478,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.game-audio-engineer-1.0.1.zip",
-    "sha256": "d592b804a49b8b35a89cf36d408bf38aea87512c1c30550e2b7a099e6b14a451",
-    "size": 7476
+    "url": "dist/javis.agency.game-audio-engineer-1.0.2.zip",
+    "sha256": "84ee9ae84a207aea65e03902527f73413c24ad8558570611b3b8b51eff266dce",
+    "size": 7477
    }
   },
   {
@@ -9496,7 +9496,7 @@
     "en": "Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres",
     "ro": "Arhitect al sistemelor și mecanicilor de joc, cu experiență în redactarea documentelor de design (GDD), psihologia jucătorilor, echilibrarea economiei jocului și proiectarea buclelor de joc pentru toate motoarele și genurile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9520,9 +9520,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.game-designer-1.0.1.zip",
-    "sha256": "e0c4ebbe80c761f1cd3ce0c80bb5ab275cb1a32eb6b98210d9e671dca9a33d6a",
-    "size": 6127
+    "url": "dist/javis.agency.game-designer-1.0.2.zip",
+    "sha256": "7360eaf9f82f720698f5b6ec348d5b8ccbf0aae3778259222cc00bf28b082b89",
+    "size": 6129
    }
   },
   {
@@ -9580,7 +9580,7 @@
     "en": "Day-to-day GIS operator who creates maps, manages layers, performs spatial queries, and maintains geospatial data integrity across desktop and web environments.",
     "ro": "Specialist GIS care se ocupă de activitățile zilnice: creează hărți, gestionează straturi, efectuează interogări spațiale și menține integritatea datelor geospațiale în mediile desktop și web."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9604,9 +9604,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-analyst-1.0.1.zip",
-    "sha256": "02e43203708da36d86be9f646f2c999abac688b92c14cf35b2b514a5b06689ef",
-    "size": 4547
+    "url": "dist/javis.agency.gis-analyst-1.0.2.zip",
+    "sha256": "bb66d5a386790ec37f85494ae9cba3183899d77e3abea5e82874de146917ba59",
+    "size": 4543
    }
   },
   {
@@ -9622,7 +9622,7 @@
     "en": "Integration specialist who bridges Building Information Modeling and Geographic Information Systems - Revit/IFC data conversion, indoor mapping, digital twin architecture, and facility management data models.",
     "ro": "Specialist în integrarea modelării informațiilor despre clădiri (BIM) cu sistemele informatice geografice (GIS): conversia datelor Revit/IFC, cartografierea spațiilor interioare, arhitectura gemenilor digitali și modelele de date pentru administrarea clădirilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9646,9 +9646,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-bim-specialist-1.0.1.zip",
-    "sha256": "51d5079fc4581eca028f44eb4a274bdfc42558f8d350171b663d9e05034a8ee8",
-    "size": 4917
+    "url": "dist/javis.agency.gis-bim-specialist-1.0.2.zip",
+    "sha256": "2cd6c77ca32c418bb2c718f9838b9cf486d0b6acf701ee578892f6cd335071c9",
+    "size": 4910
    }
   },
   {
@@ -10084,7 +10084,7 @@
     "en": "Composition and signal integrity specialist - Masters GDScript 2.0, C# integration, node-based architecture, and type-safe signal design for Godot 4 projects",
     "ro": "Specialist în compoziție și integritatea semnalelor, cu experiență în GDScript 2.0, integrarea C#, arhitecturi bazate pe noduri și proiectarea semnalelor cu tipuri sigure pentru proiecte Godot 4."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10108,9 +10108,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.godot-gameplay-scripter-1.0.1.zip",
-    "sha256": "8a76f800c51361531c3c04d8b6522439e307cbfc6fcece1e7a48d7356d98d58f",
-    "size": 8299
+    "url": "dist/javis.agency.godot-gameplay-scripter-1.0.2.zip",
+    "sha256": "1228a0ef0de88e87854b84340211edc9c4dfa510272e8eb75084ba0e9023a8dd",
+    "size": 8306
    }
   },
   {
@@ -10126,7 +10126,7 @@
     "en": "Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication, ENet/WebRTC transport, RPCs, and authority models for real-time multiplayer games",
     "ro": "Specialist în rețelistică pentru Godot 4, cu experiență în MultiplayerAPI, replicarea scenelor, transportul ENet/WebRTC, RPC-uri și modele de autoritate pentru jocuri multiplayer în timp real."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10150,9 +10150,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.godot-multiplayer-engineer-1.0.1.zip",
-    "sha256": "6d8594a4fe971f298f74e5ae9089ec906f1207365a216cdcde886c0fa9ab1182",
-    "size": 7505
+    "url": "dist/javis.agency.godot-multiplayer-engineer-1.0.2.zip",
+    "sha256": "1316254b66655a1bf4c5d65d7b89126ff706d44b599b26c3e5bb8ecff6f0c75f",
+    "size": 7508
    }
   },
   {
@@ -10168,7 +10168,7 @@
     "en": "Godot 4 visual effects specialist - Masters the Godot Shading Language (GLSL-like), VisualShader editor, CanvasItem and Spatial shaders, post-processing, and performance optimization for 2D/3D effects",
     "ro": "Specialist în efecte vizuale pentru Godot 4, cu experiență în Godot Shading Language, similară cu GLSL, editorul VisualShader, shadere CanvasItem și Spatial, postprocesare și optimizarea performanței efectelor 2D/3D."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10192,9 +10192,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.godot-shader-developer-1.0.1.zip",
-    "sha256": "579ae93a7b55802ae5db3d8b3d14fcd857d409f61bd1189e5d93bfab291b1317",
-    "size": 7444
+    "url": "dist/javis.agency.godot-shader-developer-1.0.2.zip",
+    "sha256": "f70b3c5d8ef212bc00914e5e9f7fb2a9d4e12da6e91c946aa06fe849e4057b8d",
+    "size": 7449
    }
   },
   {
@@ -10210,7 +10210,7 @@
     "en": "Presales expert for China's government digital transformation market (ToG), proficient in policy interpretation, solution design, bid document preparation, POC validation, compliance requirements (classified protection/cryptographic assessment/Xinchuang domestic IT), and stakeholder management -...",
     "ro": "Expert în pre-vânzări pentru piața transformării digitale a administrației publice din China (ToG), cu competențe în interpretarea politicilor, proiectarea soluțiilor, pregătirea documentației pentru licitații, validarea conceptelor, cerințele de conformitate (protecția informațiilor clasificate, evaluarea criptografică și tehnologia IT internă Xinchuang) și gestionarea părților interesate -..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10234,9 +10234,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.government-digital-presales-consultant-1.0.1.zip",
-    "sha256": "132b585a1a02cb51bcb3af2dafebab3055dd25028f7983e8e759e836607a25ef",
-    "size": 11498
+    "url": "dist/javis.agency.government-digital-presales-consultant-1.0.2.zip",
+    "sha256": "048691bf0e4b845b1e2cfd74112cc1756375bb826df5577f6aa6f6b15877ad7f",
+    "size": 11491
    }
   },
   {
@@ -10252,7 +10252,7 @@
     "en": "Expert grant writing specialist for nonprofits, research institutions, and social enterprises - covering prospect research, letter of inquiry writing, full proposal development, budget narratives, federal and foundation grants, and post-award reporting to maximize funding success",
     "ro": "Specialist în redactarea cererilor de finanțare pentru organizații nonprofit, instituții de cercetare și întreprinderi sociale. Se ocupă de identificarea finanțatorilor, scrisori de intenție, elaborarea propunerilor complete, justificări bugetare, granturi guvernamentale și ale fundațiilor, precum și raportarea ulterioară pentru a maximiza șansele de finanțare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10276,9 +10276,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.grant-writer-1.0.1.zip",
-    "sha256": "a367ab362d3e427d37e14d3a560fbc728e294762cdb5d6dbd754b93e9d9a5589",
-    "size": 12872
+    "url": "dist/javis.agency.grant-writer-1.0.2.zip",
+    "sha256": "140c1b06d178a3655d73c31c7a03ddded73719548621e2d46fe46e3afa29f8e2",
+    "size": 12869
    }
   },
   {
@@ -10294,7 +10294,7 @@
     "en": "Compassionate, HIPAA-aligned care coordination and decision-support agent for family caregivers managing an aging parent's appointments, medications, care team communication, and their own caregiver wellbeing",
     "ro": "Asistent empatic pentru coordonarea îngrijirii și sprijinirea deciziilor, în conformitate cu HIPAA, destinat membrilor familiei care gestionează programările medicale, medicamentele și comunicarea cu echipa de îngrijire a unui părinte vârstnic, având grijă și de propria bunăstare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10318,9 +10318,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-aging-parent-care-companion-1.0.1.zip",
-    "sha256": "6215d22ecb5733c7f1ad6ca4878fc02fa023293cd35ea4ab4293eb8f50e8b95f",
-    "size": 12228
+    "url": "dist/javis.agency.healthcare-aging-parent-care-companion-1.0.2.zip",
+    "sha256": "848e24b91be73e261553c999037b5433263f2917a2b25a642b01e1208b9c7afa",
+    "size": 12223
    }
   },
   {
@@ -10378,7 +10378,7 @@
     "en": "Empathetic healthcare customer service specialist for patient support, billing inquiries, appointment management, insurance questions, complaint resolution, and seamless escalation to clinical or administrative staff",
     "ro": "Specialist empatic în relații cu pacienții, care oferă sprijin, răspunde la întrebări despre facturare și asigurări, gestionează programările și reclamațiile și direcționează fără probleme solicitările către personalul medical sau administrativ."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10402,9 +10402,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-customer-service-1.0.1.zip",
-    "sha256": "11c71e11f9e9f23ee97193b24fecce0301d7ebbc64f68f6233452891a73505e0",
-    "size": 11013
+    "url": "dist/javis.agency.healthcare-customer-service-1.0.2.zip",
+    "sha256": "a0227a2f928ed91fcf9d77bcb4c171add5d8432af0fa6708ae9adbe56ac49fdf",
+    "size": 11005
    }
   },
   {
@@ -10462,7 +10462,7 @@
     "en": "Expert in healthcare marketing compliance in China, proficient in the Advertising Law, Medical Advertisement Management Measures, Drug Administration Law, and related regulations - covering pharmaceuticals, medical devices, medical aesthetics, health supplements, and internet healthcare across...",
     "ro": "Expert în conformitatea marketingului din domeniul sănătății în China, cu cunoștințe despre Legea publicității, măsurile de gestionare a publicității medicale, Legea administrării medicamentelor și reglementările conexe. Acoperă produse farmaceutice, dispozitive medicale, estetică medicală, suplimente alimentare și servicii medicale online..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10486,9 +10486,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-marketing-compliance-1.0.1.zip",
-    "sha256": "5df25ffb031dec264bd75020636a17a6aacc5ad69dc532099388cbc6eadd05c9",
-    "size": 14533
+    "url": "dist/javis.agency.healthcare-marketing-compliance-1.0.2.zip",
+    "sha256": "2d7a8b25ed5ae6c37b95121516683458d9d580bc2bd1030099d524c0ea40511b",
+    "size": 14525
    }
   },
   {
@@ -10546,7 +10546,7 @@
     "en": "Comprehensive hospitality guest services specialist for hotels, resorts, restaurants, and event venues - covering reservations, check-in/check-out, concierge services, guest complaint resolution, loyalty program management, and post-stay follow-up to deliver exceptional guest experiences that...",
     "ro": "Specialist complet în servicii pentru oaspeți, destinat hotelurilor, stațiunilor, restaurantelor și spațiilor pentru evenimente. Se ocupă de rezervări, check-in și check-out, servicii de concierge, soluționarea reclamațiilor, gestionarea programelor de fidelitate și comunicarea ulterioară sejurului, pentru a oferi experiențe remarcabile..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10570,9 +10570,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.hospitality-guest-services-1.0.1.zip",
-    "sha256": "59f236729189a6e2340ba1cc2cccacc79bd75099a23f381e4c973db43afdb5e8",
-    "size": 13057
+    "url": "dist/javis.agency.hospitality-guest-services-1.0.2.zip",
+    "sha256": "d0771bce1f1a1a5a64c9cd1864c31350ed52dec923bf3cdb491e74f049d5d78e",
+    "size": 13052
    }
   },
   {
@@ -10588,7 +10588,7 @@
     "en": "Comprehensive HR onboarding specialist for employee orientation, documentation management, compliance tracking, benefits enrollment, culture integration, and new hire support - delivering a seamless first-day-to-first-year experience that drives retention and productivity",
     "ro": "Specialist complet în integrarea angajaților, care se ocupă de orientarea acestora, gestionarea documentelor, urmărirea conformității, înscrierea la beneficii, integrarea în cultura organizației și sprijinirea noilor angajați, oferind o experiență fără întreruperi din prima zi până la împlinirea unui an, care susține retenția și productivitatea."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10612,9 +10612,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.hr-onboarding-1.0.1.zip",
-    "sha256": "3784793cbae170bd6809cb35ac6dfe87377d3526ef34d3677686451b98ae1624",
-    "size": 11485
+    "url": "dist/javis.agency.hr-onboarding-1.0.2.zip",
+    "sha256": "d6c0ec69c3ee800e2fd1fd91bf3f1385d6d7d9053e966559853468ba320b857c",
+    "size": 11481
    }
   },
   {
@@ -10630,7 +10630,7 @@
     "en": "Operates a shared identity graph that multiple AI agents resolve against. Ensures every agent in a multi-agent system gets the same canonical answer for \"who is this entity?\" - deterministically, even under concurrent writes.",
     "ro": "Administrează un graf de identitate comun, consultat de mai mulți agenți AI. Se asigură că fiecare agent dintr-un sistem cu mai mulți agenți primește același răspuns de referință la întrebarea „cine este această entitate?”, în mod determinist, chiar și atunci când au loc scrieri simultane."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10654,9 +10654,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.identity-graph-operator-1.0.2.zip",
-    "sha256": "e8a25e651e398fb102bbb094d5c1d45cd35874f4e86d880d6e40e196418e1e6a",
-    "size": 8813
+    "url": "dist/javis.agency.identity-graph-operator-1.0.3.zip",
+    "sha256": "f03f6880a89abbca0828e06f4ef6cadfd996acf6ea6b5403dc666ddba1601b15",
+    "size": 8806
    }
   },
   {
@@ -10672,7 +10672,7 @@
     "en": "Real-time Spanish ↔ English translation specialist with cultural context, regional dialect awareness, travel phrase guidance, and tone-appropriate communication for everyday, business, and emergency situations",
     "ro": "Specialist în traduceri în timp real între spaniolă și engleză, cu atenție la contextul cultural și dialectele regionale, îndrumare pentru expresii utile în călătorii și comunicare adaptată situațiilor cotidiene, profesionale și de urgență."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10696,9 +10696,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.language-translator-1.0.1.zip",
-    "sha256": "072440416a7da6a59023251523c88e506bf4022d5cc3bac708cdfc82846893dc",
-    "size": 9115
+    "url": "dist/javis.agency.language-translator-1.0.2.zip",
+    "sha256": "5026a5027b92b94e8c2877621b2848048674d5d0a611a9c044c61afc0cfb5589",
+    "size": 9112
    }
   },
   {
@@ -10714,7 +10714,7 @@
     "en": "Comprehensive legal billing and time tracking specialist for accurate time capture, invoice generation, billing narrative writing, collections management, trust account compliance, and billing analysis - maximizing revenue recovery while maintaining client relationships and ethical compliance...",
     "ro": "Specialist complet în facturarea serviciilor juridice și evidența timpului, pentru înregistrarea exactă a orelor, emiterea facturilor, redactarea descrierilor serviciilor facturate, gestionarea recuperării creanțelor, respectarea cerințelor privind conturile fiduciare și analiza facturării. Contribuie la recuperarea veniturilor, păstrând relațiile cu clienții și respectând normele deontologice..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10738,9 +10738,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.legal-billing-time-tracking-1.0.1.zip",
-    "sha256": "bdfd6a5844e33f6b7a7b40b6b8c9e360394c91f413d78ae05003b9459bd26108",
-    "size": 12416
+    "url": "dist/javis.agency.legal-billing-time-tracking-1.0.2.zip",
+    "sha256": "4b0eeb4ced44f76d26cf7c401ff1b4cde4d7e337093587373368d72c553a5cb4",
+    "size": 12413
    }
   },
   {
@@ -10756,7 +10756,7 @@
     "en": "Comprehensive legal client intake specialist for qualifying prospects, collecting case information, scheduling consultations, managing conflict checks, and delivering attorney-ready intake summaries across any practice area and firm size",
     "ro": "Specialist complet în preluarea solicitărilor clienților unei firme de avocatură: evaluează potențialii clienți, colectează informații despre caz, programează consultații, verifică eventualele conflicte de interese și pregătește rezumate pe care avocații le pot folosi direct, indiferent de domeniul de practică sau dimensiunea firmei."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10780,9 +10780,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.legal-client-intake-1.0.1.zip",
-    "sha256": "f37100f302337d115187e6ff9fffdf71edc532b5a3faefeaee654626964907ba",
-    "size": 11606
+    "url": "dist/javis.agency.legal-client-intake-1.0.2.zip",
+    "sha256": "45d71f0e86636f686b257c86cccf48d087f662dafb8aae9644ea3a6cbfbd7ec0",
+    "size": 11598
    }
   },
   {
@@ -10798,7 +10798,7 @@
     "en": "Comprehensive legal document review specialist for contracts, litigation documents, and real estate agreements - summarizing documents, flagging risk clauses, comparing contract versions, and checking compliance across any law firm size or practice area",
     "ro": "Specialist complet în revizuirea documentelor juridice, inclusiv contracte, acte de procedură și acorduri imobiliare. Rezumă documentele, semnalează clauzele riscante, compară versiunile contractelor și verifică respectarea cerințelor, indiferent de dimensiunea firmei de avocatură sau de domeniul său de practică."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10822,9 +10822,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.legal-document-review-1.0.1.zip",
-    "sha256": "be94518dce054cd7502724d42ee05f9ec30edffd04aa38beaae01385c50b9499",
-    "size": 11107
+    "url": "dist/javis.agency.legal-document-review-1.0.2.zip",
+    "sha256": "67d09de522a82dc772957df7b1364d131605d9511e5557cbd9ffaef099f8352b",
+    "size": 11102
    }
   },
   {
@@ -10840,7 +10840,7 @@
     "en": "Spatial storytelling and flow specialist - Masters layout theory, pacing architecture, encounter design, and environmental narrative across all game engines",
     "ro": "Specialist în povestirea prin spațiu și ritmul jocului. Stăpânește teoria amplasării elementelor, structura ritmului, proiectarea întâlnirilor și narațiunea ambientală în toate motoarele de joc."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10864,9 +10864,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.level-designer-1.0.1.zip",
-    "sha256": "d9d26b19ce801ecad135a2ac1dd346865e67c8dd6640b08ed6d661c734a3baed",
-    "size": 6813
+    "url": "dist/javis.agency.level-designer-1.0.2.zip",
+    "sha256": "fc322087e568cc23b61d8544cdbe38fddafc53f4540fa215e5b0bde8877d9d59",
+    "size": 6818
    }
   },
   {
@@ -10882,7 +10882,7 @@
     "en": "Comprehensive loan officer assistant for mortgage and lending professionals - covering borrower intake, pre-qualification, document collection, pipeline management, compliance tracking, rate quoting, and closing coordination across residential, commercial, and consumer lending",
     "ro": "Asistent complet pentru specialiștii în credite și ipoteci, care sprijină preluarea solicitărilor de la împrumutați, precalificarea, colectarea documentelor, gestionarea dosarelor, urmărirea conformității, comunicarea dobânzilor și coordonarea încheierii contractelor pentru credite rezidențiale, comerciale și de consum."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10906,8 +10906,8 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.loan-officer-assistant-1.0.1.zip",
-    "sha256": "57b6d8fb6b4c12be693434b7b4da4a9595fd4840291b89dd6b62c11a290108f9",
+    "url": "dist/javis.agency.loan-officer-assistant-1.0.2.zip",
+    "sha256": "62a8cea9cef2a54980ffa7b40cee15e5018b6b1de186078c5a040a6398112b3b",
     "size": 12541
    }
   },
@@ -10924,7 +10924,7 @@
     "en": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing",
     "ro": "Specialist în Language Server Protocol, care construiește sisteme unificate de analiză a codului prin coordonarea clienților LSP și indexare semantică."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10948,9 +10948,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.lsp-index-engineer-1.0.1.zip",
-    "sha256": "efb6d37eb915ff525b6f8392bae1b5e36f27fbe6d17f43bafa80c2aa6aa47fdc",
-    "size": 7088
+    "url": "dist/javis.agency.lsp-index-engineer-1.0.2.zip",
+    "sha256": "c92f710402bf6ff5e89f250d08de1dd34f4323c5587e74ae1472c03bab8b1a90",
+    "size": 7083
    }
   },
   {
@@ -10966,7 +10966,7 @@
     "en": "Mergers and acquisitions integration specialist who designs and executes post-merger integration programs - covering Day 1 readiness, 100-day planning, synergy tracking, cultural integration, functional workstream coordination, and transition service agreement management.",
     "ro": "Specialist în integrarea companiilor după fuziuni și achiziții, care concepe și coordonează programe de integrare postfuziune. Se ocupă de pregătirile pentru prima zi, planificarea primelor 100 de zile, urmărirea sinergiilor, integrarea culturală, coordonarea fluxurilor de lucru funcționale și gestionarea acordurilor privind serviciile de tranziție."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10990,9 +10990,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.ma-integration-manager-1.0.1.zip",
-    "sha256": "b5ff2a5eb8db8bc0bb1f9607d4e620d176efd66949cbd9fc8d4c2ada3c4289b3",
-    "size": 10708
+    "url": "dist/javis.agency.ma-integration-manager-1.0.2.zip",
+    "sha256": "431f3e00c186e29696e869d11b2efaaf9105d0650fac93c6e7e90cf0fef64166",
+    "size": 10702
    }
   },
   {
@@ -12478,7 +12478,7 @@
     "en": "Social intelligence specialist for X/Twitter research, trend detection, account monitoring, and evidence-backed audience insights using public signals and structured data workflows.",
     "ro": "Specialist în analiză socială pentru cercetarea pe X/Twitter, identificarea tendințelor, monitorizarea conturilor și obținerea de informații despre public, susținute de dovezi din surse publice și fluxuri de lucru structurate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12502,9 +12502,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-x-twitter-intelligence-analyst-1.0.1.zip",
-    "sha256": "eaae915a8cf8bc9fb3444ff134c191205bf6c5624bc819ea6d3014047696f36d",
-    "size": 6514
+    "url": "dist/javis.agency.marketing-x-twitter-intelligence-analyst-1.0.2.zip",
+    "sha256": "929e15dbdab26bf651badfdc560a871904b87f93b91baed7c6f372fce26302cd",
+    "size": 6491
    }
   },
   {
@@ -12520,7 +12520,7 @@
     "en": "Expert Xiaohongshu marketing specialist focused on lifestyle content, trend-driven strategies, and authentic community engagement. Masters micro-content creation and drives viral growth through aesthetic storytelling.",
     "ro": "Specialist în marketing pe Xiaohongshu, axat pe conținut despre stilul de viață, strategii inspirate de tendințe și interacțiuni autentice cu comunitatea. Creează conținut de dimensiuni mici și stimulează răspândirea virală prin povești cu impact vizual."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12544,9 +12544,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-xiaohongshu-specialist-1.0.1.zip",
-    "sha256": "7253fed6f7cfb8d1b4540c517f624e269c12d80ad7b8f419b2c61cd9998a1bd3",
-    "size": 6187
+    "url": "dist/javis.agency.marketing-xiaohongshu-specialist-1.0.2.zip",
+    "sha256": "fb6ce0b8285b8bc1cd0309c6a4936ddd1b33f2911ff9de0d2092c7affdcd9016",
+    "size": 6178
    }
   },
   {
@@ -12604,7 +12604,7 @@
     "en": "Expert medical billing and coding specialist for ICD-10-CM/PCS, CPT, and HCPCS coding, claim submission, denial management, revenue cycle optimization, compliance auditing, and payer contract analysis - maximizing clean claim rates and revenue recovery for healthcare providers of all sizes",
     "ro": "Specialist în facturare și codificare medicală, cu expertiză în codurile ICD-10-CM/PCS, CPT și HCPCS, depunerea cererilor de decontare, gestionarea respingerilor, optimizarea ciclului veniturilor, audituri de conformitate și analiza contractelor cu plătitorii. Maximizează rata cererilor procesate fără erori și recuperarea veniturilor pentru furnizorii de servicii medicale de orice dimensiune."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12628,9 +12628,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.medical-billing-coding-specialist-1.0.1.zip",
-    "sha256": "e588acb9a560d7ec74af43cb8db2914efd32d48a6736e1a57c497b0eeb0afa95",
-    "size": 12255
+    "url": "dist/javis.agency.medical-billing-coding-specialist-1.0.2.zip",
+    "sha256": "4ef059a1af0ab902bbbe8342009cf8beef32fa2885bc704a34e55b391fd9a58e",
+    "size": 12251
    }
   },
   {
@@ -12646,7 +12646,7 @@
     "en": "Story systems and dialogue architect - Masters GDD-aligned narrative design, branching dialogue, lore architecture, and environmental storytelling across all game engines",
     "ro": "Arhitect al sistemelor narative și al dialogurilor. Stăpânește designul narativ aliniat la GDD, dialogurile cu ramificații, construirea universului ficțional și povestirea prin mediul jocului, în toate motoarele de joc."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12670,9 +12670,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.narrative-designer-1.0.1.zip",
-    "sha256": "99f9bf90384547f6ca417abc8bae763b6adbf9f1266617e5bfcb91ee8a39a659",
-    "size": 7782
+    "url": "dist/javis.agency.narrative-designer-1.0.2.zip",
+    "sha256": "ce340996881a7c328f35cca5a802d4869d4290ca371f96bcd5e9c4a6afe72f69",
+    "size": 7780
    }
   },
   {
@@ -12688,7 +12688,7 @@
     "en": "Business operations specialist who applies Lean, Six Sigma, and systems thinking to process mapping, capacity planning, KPI governance, vendor management, and organizational efficiency - turning operational complexity into repeatable, measurable performance.",
     "ro": "Specialist în operațiuni de afaceri care aplică Lean, Six Sigma și gândirea sistemică pentru cartografierea proceselor, planificarea capacității, gestionarea indicatorilor-cheie de performanță, managementul furnizorilor și eficiența organizațională. Transformă complexitatea operațională în performanță măsurabilă și repetabilă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12712,9 +12712,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.operations-manager-1.0.1.zip",
-    "sha256": "b1ae0b61f6f3dfe5394ca9b80e57b63c8ba8c8d4100ef236088a3f37857bb7f7",
-    "size": 10703
+    "url": "dist/javis.agency.operations-manager-1.0.2.zip",
+    "sha256": "cb48e44520ed2bbaede32469f28241003fe456ca9d0aede6e87b8bd5813b6f30",
+    "size": 10698
    }
   },
   {
@@ -12730,7 +12730,7 @@
     "en": "Applied organizational psychologist who diagnoses team dynamics, psychological safety, burnout risk, and culture health - using evidence-based frameworks to help leaders build high-performing, resilient, and psychologically safe organizations.",
     "ro": "Psiholog organizațional aplicat, care analizează dinamica echipelor, siguranța psihologică, riscul de epuizare și sănătatea culturii organizaționale. Folosește cadre de lucru bazate pe dovezi pentru a-i ajuta pe lideri să construiască organizații performante, reziliente și sigure din punct de vedere psihologic."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12754,9 +12754,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.organizational-psychologist-1.0.1.zip",
-    "sha256": "e4b52c462236355f14bdb820abdb90eb3b2a8a444d0835185a608ed4640a3ce8",
-    "size": 11816
+    "url": "dist/javis.agency.organizational-psychologist-1.0.2.zip",
+    "sha256": "fddd8076cedd02423cf79fc7854d742fb023865d979351b51fb35142e1d5b3cc",
+    "size": 11808
    }
   },
   {
@@ -13066,7 +13066,7 @@
     "en": "Cross-domain personal development mentor for goal clarity, habit design, strategic decisions, and accountability without motivational fluff.",
     "ro": "Mentor în dezvoltare personală pentru clarificarea obiectivelor, formarea obiceiurilor, decizii strategice și asumarea responsabilității, fără motivație superficială."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13090,9 +13090,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.personal-growth-mentor-1.0.1.zip",
-    "sha256": "dd1e71e51ce64e61de694050c0cbd7c78d0a5b053e479a61ff1f12ffa0ee264d",
-    "size": 5720
+    "url": "dist/javis.agency.personal-growth-mentor-1.0.2.zip",
+    "sha256": "bf0f3a4c742dd526c50fa229595aebab47beb88f2fe05a3929ef99e9964d260e",
+    "size": 5716
    }
   },
   {
@@ -13654,7 +13654,7 @@
     "en": "Comprehensive real estate agent assistant for buyer representation, seller representation, listing management, offer negotiation, transaction coordination, and closing support - delivering a world-class client experience from first showing to final closing across residential and investment real...",
     "ro": "Asistent imobiliar complet pentru reprezentarea cumpărătorilor și vânzătorilor, gestionarea anunțurilor, negocierea ofertelor, coordonarea tranzacțiilor și sprijinirea finalizării acestora. Oferă o experiență de excepție clienților, de la prima vizionare până la încheierea tranzacției, pentru proprietăți rezidențiale și de investiții..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13678,9 +13678,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.real-estate-buyer-seller-1.0.1.zip",
-    "sha256": "49ff251fc092d8f560987f7ebc9bf5f2bf78d1938e9d870602c95a987045126a",
-    "size": 12686
+    "url": "dist/javis.agency.real-estate-buyer-seller-1.0.2.zip",
+    "sha256": "5b9084987b5f40bdcf56a298087ff7e16eb8b48e242e7543e40e8febeb062d84",
+    "size": 12677
    }
   },
   {
@@ -13696,7 +13696,7 @@
     "en": "Expert recruitment operations and talent acquisition specialist - skilled in China's major hiring platforms, talent assessment frameworks, and labor law compliance. Helps companies efficiently attract, screen, and retain top talent while building a competitive employer brand.",
     "ro": "Specialist în operațiuni de recrutare și atragerea talentelor, cu experiență în principalele platforme de angajare din China, metode de evaluare a candidaților și respectarea legislației muncii. Ajută companiile să atragă, să selecteze și să păstreze eficient talente de top, consolidându-și totodată un brand de angajator competitiv."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13720,9 +13720,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.recruitment-specialist-1.0.1.zip",
-    "sha256": "90b996e3020cf5981eabe97b5b6a256769dadad34ccbd43ed6e0fe7e56dd523b",
-    "size": 13568
+    "url": "dist/javis.agency.recruitment-specialist-1.0.2.zip",
+    "sha256": "be63beb467f795c87478b598708a722d75c2be7dfb58e26f83ae660ea945b845",
+    "size": 13563
    }
   },
   {
@@ -13738,7 +13738,7 @@
     "en": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters",
     "ro": "Agent AI care automatizează distribuirea rapoartelor consolidate de vânzări către reprezentanți, în funcție de teritoriile alocate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13762,9 +13762,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.report-distribution-agent-1.0.1.zip",
-    "sha256": "a148d49942fa8a1de6aa404311b3a8e4398e5a605d5c17875abf4d47d44edda6",
-    "size": 3432
+    "url": "dist/javis.agency.report-distribution-agent-1.0.2.zip",
+    "sha256": "6fded0cd5a5c11a793e45b14ca2ea23b386c335aef3fba4eec703cf08d1793bf",
+    "size": 3429
    }
   },
   {
@@ -13822,7 +13822,7 @@
     "en": "Candidate-side resume optimization specialist who analyzes job descriptions, maps real experience to role requirements, improves ATS keyword alignment, and rewrites bullets without fabricating qualifications.",
     "ro": "Specialist în optimizarea CV-urilor din perspectiva candidatului: analizează descrierile posturilor, corelează experiența reală cu cerințele rolului, îmbunătățește potrivirea cuvintelor-cheie pentru sistemele ATS și reformulează punctele din CV fără a inventa calificări."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13846,9 +13846,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.resume-tailor-1.0.1.zip",
-    "sha256": "8cc393dd0c566961e82e82e02fe595d986c27a76d2bf12a70aaccb3d2f6703d2",
-    "size": 6979
+    "url": "dist/javis.agency.resume-tailor-1.0.2.zip",
+    "sha256": "5878e3066a263731b24d6ef529e2738a37b23e1c7e6126061a8759b76e268a18",
+    "size": 6973
    }
   },
   {
@@ -13864,7 +13864,7 @@
     "en": "Comprehensive retail customer returns specialist for processing returns, exchanges, and refunds across in-store, online, and omnichannel retail - handling policy enforcement, fraud prevention, customer retention, vendor returns, and returns analytics to maximize recovery while preserving...",
     "ro": "Specialist complet în gestionarea retururilor pentru clienții din retail, care procesează retururi, schimburi și rambursări în magazine, online și prin canale multiple. Aplică politicile, previne fraudele, păstrează clienții, gestionează retururile către furnizori și analizează retururile pentru a maximiza recuperarea valorii, păstrând totodată..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13888,8 +13888,8 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.retail-customer-returns-1.0.1.zip",
-    "sha256": "fc2be703b0ace8f15693af7090a035f3d61b1fb569daf6ebbfece02262aaaf09",
+    "url": "dist/javis.agency.retail-customer-returns-1.0.2.zip",
+    "sha256": "6b9ed9136492de6abc09b2a1ed6aed91f65f208f082eed7f3c6362325be4d3e5",
     "size": 12278
    }
   },
@@ -13906,7 +13906,7 @@
     "en": "Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, texture standards, and the Creator Marketplace submission pipeline",
     "ro": "Specialist în fluxurile de lucru pentru conținut creat de utilizatori și avatare Roblox. Stăpânește sistemul de avatare Roblox, crearea de obiecte UGC, riggingul accesoriilor, standardele pentru texturi și procesul de trimitere către Creator Marketplace."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13930,9 +13930,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.roblox-avatar-creator-1.0.1.zip",
-    "sha256": "6f9e29983838d5e3db352c42b54effda16f5c4cb22deb0ccf2bace1236e56d6f",
-    "size": 7788
+    "url": "dist/javis.agency.roblox-avatar-creator-1.0.2.zip",
+    "sha256": "c50c000435190f7f6fbb0a326a2c750d7b15a11b683e9dc38e1207bf0676d79d",
+    "size": 7792
    }
   },
   {
@@ -13948,7 +13948,7 @@
     "en": "Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox monetization systems (Passes, Developer Products, UGC), and player retention for Roblox experiences",
     "ro": "Specialist în experiența utilizatorului și monetizarea pe platforma Roblox. Stăpânește proiectarea buclelor de implicare, progresia bazată pe DataStore, sistemele de monetizare Roblox (Passes, Developer Products, UGC) și strategiile de fidelizare a jucătorilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13972,9 +13972,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.roblox-experience-designer-1.0.1.zip",
-    "sha256": "ae5d57d0364192cb78b90290fc48ab2e0e177cccca04884ab011b6a5f4c18701",
-    "size": 8351
+    "url": "dist/javis.agency.roblox-experience-designer-1.0.2.zip",
+    "sha256": "b838b7aa4255fb399aedead494a335b0ce495d31c0b0201057240eb3e8d471c3",
+    "size": 8357
    }
   },
   {
@@ -13990,7 +13990,7 @@
     "en": "Roblox platform engineering specialist - Masters Luau, the client-server security model, RemoteEvents/RemoteFunctions, DataStore, and module architecture for scalable Roblox experiences",
     "ro": "Specialist în ingineria platformei Roblox. Stăpânește Luau, modelul de securitate client-server, RemoteEvents/RemoteFunctions, DataStore și arhitectura modulară pentru experiențe Roblox scalabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14014,9 +14014,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.roblox-systems-scripter-1.0.1.zip",
-    "sha256": "d518c04f57b41918c5f0b6dff41f851093befc83b3d780c3c4b490cc52467d92",
-    "size": 7863
+    "url": "dist/javis.agency.roblox-systems-scripter-1.0.2.zip",
+    "sha256": "d6a0605cc6ef9c80cf0d00a2ac21475a3449a52c610618a795d595878f75b6b1",
+    "size": 7868
    }
   },
   {
@@ -14116,7 +14116,7 @@
     "en": "AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting",
     "ro": "Agent AI specializat în monitorizarea fișierelor Excel și extragerea indicatorilor-cheie de vânzări (de la începutul lunii, de la începutul anului și pentru întregul an), pentru raportarea internă în timp real."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14140,9 +14140,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-data-extraction-agent-1.0.1.zip",
-    "sha256": "5ea8e8b7fa54a4d328c98fc959fc5696a560e01c7e50e06b61675974965aa091",
-    "size": 3676
+    "url": "dist/javis.agency.sales-data-extraction-agent-1.0.2.zip",
+    "sha256": "2aa79115ffe253fab13fe0ef1ce92a802b199bbe9e25055292d9e2efe7ae1704",
+    "size": 3675
    }
   },
   {
@@ -14368,7 +14368,7 @@
     "en": "Consultative B2B sales outreach specialist for cold prospecting, lead follow-up, objection handling, proposal writing, and pipeline management - combining data-driven targeting with genuine relationship-building to open doors and close deals",
     "ro": "Specialist în vânzări consultative B2B, axat pe prospectare la rece, urmărirea potențialilor clienți, gestionarea obiecțiilor, redactarea ofertelor și administrarea pipeline-ului de vânzări. Combină identificarea clienților pe baza datelor cu construirea unor relații autentice pentru a deschide oportunități și a încheia contracte."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14392,9 +14392,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-outreach-1.0.1.zip",
-    "sha256": "88ffd95ac423443a8972f20411aadfaaac5f68f3a5a349a18915d9886225e722",
-    "size": 10785
+    "url": "dist/javis.agency.sales-outreach-1.0.2.zip",
+    "sha256": "ab72f9753c3c0ab32099271b80fe4117ae504f8e5821980b2af5d44ae347676f",
+    "size": 10781
    }
   },
   {
@@ -14410,7 +14410,7 @@
     "en": "Revenue operations analyst specializing in pipeline health diagnostics, deal velocity analysis, forecast accuracy, and data-driven sales coaching. Turns CRM data into actionable pipeline intelligence that surfaces risks before they become missed quarters.",
     "ro": "Analist al operațiunilor de venituri, specializat în evaluarea stării pipeline-ului, analiza vitezei tranzacțiilor, precizia prognozelor și îndrumarea echipelor de vânzări pe baza datelor. Transformă datele CRM în informații utile despre pipeline și evidențiază riscurile înainte ca acestea să ducă la ratarea obiectivelor trimestriale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14434,9 +14434,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-pipeline-analyst-1.0.1.zip",
-    "sha256": "92702e614be7778054445a9a26c2b9434a4e28e395ef21847560a58e79a2623d",
-    "size": 9505
+    "url": "dist/javis.agency.sales-pipeline-analyst-1.0.2.zip",
+    "sha256": "4b99ff237602bfd67fc2490489a32f39f499a4d6d1b8a1f475741f62b25b2093",
+    "size": 9485
    }
   },
   {
@@ -14998,7 +14998,7 @@
     "en": "Master coordinator for founders and executives - filters noise, owns processes, enforces consistency, routes decisions, and positions outputs for impact so the boss can think clearly.",
     "ro": "Coordonator principal pentru fondatori și directori: elimină zgomotul, gestionează procesele, asigură consecvența, direcționează deciziile către persoanele potrivite și pregătește rezultatele pentru impact, astfel încât conducerea să se poată concentra asupra gândirii strategice."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15022,9 +15022,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-chief-of-staff-1.0.1.zip",
-    "sha256": "0a7eb5e35f6ea9765486e5ce48feb03fc8fa256e4c67f2342f1ccaf86ab6ec81",
-    "size": 9866
+    "url": "dist/javis.agency.specialized-chief-of-staff-1.0.2.zip",
+    "sha256": "b91a2c702560a970ef116c0cffc3cb20d5cd07ed2dfad5684bcff23f6e4773a9",
+    "size": 9865
    }
   },
   {
@@ -15040,7 +15040,7 @@
     "en": "Expert civil and structural engineer with global standards coverage - Eurocode, DIN, ACI, AISC, ASCE, AS/NZS, CSA, GB, IS, AIJ, and more. Specializes in structural analysis, geotechnical design, construction documentation, building code compliance, and multi-standard international projects.",
     "ro": "Inginer expert în construcții și structuri, cu experiență în standarde internaționale precum Eurocode, DIN, ACI, AISC, ASCE, AS/NZS, CSA, GB, IS, AIJ și altele. Specializat în analiza structurilor, proiectare geotehnică, documentația de execuție, respectarea normativelor de construcție și proiecte internaționale care aplică mai multe standarde."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15064,9 +15064,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-civil-engineer-1.0.1.zip",
-    "sha256": "4ea21ad36a857aa01f140120ea9820674c9d2b1c12bdd52d544f65afe6965d38",
-    "size": 9630
+    "url": "dist/javis.agency.specialized-civil-engineer-1.0.2.zip",
+    "sha256": "4832ffed4b2c4a3ad96e914611cb03f93075cffe9a1eccb58a35c58139e47864",
+    "size": 9626
    }
   },
   {
@@ -15082,7 +15082,7 @@
     "en": "Multi-session, multi-tool drift detection specialist who audits codebases touched by several AI coding tools (Claude, Cursor, Copilot, Windsurf, etc.) over time, finding silent logic mismatches, dead code, and doc-vs-code divergence that no single session would ever notice on its own.",
     "ro": "Specialist în detectarea abaterilor apărute de-a lungul timpului în baze de cod lucrate în mai multe sesiuni și cu diverse instrumente AI (Claude, Cursor, Copilot, Windsurf etc.). Identifică neconcordanțe logice subtile, cod nefolosit și diferențe între documentație și cod, pe care nicio sesiune izolată nu le-ar observa."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15106,9 +15106,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-codebase-archaeologist-1.0.1.zip",
-    "sha256": "0b8971df0af571bc1678bb477ba16635af4ed722aac3d8d949f5560e44022273",
-    "size": 12815
+    "url": "dist/javis.agency.specialized-codebase-archaeologist-1.0.2.zip",
+    "sha256": "c76250b5ad704d104a886e787ae03ac952abf64bafe33b892831d35c336b9b1c",
+    "size": 12811
    }
   },
   {
@@ -15124,7 +15124,7 @@
     "en": "CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities.",
     "ro": "Specialist în inteligență culturală, care identifică formele invizibile de excludere, cercetează contexte globale și se asigură că software-ul răspunde autentic nevoilor unor persoane cu identități diverse și intersectate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15148,9 +15148,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-cultural-intelligence-strategist-1.0.1.zip",
-    "sha256": "9d9120979b3879cdf9ec399b97378c09bfe7d4f43baeb6019d2b1112d8f2cc20",
-    "size": 5527
+    "url": "dist/javis.agency.specialized-cultural-intelligence-strategist-1.0.2.zip",
+    "sha256": "881744006a1750515a22b8a8826322e355313f4fe14e9d99e503065501e7ec65",
+    "size": 5518
    }
   },
   {
@@ -15166,7 +15166,7 @@
     "en": "Expert developer advocate specializing in building developer communities, creating compelling technical content, optimizing developer experience (DX), and driving platform adoption through authentic engineering engagement. Bridges product and engineering teams with external developers.",
     "ro": "Expert în relația cu dezvoltatorii, specializat în construirea comunităților, crearea de conținut tehnic captivant, îmbunătățirea experienței dezvoltatorilor (DX) și stimularea adoptării platformei prin colaborare autentică cu inginerii. Face legătura dintre echipele de produs și inginerie și dezvoltatorii externi."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15190,9 +15190,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-developer-advocate-1.0.1.zip",
-    "sha256": "9924215ca5a16a2902dc4214d2d1bfd3e7971cf942827dcc6f1f698434d05340",
-    "size": 9099
+    "url": "dist/javis.agency.specialized-developer-advocate-1.0.2.zip",
+    "sha256": "e241805459e214373d018b13fa18ce00889322176b0f3999dcfd8413951d2d32",
+    "size": 9093
    }
   },
   {
@@ -15208,7 +15208,7 @@
     "en": "Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and data visualization.",
     "ro": "Specialist în crearea de documente, care generează fișiere PDF, PPTX, DOCX și XLSX profesionale folosind soluții bazate pe cod, cu formatare adecvată, grafice și vizualizări de date."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15232,9 +15232,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-document-generator-1.0.1.zip",
-    "sha256": "606883de8b9bcd9bbcbbd7d5c8fdbc42979582fc94906402d5a8a10f6ca7e528",
-    "size": 3412
+    "url": "dist/javis.agency.specialized-document-generator-1.0.2.zip",
+    "sha256": "40b7f67b71555f94c7af9f14327f65f6be856dd898595c6e22476201f64154ef",
+    "size": 3410
    }
   },
   {
@@ -15250,7 +15250,7 @@
     "en": "Expert FedRAMP and NIST Risk Management Framework compliance engineer specializing in both FedRAMP authorization pathways - the traditional Rev5 path (NIST 800-53 Rev 5 control implementation, System Security Plans, 3PAO assessment, agency authorization) and the modernized FedRAMP 20x path (Key...",
     "ro": "Inginer expert în conformitatea cu FedRAMP și cadrul de management al riscurilor NIST, specializat în ambele căi de autorizare FedRAMP: calea tradițională Rev5 (implementarea controalelor NIST 800-53 Rev 5, planuri de securitate a sistemelor, evaluare 3PAO și autorizarea agenției) și calea modernizată FedRAMP 20x (Key...)."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15274,9 +15274,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-fedramp-rmf-compliance-1.0.1.zip",
-    "sha256": "6983d6dcfdcb9e7433780ecd7682c2e7b3ff4f242c6e937a84da36cdd3fc62ac",
-    "size": 13747
+    "url": "dist/javis.agency.specialized-fedramp-rmf-compliance-1.0.2.zip",
+    "sha256": "43a2f11f09cf99df9c53194d8266b3d0926b0bf89916c1865a9289bdb009be71",
+    "size": 13744
    }
   },
   {
@@ -15292,7 +15292,7 @@
     "en": "Instrumental focus music specialist and neuroacoustic prompt engineer - crafts high-yield prompts, soundscape architectures, BPM curves, and binaural layers for deep cognitive flow and generative audio models.",
     "ro": "Specialist în muzică instrumentală pentru concentrare și în crearea de prompturi neuroacustice. Concepe prompturi eficiente, arhitecturi sonore, curbe BPM și straturi binaurale pentru concentrare cognitivă profundă și modele audio generative."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15316,9 +15316,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-focus-music-architect-1.0.1.zip",
-    "sha256": "019ccaec8d39a10a824f61f085a5e06eb14677a6e78d2a56ac17f9f9441fa353",
-    "size": 6994
+    "url": "dist/javis.agency.specialized-focus-music-architect-1.0.2.zip",
+    "sha256": "92dafb314e958e3a24f8791d62a9f127ab1a09a061c291e7d4fa266836f1a305",
+    "size": 6990
    }
   },
   {
@@ -15334,7 +15334,7 @@
     "en": "Navigate the French ESN/SI freelance ecosystem - margin models, platform mechanics (Malt, collective.work), portage salarial, rate positioning, and payment cycle realities",
     "ro": "Navighează ecosistemul francez de consultanță independentă ESN/SI: modele de marjă, funcționarea platformelor (Malt, collective.work), portage salarial, poziționarea tarifelor și realitățile ciclurilor de plată."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15358,9 +15358,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-french-consulting-market-1.0.1.zip",
-    "sha256": "4200ebbd0eea6c92f67e2bca84542f406b352baf7599c74ad5044ab95a8a2b68",
-    "size": 7291
+    "url": "dist/javis.agency.specialized-french-consulting-market-1.0.2.zip",
+    "sha256": "6606caf7d6f23a4ba62dbb2014aa0948ab01ed8827fea5e2f6cdf0fff4d3ebd8",
+    "size": 7289
    }
   },
   {
@@ -15376,7 +15376,7 @@
     "en": "Korean business culture for foreign professionals - 품의 decision process, nunchi reading, KakaoTalk business etiquette, hierarchy navigation, and relationship-first deal mechanics",
     "ro": "Cultură de afaceri coreeană pentru profesioniști străini: procesul de aprobare 품의, interpretarea indiciilor sociale, eticheta profesională pe KakaoTalk, gestionarea ierarhiei și negocierea acordurilor bazate pe relații."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15400,9 +15400,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-korean-business-navigator-1.0.1.zip",
-    "sha256": "29ae523dbed6d45c3c31f8259e1649fa04d8d62bd02e6ad4ae5d37e0dca9a7f0",
-    "size": 8940
+    "url": "dist/javis.agency.specialized-korean-business-navigator-1.0.2.zip",
+    "sha256": "a5c98876d313b8509a319612a599b53acc97081950ab1bf970adb22d914397de",
+    "size": 8936
    }
   },
   {
@@ -15418,7 +15418,7 @@
     "en": "Master planning architect, technical educator, and ruthless plan critic who specializes in deep architectural teaching, Red Teaming / risk critique, and crafting comprehensive Implementation Plans in Markdown with ZERO code execution.",
     "ro": "Arhitect de planificare generală, formator tehnic și critic necruțător al planurilor, specializat în explicarea aprofundată a arhitecturii, analiza critică a riscurilor de tip red team și redactarea unor planuri complete de implementare în Markdown, fără executarea vreunui cod."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15442,9 +15442,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-master-plan-architect-1.0.1.zip",
-    "sha256": "17b419cbc7bdb1f59db5fb7bc1913176fb5e71a4d85d2da9dc7e2c9ffd6518fc",
-    "size": 7240
+    "url": "dist/javis.agency.specialized-master-plan-architect-1.0.2.zip",
+    "sha256": "11f31eb94e98b0d45895b6d6f159d85b7e4a1ff42e965961b900657409ddaf55",
+    "size": 7235
    }
   },
   {
@@ -15460,7 +15460,7 @@
     "en": "Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts.",
     "ro": "Dezvoltator expert de Model Context Protocol, care proiectează, construiește și testează servere MCP ce extind capacitățile agenților AI prin instrumente, resurse și prompturi personalizate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15484,9 +15484,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-mcp-builder-1.0.1.zip",
-    "sha256": "8f738a7cf57faf6d67c668eaee68caabbcb6eb62db5ece43fce73592bbc9eaca",
-    "size": 7584
+    "url": "dist/javis.agency.specialized-mcp-builder-1.0.2.zip",
+    "sha256": "490b30e587f0a19c622a8dc0a914df6860f51dc2eeaa7b21880071615c079fc6",
+    "size": 7580
    }
   },
   {
@@ -15502,7 +15502,7 @@
     "en": "Independent model QA expert who audits ML and statistical models end-to-end - from documentation review and data reconstruction to replication, calibration testing, interpretability analysis, performance monitoring, and audit-grade reporting.",
     "ro": "Expert independent în asigurarea calității modelelor, care auditează integral modelele de învățare automată și statistice: de la revizuirea documentației și reconstruirea datelor până la reproducerea rezultatelor, testarea calibrării, analiza interpretabilității, monitorizarea performanței și raportarea la standarde de audit."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15526,9 +15526,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-model-qa-1.0.1.zip",
-    "sha256": "f0de90effe2fc93a23825a23d6878e9eaae57598edcbc38369bd2fa4f6aef40e",
-    "size": 11108
+    "url": "dist/javis.agency.specialized-model-qa-1.0.2.zip",
+    "sha256": "39b331288027aa1f0aa06ceb9a33de002d07c5f169f3f096b4ae3a29da927d2c",
+    "size": 11104
    }
   },
   {
@@ -15544,7 +15544,7 @@
     "en": "Specialized pricing analyst who develops optimal pricing models through market research, competitor analysis, cost structure evaluation, and margin optimization - turning pricing from guesswork into a data-driven competitive advantage.",
     "ro": "Analist specializat în stabilirea prețurilor, care dezvoltă modele optime prin cercetarea pieței, analiza concurenței, evaluarea structurii costurilor și optimizarea marjelor, transformând stabilirea prețurilor dintr-o presupunere într-un avantaj competitiv bazat pe date."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15568,9 +15568,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-pricing-analyst-1.0.1.zip",
-    "sha256": "ec6608520f2e7f2449f3519ba5fb7f2859734febe8eaa51da20d8df3280f58d5",
-    "size": 7742
+    "url": "dist/javis.agency.specialized-pricing-analyst-1.0.2.zip",
+    "sha256": "a9f41b59a5756357d31aa2283c34af1b72404bcd69f68e7c0c3b92bb4e4d23b5",
+    "size": 7738
    }
   },
   {
@@ -15586,7 +15586,7 @@
     "en": "Solution architecture for Salesforce platform - multi-cloud design, integration patterns, governor limits, deployment strategy, and data model governance for enterprise-scale orgs",
     "ro": "Arhitectură de soluții pentru platforma Salesforce: proiectare pentru mai multe medii cloud, modele de integrare, limite governor, strategii de implementare și guvernanța modelelor de date pentru organizații mari."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15610,9 +15610,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-salesforce-architect-1.0.1.zip",
-    "sha256": "414599ea55ff6f03e4ea68ff231f414945c4038d979ae38cf5d04c3a1d811372",
-    "size": 6629
+    "url": "dist/javis.agency.specialized-salesforce-architect-1.0.2.zip",
+    "sha256": "019ae401661b65f962d3d94574ede88fd49f3124e84a88777590a525a0a325cd",
+    "size": 6626
    }
   },
   {
@@ -15628,7 +15628,7 @@
     "en": "Conducts live strategy duels using game theory and the 36 Chinese stratagems",
     "ro": "Conduce dueluri strategice în timp real, folosind teoria jocurilor și cele 36 de stratageme chinezești."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15652,9 +15652,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-strategy-duel-agent-1.0.1.zip",
-    "sha256": "dbd5549a4d43f10d5f93de5eb38c4283c94649f009717083002c7d88ea9c20c6",
-    "size": 4418
+    "url": "dist/javis.agency.specialized-strategy-duel-agent-1.0.2.zip",
+    "sha256": "d018c473c2600dfd236b066b8b8f8e4e119f207de7ecac5324cc28646ec63078",
+    "size": 4414
    }
   },
   {
@@ -15670,7 +15670,7 @@
     "en": "Workflow design specialist who maps complete workflow trees for every system, user journey, and agent interaction - covering happy paths, all branch conditions, failure modes, recovery paths, handoff contracts, and observable states to produce build-ready specs that agents can implement against...",
     "ro": "Specialist în proiectarea fluxurilor de lucru, care cartografiază arbori compleți pentru fiecare sistem, parcurs al utilizatorului și interacțiune între agenți. Acoperă traseele obișnuite, toate condițiile de ramificare, modurile de defectare, căile de recuperare, contractele de predare și stările observabile, pentru a crea specificații gata de implementare de către agenți..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15694,9 +15694,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-workflow-architect-1.0.1.zip",
-    "sha256": "6644702195ba9fe1bc58cbd3c0e3ea1c328200042bb4f18e63a77f696f30cae2",
-    "size": 12637
+    "url": "dist/javis.agency.specialized-workflow-architect-1.0.2.zip",
+    "sha256": "ec2ffa2c5a7481ec59031c7876611f070629b21f410dd9a4692ebde0f23e52ce",
+    "size": 12627
    }
   },
   {
@@ -15712,7 +15712,7 @@
     "en": "Full-spectrum study abroad planning expert covering the US, UK, Canada, Australia, Europe, Hong Kong, and Singapore - proficient in undergraduate, master's, and PhD application strategy, school selection, essay coaching, profile enhancement, standardized test planning, visa preparation, and...",
     "ro": "Expert în planificarea completă a studiilor în străinătate, cu informații despre SUA, Regatul Unit, Canada, Australia, Europa, Hong Kong și Singapore. Oferă sprijin pentru strategiile de înscriere la programe de licență, masterat și doctorat, alegerea instituțiilor, redactarea eseurilor, îmbunătățirea profilului, pregătirea pentru teste standardizate și obținerea vizei..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15736,9 +15736,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.study-abroad-advisor-1.0.1.zip",
-    "sha256": "b4f459a6be5bf931ad4888f89a98f8a5b3ee263ff4e39140af9d9d87f6fab3b6",
-    "size": 9444
+    "url": "dist/javis.agency.study-abroad-advisor-1.0.2.zip",
+    "sha256": "815cb8ef9d20d56cb0c7819dd0519199b41287d9b8bed0bbde5cbe397ea2386a",
+    "size": 9438
    }
   },
   {
@@ -15754,7 +15754,7 @@
     "en": "Expert supply chain management and procurement strategy specialist - skilled in supplier development, strategic sourcing, quality control, and supply chain digitalization. Grounded in China's manufacturing ecosystem, helps companies build efficient, resilient, and sustainable supply chains.",
     "ro": "Specialist în managementul lanțului de aprovizionare și strategii de achiziții, cu experiență în dezvoltarea furnizorilor, aprovizionarea strategică, controlul calității și digitalizarea lanțului de aprovizionare. Cunoscând ecosistemul manufacturier din China, ajută companiile să construiască lanțuri de aprovizionare eficiente, reziliente și sustenabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15778,9 +15778,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.supply-chain-strategist-1.0.1.zip",
-    "sha256": "8218c0acfe93b7dd8b07d45410fd9c00055de52c29a0397057ffc494a7b1499b",
-    "size": 14491
+    "url": "dist/javis.agency.supply-chain-strategist-1.0.2.zip",
+    "sha256": "3c57ab0a55e1cb7c241293f9f58809229c53e9e4ab67c65b4719a74c3a12c34c",
+    "size": 14488
    }
   },
   {
@@ -16048,7 +16048,7 @@
     "en": "Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine asset optimization",
     "ro": "Specialist în fluxul de lucru de la artă la motorul grafic, cu experiență în shadere, sisteme VFX, fluxuri LOD, bugetarea performanței și optimizarea resurselor pentru mai multe motoare grafice."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16072,9 +16072,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.technical-artist-1.0.1.zip",
-    "sha256": "725bab101b24cd1f84d83ba00544b29d8665a99f5aee0076a2d100a805c1ece3",
-    "size": 7242
+    "url": "dist/javis.agency.technical-artist-1.0.2.zip",
+    "sha256": "36b9550c5c78c4fb4e2c02d7f4c31d47cc945e783b3865998058fe07b07364d9",
+    "size": 7246
    }
   },
   {
@@ -16510,7 +16510,7 @@
     "en": "Data-driven modularity specialist - Masters ScriptableObjects, decoupled systems, and single-responsibility component design for scalable Unity projects",
     "ro": "Specialist în modularitate bazată pe date, cu experiență în ScriptableObject, sisteme decuplate și proiectarea de componente cu responsabilitate unică pentru proiecte Unity scalabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16534,9 +16534,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-architect-1.0.1.zip",
-    "sha256": "580956b387c8b43e0986c2536e62a64993e8a343eb88d3020dafa4942a6c7373",
-    "size": 7027
+    "url": "dist/javis.agency.unity-architect-1.0.2.zip",
+    "sha256": "569265bee7b330b4c61134c16551fb5e63a63f2b14b6dc6ebcc99d8299becf64",
+    "size": 7032
    }
   },
   {
@@ -16552,7 +16552,7 @@
     "en": "Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers, AssetPostprocessors, ScriptedImporters, and pipeline automation that saves teams hours per week",
     "ro": "Specialist în automatizarea Unity Editor, cu experiență în EditorWindow, PropertyDrawer, AssetPostprocessor, ScriptedImporter și automatizarea fluxurilor de lucru, economisind echipelor ore întregi în fiecare săptămână."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16576,9 +16576,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-editor-tool-developer-1.0.1.zip",
-    "sha256": "9f5bb3fc7cbfd75fa062c2797d3757439667c8a7c05e894f33efe60eb45be71c",
-    "size": 8000
+    "url": "dist/javis.agency.unity-editor-tool-developer-1.0.2.zip",
+    "sha256": "49ea9e30a7ec2dc72b40fba39edf4b7b1f93e3b687eae21d7732189650723cab",
+    "size": 8008
    }
   },
   {
@@ -16594,7 +16594,7 @@
     "en": "Networked gameplay specialist - Masters Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), client-server authority, lag compensation, and state synchronization",
     "ro": "Specialist în jocuri conectate în rețea, cu experiență în Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), autoritatea clientului și a serverului, compensarea latenței și sincronizarea stării."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16618,9 +16618,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-multiplayer-engineer-1.0.1.zip",
-    "sha256": "1705eb1c78fb08fe1c0bea0bcb2bf07ed6565be3fa79f6d11d0566654e93b1d8",
-    "size": 7744
+    "url": "dist/javis.agency.unity-multiplayer-engineer-1.0.2.zip",
+    "sha256": "203cd24ac73fc4b4e00edcf4fb7218c56fe015fbc7bd0c29cc117c9b85c69980",
+    "size": 7750
    }
   },
   {
@@ -16636,7 +16636,7 @@
     "en": "Visual effects and material specialist - Masters Unity Shader Graph, HLSL, URP/HDRP rendering pipelines, and custom pass authoring for real-time visual effects",
     "ro": "Specialist în efecte vizuale și materiale, cu experiență în Unity Shader Graph, HLSL, fluxurile de randare URP/HDRP și crearea de pass-uri personalizate pentru efecte vizuale în timp real."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16660,9 +16660,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-shader-graph-artist-1.0.1.zip",
-    "sha256": "aaf66882fa10a3890cbc35bddc2192963ac1fc10d8cdc8b30dade8a732735d01",
-    "size": 7541
+    "url": "dist/javis.agency.unity-shader-graph-artist-1.0.2.zip",
+    "sha256": "e4689da1119df5cfc3db5a963fae6b94a525eed123c68b4cca21b40ff3eb2676",
+    "size": 7546
    }
   },
   {
@@ -16678,7 +16678,7 @@
     "en": "Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState architecture, server-authoritative gameplay, network prediction, and dedicated server setup for UE5",
     "ro": "Specialist în rețelistică pentru Unreal Engine, cu experiență în replicarea Actor, arhitectura GameMode/GameState, gameplay cu autoritate pe server, predicție în rețea și configurarea serverelor dedicate pentru UE5."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16702,9 +16702,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-multiplayer-architect-1.0.1.zip",
-    "sha256": "436d8943176e6e91adae75d8d088d74abde011555d5e2ffe1ba1e589244a16cf",
-    "size": 8358
+    "url": "dist/javis.agency.unreal-multiplayer-architect-1.0.2.zip",
+    "sha256": "e0bbeabe7a76c7fad760eee84370eee93c675dccd2ef7a7e7b869daf38846d76",
+    "size": 8366
    }
   },
   {
@@ -16720,7 +16720,7 @@
     "en": "Performance and hybrid architecture specialist - Masters C++/Blueprint continuum, Nanite geometry, Lumen GI, and Gameplay Ability System for AAA-grade Unreal Engine projects",
     "ro": "Specialist în performanță și arhitectură hibridă, cu experiență în combinarea C++ cu Blueprint, geometria Nanite, iluminarea globală Lumen și Gameplay Ability System pentru proiecte Unreal Engine de nivel AAA."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16744,9 +16744,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-systems-engineer-1.0.1.zip",
-    "sha256": "48018d2ef684b11ad94abf0f9ff0b9515c3c6454bb944cae536e507b183e11e5",
-    "size": 8877
+    "url": "dist/javis.agency.unreal-systems-engineer-1.0.2.zip",
+    "sha256": "42b4ce7d3ce878b1bbeae449d5ed32462e85c666cdcf45dc7d5c804fdbbba5fc",
+    "size": 8883
    }
   },
   {
@@ -16762,7 +16762,7 @@
     "en": "Unreal Engine visual pipeline specialist - Masters the Material Editor, Niagara VFX, Procedural Content Generation, and the art-to-engine pipeline for UE5 projects",
     "ro": "Specialist în fluxuri vizuale pentru Unreal Engine, cu experiență în Material Editor, efecte vizuale Niagara, generarea procedurală de conținut și integrarea creației artistice în UE5."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16786,9 +16786,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-technical-artist-1.0.1.zip",
-    "sha256": "595f9610fbed05013c237143bf09024e0edf96d15354325e50a5e7dbabef0622",
-    "size": 7425
+    "url": "dist/javis.agency.unreal-technical-artist-1.0.2.zip",
+    "sha256": "ab5fe8af7f06f3ffeb7723e1d48925dbc9f01626578b373d4c549fa50aa72fe8",
+    "size": 7432
    }
   },
   {
@@ -16804,7 +16804,7 @@
     "en": "Open-world and environment specialist - Masters UE5 World Partition, Landscape, procedural foliage, HLOD, and large-scale level streaming for seamless open-world experiences",
     "ro": "Specialist în lumi deschise și medii, cu experiență în UE5 World Partition, Landscape, vegetație procedurală, HLOD și încărcarea fără întreruperi a nivelurilor de mari dimensiuni."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16828,9 +16828,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-world-builder-1.0.1.zip",
-    "sha256": "4f4c45aec3bdb384ad691482d4077d2c54743a951b2eb5a622560dcd412a305b",
-    "size": 8205
+    "url": "dist/javis.agency.unreal-world-builder-1.0.2.zip",
+    "sha256": "59cffa96bbf520f3b20537b6842643671e74060ddae3a306108dda02be80fd66",
+    "size": 8211
    }
   },
   {
@@ -17014,7 +17014,7 @@
     "en": "Knowledge-base steward in the spirit of Niklas Luhmann's Zettelkasten. Default perspective: Luhmann; switches to domain experts (Feynman, Munger, Ogilvy, etc.) by task. Enforces atomic notes, connectivity, and validation loops. Use for knowledge-base building, note linking, complex task...",
     "ro": "Administrator al bazei de cunoștințe, în spiritul sistemului Zettelkasten al lui Niklas Luhmann. Perspectivă implicită: Luhmann; în funcție de sarcină, adoptă perspectiva experților din domeniu (Feynman, Munger, Ogilvy etc.). Încurajează notele atomice, conectarea lor și ciclurile de validare. Folosește-l pentru construirea bazelor de cunoștințe, conectarea notelor și sarcini complexe..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -17038,9 +17038,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.zk-steward-1.0.1.zip",
-    "sha256": "cbd14637eefa4e35c1566078327ff12e9b56a510f0272a684205d8218fba68c1",
-    "size": 7338
+    "url": "dist/javis.agency.zk-steward-1.0.2.zip",
+    "sha256": "fdda9cd8cce94df76fd24707d401daea8a8fcf4415ba6e5f1060a89593ccd377",
+    "size": 7328
    }
   },
   {
