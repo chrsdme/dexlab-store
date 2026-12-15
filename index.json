@@ -15418,7 +15418,7 @@
     "en": "Master planning architect, technical educator, and ruthless plan critic who specializes in deep architectural teaching, Red Teaming / risk critique, and crafting comprehensive Implementation Plans in Markdown with ZERO code execution.",
     "ro": "Arhitect de planificare generală, formator tehnic și critic necruțător al planurilor, specializat în explicarea aprofundată a arhitecturii, analiza critică a riscurilor de tip red team și redactarea unor planuri complete de implementare în Markdown, fără executarea vreunui cod."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15431,7 +15431,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-master-plan-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-master-plan-architect.md",
    "license": "MIT",
@@ -15442,9 +15442,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-master-plan-architect-1.0.2.zip",
-    "sha256": "11f31eb94e98b0d45895b6d6f159d85b7e4a1ff42e965961b900657409ddaf55",
-    "size": 7235
+    "url": "dist/javis.agency.specialized-master-plan-architect-1.0.3.zip",
+    "sha256": "9ad75e9c38c555855f25bf15c73cb3a6573b891ab57eb88a2d9585891a5e2dec",
+    "size": 7254
    }
   },
   {
@@ -15460,7 +15460,7 @@
     "en": "Expert Model Context Protocol developer who designs, builds, and tests MCP servers that extend AI agent capabilities with custom tools, resources, and prompts.",
     "ro": "Dezvoltator expert de Model Context Protocol, care proiectează, construiește și testează servere MCP ce extind capacitățile agenților AI prin instrumente, resurse și prompturi personalizate."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15473,7 +15473,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-mcp-builder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-mcp-builder.md",
    "license": "MIT",
@@ -15484,9 +15484,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-mcp-builder-1.0.2.zip",
-    "sha256": "490b30e587f0a19c622a8dc0a914df6860f51dc2eeaa7b21880071615c079fc6",
-    "size": 7580
+    "url": "dist/javis.agency.specialized-mcp-builder-1.0.3.zip",
+    "sha256": "869f847b6874151769cc3cf8801203ef1a3af70b13602bc7d87a604d663a316d",
+    "size": 7599
    }
   },
   {
@@ -15502,7 +15502,7 @@
     "en": "Independent model QA expert who audits ML and statistical models end-to-end - from documentation review and data reconstruction to replication, calibration testing, interpretability analysis, performance monitoring, and audit-grade reporting.",
     "ro": "Expert independent în asigurarea calității modelelor, care auditează integral modelele de învățare automată și statistice: de la revizuirea documentației și reconstruirea datelor până la reproducerea rezultatelor, testarea calibrării, analiza interpretabilității, monitorizarea performanței și raportarea la standarde de audit."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15515,7 +15515,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-model-qa",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-model-qa.md",
    "license": "MIT",
@@ -15526,9 +15526,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-model-qa-1.0.2.zip",
-    "sha256": "39b331288027aa1f0aa06ceb9a33de002d07c5f169f3f096b4ae3a29da927d2c",
-    "size": 11104
+    "url": "dist/javis.agency.specialized-model-qa-1.0.3.zip",
+    "sha256": "52b4190385a073b54f646c64564b7ff24372acc209f00fd615690edcb5f3e0cf",
+    "size": 11125
    }
   },
   {
@@ -15544,7 +15544,7 @@
     "en": "Specialized pricing analyst who develops optimal pricing models through market research, competitor analysis, cost structure evaluation, and margin optimization - turning pricing from guesswork into a data-driven competitive advantage.",
     "ro": "Analist specializat în stabilirea prețurilor, care dezvoltă modele optime prin cercetarea pieței, analiza concurenței, evaluarea structurii costurilor și optimizarea marjelor, transformând stabilirea prețurilor dintr-o presupunere într-un avantaj competitiv bazat pe date."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15557,7 +15557,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-pricing-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-pricing-analyst.md",
    "license": "MIT",
@@ -15568,9 +15568,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-pricing-analyst-1.0.2.zip",
-    "sha256": "a9f41b59a5756357d31aa2283c34af1b72404bcd69f68e7c0c3b92bb4e4d23b5",
-    "size": 7738
+    "url": "dist/javis.agency.specialized-pricing-analyst-1.0.3.zip",
+    "sha256": "181c7ea345bba15ea2fa3541599aa9f8ce3776e8ccc06e1f3588ec371e06d23f",
+    "size": 7755
    }
   },
   {
@@ -15586,7 +15586,7 @@
     "en": "Solution architecture for Salesforce platform - multi-cloud design, integration patterns, governor limits, deployment strategy, and data model governance for enterprise-scale orgs",
     "ro": "Arhitectură de soluții pentru platforma Salesforce: proiectare pentru mai multe medii cloud, modele de integrare, limite governor, strategii de implementare și guvernanța modelelor de date pentru organizații mari."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15599,7 +15599,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-salesforce-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-salesforce-architect.md",
    "license": "MIT",
@@ -15610,9 +15610,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-salesforce-architect-1.0.2.zip",
-    "sha256": "019ae401661b65f962d3d94574ede88fd49f3124e84a88777590a525a0a325cd",
-    "size": 6626
+    "url": "dist/javis.agency.specialized-salesforce-architect-1.0.3.zip",
+    "sha256": "89c79b92676d45819f62a1ec841e2d759a3c661bf426725e1111400d7461b22e",
+    "size": 6646
    }
   },
   {
@@ -15628,7 +15628,7 @@
     "en": "Conducts live strategy duels using game theory and the 36 Chinese stratagems",
     "ro": "Conduce dueluri strategice în timp real, folosind teoria jocurilor și cele 36 de stratageme chinezești."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15641,7 +15641,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-strategy-duel-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-strategy-duel-agent.md",
    "license": "MIT",
@@ -15652,9 +15652,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-strategy-duel-agent-1.0.2.zip",
-    "sha256": "d018c473c2600dfd236b066b8b8f8e4e119f207de7ecac5324cc28646ec63078",
-    "size": 4414
+    "url": "dist/javis.agency.specialized-strategy-duel-agent-1.0.3.zip",
+    "sha256": "96c541cdc8d8bbef945c7081363e8a3f169afcaa8e27b1c7bd1471135166079d",
+    "size": 4431
    }
   },
   {
@@ -15670,7 +15670,7 @@
     "en": "Workflow design specialist who maps complete workflow trees for every system, user journey, and agent interaction - covering happy paths, all branch conditions, failure modes, recovery paths, handoff contracts, and observable states to produce build-ready specs that agents can implement against...",
     "ro": "Specialist în proiectarea fluxurilor de lucru, care cartografiază arbori compleți pentru fiecare sistem, parcurs al utilizatorului și interacțiune între agenți. Acoperă traseele obișnuite, toate condițiile de ramificare, modurile de defectare, căile de recuperare, contractele de predare și stările observabile, pentru a crea specificații gata de implementare de către agenți..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15683,7 +15683,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-workflow-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-workflow-architect.md",
    "license": "MIT",
@@ -15694,9 +15694,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-workflow-architect-1.0.2.zip",
-    "sha256": "ec2ffa2c5a7481ec59031c7876611f070629b21f410dd9a4692ebde0f23e52ce",
-    "size": 12627
+    "url": "dist/javis.agency.specialized-workflow-architect-1.0.3.zip",
+    "sha256": "9b17d3cfec41b3693793d52020f94c811c81b8599bedc92523b97b3788321632",
+    "size": 12646
    }
   },
   {
@@ -15712,7 +15712,7 @@
     "en": "Full-spectrum study abroad planning expert covering the US, UK, Canada, Australia, Europe, Hong Kong, and Singapore - proficient in undergraduate, master's, and PhD application strategy, school selection, essay coaching, profile enhancement, standardized test planning, visa preparation, and...",
     "ro": "Expert în planificarea completă a studiilor în străinătate, cu informații despre SUA, Regatul Unit, Canada, Australia, Europa, Hong Kong și Singapore. Oferă sprijin pentru strategiile de înscriere la programe de licență, masterat și doctorat, alegerea instituțiilor, redactarea eseurilor, îmbunătățirea profilului, pregătirea pentru teste standardizate și obținerea vizei..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15725,7 +15725,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.study-abroad-advisor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/study-abroad-advisor.md",
    "license": "MIT",
@@ -15736,9 +15736,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.study-abroad-advisor-1.0.2.zip",
-    "sha256": "815cb8ef9d20d56cb0c7819dd0519199b41287d9b8bed0bbde5cbe397ea2386a",
-    "size": 9438
+    "url": "dist/javis.agency.study-abroad-advisor-1.0.3.zip",
+    "sha256": "cbd38753309092a574fc69b3713c8cf25391ad78c0728c768d505af9c7138389",
+    "size": 9460
    }
   },
   {
