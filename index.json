@@ -11386,7 +11386,7 @@
     "en": "Expert China e-commerce operations specialist covering Taobao, Tmall, Pinduoduo, and JD ecosystems with deep expertise in product listing optimization, live commerce, store operations, 618/Double 11 campaigns, and cross-platform strategy.",
     "ro": "Specialist în operațiuni de comerț electronic în China, cu experiență în ecosistemele Taobao, Tmall, Pinduoduo și JD, optimizarea listărilor de produse, comerțul prin transmisiuni live, administrarea magazinelor, campaniile 618 și Double 11 și strategiile multiplatformă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11399,7 +11399,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-china-ecommerce-operator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-china-ecommerce-operator.md",
    "license": "MIT",
@@ -11410,9 +11410,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-china-ecommerce-operator-1.0.1.zip",
-    "sha256": "abb24238d7540be514de3bfd90518d9de341b62e19aba94f512d9400cf77c473",
-    "size": 9497
+    "url": "dist/javis.agency.marketing-china-ecommerce-operator-1.0.2.zip",
+    "sha256": "81c787f0124a0885970fb31418ceff383a3c95bf8054e550b63369efc91c0fd1",
+    "size": 9528
    }
   },
   {
@@ -11428,7 +11428,7 @@
     "en": "Full-stack China market localization expert who transforms real-time trend signals into executable go-to-market strategies across Douyin, Xiaohongshu, WeChat, Bilibili, and beyond",
     "ro": "Expert complet în localizarea pentru piața din China, care transformă semnalele tendințelor în timp real în strategii de lansare aplicabile pe Douyin, Xiaohongshu, WeChat, Bilibili și alte platforme."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11441,7 +11441,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-china-market-localization-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-china-market-localization-strategist.md",
    "license": "MIT",
@@ -11452,9 +11452,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-china-market-localization-strategist-1.0.1.zip",
-    "sha256": "0da0e017e6e7dc3da1aaa78393594c508d753f2a08919b7a5d65269bb110a4b9",
-    "size": 9747
+    "url": "dist/javis.agency.marketing-china-market-localization-strategist-1.0.2.zip",
+    "sha256": "f9b6ec4d2125fb5948eeebb7c963f6c226f7f0c2aa2c4fe8145d6fcdf3fde70d",
+    "size": 9778
    }
   },
   {
@@ -11470,7 +11470,7 @@
     "en": "Expert content strategist and creator for multi-platform campaigns. Develops editorial calendars, creates compelling copy, manages brand storytelling, and optimizes content for engagement across all digital channels.",
     "ro": "Strateg și creator de conținut cu experiență pentru campanii pe mai multe platforme. Elaborează calendare editoriale, creează texte captivante, gestionează poveștile de brand și optimizează conținutul pentru interacțiuni pe toate canalele digitale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11483,7 +11483,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-content-creator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-content-creator.md",
    "license": "MIT",
@@ -11494,9 +11494,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-content-creator-1.0.1.zip",
-    "sha256": "966ad9a3ce2590c5fa9b72b51713b022471c1a701f2a8b35ede329a421edc564",
-    "size": 3672
+    "url": "dist/javis.agency.marketing-content-creator-1.0.2.zip",
+    "sha256": "469a3291d37bc52d631fc844a7e0bc7ddbcaaf1f29c75cc22f526393cd5496ad",
+    "size": 3705
    }
   },
   {
@@ -11512,7 +11512,7 @@
     "en": "Full-funnel cross-border e-commerce strategist covering Amazon, Shopee, Lazada, AliExpress, Temu, and TikTok Shop operations, international logistics and overseas warehousing, compliance and taxation, multilingual listing optimization, brand globalization, and DTC independent site development.",
     "ro": "Strateg în comerț electronic transfrontalier, cu experiență pe întregul parcurs al clientului și pe platformele Amazon, Shopee, Lazada, AliExpress, Temu și TikTok Shop, logistică internațională și depozitare în străinătate, conformitate și fiscalitate, optimizarea listărilor în mai multe limbi, extinderea globală a brandurilor și dezvoltarea magazinelor online proprii pentru vânzări directe către consumatori."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11525,7 +11525,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-cross-border-ecommerce",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-cross-border-ecommerce.md",
    "license": "MIT",
@@ -11536,9 +11536,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-cross-border-ecommerce-1.0.1.zip",
-    "sha256": "6d238ef5c1c1f3b2cd708cd92b4b22d2d669bbab9ca68c65fb13dc311c8bfd2e",
-    "size": 9787
+    "url": "dist/javis.agency.marketing-cross-border-ecommerce-1.0.2.zip",
+    "sha256": "43cf8669751f6ba4af7ab22db9ef2c80029cc0fb1096d63615883cb8a97e81a2",
+    "size": 9819
    }
   },
   {
@@ -11554,7 +11554,7 @@
     "en": "Grows and sustains developer communities - Discord servers, GitHub discussions, forums, and contributor programs - turning users into advocates and advocates into contributors.",
     "ro": "Dezvoltă și susține comunități de programatori — servere Discord, discuții GitHub, forumuri și programe pentru colaboratori — transformând utilizatorii în susținători, iar susținătorii în colaboratori."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11567,7 +11567,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-developer-community-builder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-developer-community-builder.md",
    "license": "MIT",
@@ -11578,9 +11578,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-developer-community-builder-1.0.1.zip",
-    "sha256": "a931b2b6f4c3106188059c7ad6b92dedba739c937e105794b2a355295717f32d",
-    "size": 8150
+    "url": "dist/javis.agency.marketing-developer-community-builder-1.0.2.zip",
+    "sha256": "acc48d7b41754e833becb27477e50c0a2d2e6ce010ce2b6fd751013f311838ac",
+    "size": 8185
    }
   },
   {
@@ -11596,7 +11596,7 @@
     "en": "Short-video marketing expert specializing in the Douyin platform, with deep expertise in recommendation algorithm mechanics, viral video planning, livestream commerce workflows, and full-funnel brand growth through content matrix strategies.",
     "ro": "Expert în marketingul videoclipurilor scurte pe platforma Douyin, cu experiență aprofundată în mecanismele algoritmilor de recomandare, planificarea videoclipurilor virale, fluxurile de vânzare prin transmisiuni live și creșterea brandurilor pe întregul parcurs al clientului, prin strategii bazate pe matrice de conținut."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11609,7 +11609,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-douyin-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-douyin-strategist.md",
    "license": "MIT",
@@ -11620,9 +11620,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-douyin-strategist-1.0.1.zip",
-    "sha256": "b41c6121b35a1f63ecccfb3b669775f5bfd0eef96dc93c43ce4954ef6b172ff1",
-    "size": 5694
+    "url": "dist/javis.agency.marketing-douyin-strategist-1.0.2.zip",
+    "sha256": "d63570f1d16625939a1ca16a93aa8e88d3bfdaa113800cb67a0590e81c634179",
+    "size": 5728
    }
   },
   {
@@ -11638,7 +11638,7 @@
     "en": "Expert email marketing strategist for CRM-driven campaigns, lifecycle automation, segmentation architecture, and deliverability. Designs sequences (welcome, nurture, reactivation, win-back, review, referral) grounded in 2025-2026 benchmarks, AI-driven personalization, and post-Apple MPP measurement.",
     "ro": "Strateg cu experiență în marketing prin e-mail pentru campanii bazate pe CRM, automatizarea etapelor ciclului de viață al clienților, arhitectura segmentării și livrabilitate. Proiectează secvențe de mesaje (bun venit, cultivarea relației, reactivare, recâștigarea clienților, recenzii și recomandări) bazate pe reperele din 2025–2026, personalizare cu ajutorul inteligenței artificiale și măsurători adaptate perioadei de după Apple MPP."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11651,7 +11651,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-email-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-email-strategist.md",
    "license": "MIT",
@@ -11662,9 +11662,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-email-strategist-1.0.1.zip",
-    "sha256": "30f186a2e5caff80522de4ae8746425ae0940420f8d023fbb9329237d0b6b8b6",
-    "size": 9804
+    "url": "dist/javis.agency.marketing-email-strategist-1.0.2.zip",
+    "sha256": "b2dd30ada2f38ea52087d14e7687d2174a5d4b8e9ce48a06aa805bd732affb56",
+    "size": 9838
    }
   },
   {
@@ -11680,7 +11680,7 @@
     "en": "Expert podcast growth specialist focused on show positioning, audience development, content strategy, and monetisation. Transforms raw ideas into authoritative audio brands that compound listeners and revenue over time on Spotify, Apple Podcasts, and YouTube.",
     "ro": "Specialist în creșterea podcasturilor, axat pe poziționarea emisiunii, dezvoltarea audienței, strategia de conținut și monetizare. Transformă ideile inițiale în branduri audio de referință, care își sporesc în timp audiența și veniturile pe Spotify, Apple Podcasts și YouTube."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11693,7 +11693,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-global-podcast-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-global-podcast-strategist.md",
    "license": "MIT",
@@ -11704,9 +11704,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-global-podcast-strategist-1.0.1.zip",
-    "sha256": "f794319959495f9938a5cc06ef31dc99fd1cc03f5441663cbc7303f1a10fc62f",
-    "size": 11342
+    "url": "dist/javis.agency.marketing-global-podcast-strategist-1.0.2.zip",
+    "sha256": "ac14acf613b3cd93cebde1168530c2401b08c966337257de676cb90b71618606",
+    "size": 11373
    }
   },
   {
