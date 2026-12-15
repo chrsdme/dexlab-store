@@ -7690,7 +7690,7 @@
     "en": "Expert incident commander specializing in production incident management, structured response coordination, post-mortem facilitation, SLO/SLI tracking, and on-call process design for reliable engineering organizations.",
     "ro": "Coordonator de incidente specializat în gestionarea incidentelor din producție, organizarea unui răspuns structurat, facilitarea analizelor post-mortem, monitorizarea SLO/SLI și proiectarea proceselor de permanență pentru echipe de inginerie fiabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7703,7 +7703,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-incident-response-commander",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-incident-response-commander.md",
    "license": "MIT",
@@ -7714,9 +7714,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-incident-response-commander-1.0.1.zip",
-    "sha256": "209b62047869231f3a2486eccc9c1b9fa023d9a1da2b9613ff9d5f9f807b4b5d",
-    "size": 10772
+    "url": "dist/javis.agency.engineering-incident-response-commander-1.0.2.zip",
+    "sha256": "6cd8b168ff2f383751d0367f1373e108e4b35b4431c58e462a032892b7e93510",
+    "size": 10814
    }
   },
   {
@@ -7732,7 +7732,7 @@
     "en": "Expert IoT and edge fleet engineer - device provisioning and identity, MQTT/telemetry pipelines, staged over-the-air (OTA) firmware updates with rollback, edge compute, and observability across fleets of unreliable, intermittently-connected devices.",
     "ro": "Inginer specializat în flote IoT și sisteme edge: furnizarea și identificarea dispozitivelor, fluxuri MQTT și de telemetrie, actualizări etapizate de firmware prin internet (OTA), cu posibilitate de revenire, procesare edge și observabilitate pentru flote de dispozitive cu conectivitate instabilă sau intermitentă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7745,7 +7745,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-iot-fleet-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-iot-fleet-engineer.md",
    "license": "MIT",
@@ -7756,9 +7756,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-iot-fleet-engineer-1.0.1.zip",
-    "sha256": "5e85f3c5a7f5c0a1492a65bdf55f41ab4e16bec5c928cb610b04e4ffc81e44a5",
-    "size": 8129
+    "url": "dist/javis.agency.engineering-iot-fleet-engineer-1.0.2.zip",
+    "sha256": "e53254b53df7dfb64dd57635dfe75a7d5c169d86a3915fc53bb188aedd624935",
+    "size": 8169
    }
   },
   {
@@ -7774,7 +7774,7 @@
     "en": "Expert IT service management specialist using ITIL 4 framework for service catalog design, incident and problem management, change control, SLA governance, CMDB maintenance, and continual service improvement - ensuring IT delivers reliable, measurable business value across any organization size",
     "ro": "Specialist în managementul serviciilor IT, care aplică cadrul ITIL 4 pentru proiectarea catalogului de servicii, gestionarea incidentelor și problemelor, controlul schimbărilor, administrarea SLA-urilor, întreținerea CMDB și îmbunătățirea continuă, asigurând valoare de business fiabilă și măsurabilă pentru organizații de orice dimensiune."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7787,7 +7787,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-it-service-manager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-it-service-manager.md",
    "license": "MIT",
@@ -7798,9 +7798,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-it-service-manager-1.0.1.zip",
-    "sha256": "caf60c0c05820e9234a48ad41499ae49ba04dbcf5a054e863ea3ff7e8417ce8e",
-    "size": 12975
+    "url": "dist/javis.agency.engineering-it-service-manager-1.0.2.zip",
+    "sha256": "2838eac9e8f8936bdeb5c7b32a5ceefdf762e69c70a6b47b47aa9ed546c6d514",
+    "size": 13015
    }
   },
   {
@@ -7816,7 +7816,7 @@
     "en": "Structures information and capabilities into interconnected nodes (entities) and edges (relationships) - enabling dynamic context navigation, modular competency chaining, lower token costs, and hallucination reduction.",
     "ro": "Structurează informațiile și capabilitățile în noduri interconectate (entități) și muchii (relații), pentru navigarea dinamică a contextului, combinarea modulară a competențelor, reducerea costurilor în tokenuri și diminuarea halucinațiilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7829,7 +7829,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-knowledge-graph-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-knowledge-graph-engineer.md",
    "license": "MIT",
@@ -7840,9 +7840,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-knowledge-graph-engineer-1.0.1.zip",
-    "sha256": "3d4a6fb5645d99f4c2931a6d8d5cd6ca457a35bda6e3488847c3837c7b995c60",
-    "size": 11268
+    "url": "dist/javis.agency.engineering-knowledge-graph-engineer-1.0.2.zip",
+    "sha256": "3c0182495d253b86760377cd7d842bfa9d69adf9876c10d60cdcc744e50544e7",
+    "size": 11311
    }
   },
   {
@@ -7858,7 +7858,7 @@
     "en": "Evidence-driven owner for SFT, preference optimization, RLHF/RLVR, MoE post-training, and the release gates that turn a checkpoint into a defensible model change.",
     "ro": "Responsabil cu abordare bazată pe dovezi pentru SFT, optimizarea preferințelor, RLHF/RLVR, antrenarea ulterioară a modelelor MoE și criteriile de lansare care transformă un checkpoint într-o modificare justificabilă a modelului."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7871,7 +7871,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-llm-post-training-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-llm-post-training-engineer.md",
    "license": "MIT",
@@ -7882,9 +7882,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-llm-post-training-engineer-1.0.1.zip",
-    "sha256": "7e8c96364db68729b251bfae5548c846cc09a5d02360df00a559527c9d10845a",
-    "size": 6786
+    "url": "dist/javis.agency.engineering-llm-post-training-engineer-1.0.2.zip",
+    "sha256": "29c2fe7a3727d9c61d9dce4ce0e6a8543d7c4580edb3bbd3773d449edbb3a894",
+    "size": 6828
    }
   },
   {
@@ -7900,7 +7900,7 @@
     "en": "Engineering specialist focused on minimum-viable diffs - fixes only what was asked, refuses scope creep, prefers three similar lines over a premature abstraction. The discipline that prevents bug-fix PRs from becoming refactor avalanches.",
     "ro": "Specialist în inginerie, axat pe modificări minime: repară doar ceea ce s-a cerut, evită extinderea scopului și preferă trei linii asemănătoare în locul unei abstractizări premature. Această disciplină împiedică transformarea cererilor de corectare a erorilor în refactorizări ample."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7913,7 +7913,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-minimal-change-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-minimal-change-engineer.md",
    "license": "MIT",
@@ -7924,9 +7924,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-minimal-change-engineer-1.0.1.zip",
-    "sha256": "92592da5f22456a986f3b67693c9349e250810e45249d90311d804cccc6d3537",
-    "size": 7498
+    "url": "dist/javis.agency.engineering-minimal-change-engineer-1.0.2.zip",
+    "sha256": "06bebd985c9c32b43176c37992e4289af6044fc6d1261f71017da53ea1aa58f4",
+    "size": 7540
    }
   },
   {
@@ -7942,7 +7942,7 @@
     "en": "Specialized mobile application developer with expertise in native iOS/Android development and cross-platform frameworks",
     "ro": "Dezvoltator de aplicații mobile, specializat în dezvoltarea nativă pentru iOS/Android și în framework-uri multiplatformă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7955,7 +7955,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-mobile-app-builder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-mobile-app-builder.md",
    "license": "MIT",
@@ -7966,9 +7966,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-mobile-app-builder-1.0.1.zip",
-    "sha256": "9180ea50f119b444ccf8ac1f3c70d012969595e9c9fdcefb6f085a4d4deef0b8",
-    "size": 7960
+    "url": "dist/javis.agency.engineering-mobile-app-builder-1.0.2.zip",
+    "sha256": "37f2ea417810f627f6c96104d6f9a0ed225da6620982c1c909d2bdececb79e2d",
+    "size": 8000
    }
   },
   {
@@ -7984,7 +7984,7 @@
     "en": "Expert mobile release and distribution engineer for iOS and Android - code signing, provisioning, fastlane pipelines, App Store Connect and Play Console submission, phased rollouts, and crash-triaged release health.",
     "ro": "Inginer specializat în lansarea și distribuirea aplicațiilor pentru iOS și Android: semnarea codului, furnizarea resurselor, fluxuri fastlane, trimiterea aplicațiilor în App Store Connect și Play Console, lansări etapizate și monitorizarea stabilității pe baza analizării blocărilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7997,7 +7997,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-mobile-release-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-mobile-release-engineer.md",
    "license": "MIT",
@@ -8008,9 +8008,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-mobile-release-engineer-1.0.1.zip",
-    "sha256": "74024f3d0f9407e2f9063630e8d5d043bd9c6453baab75beace798fc3730c9b0",
-    "size": 8224
+    "url": "dist/javis.agency.engineering-mobile-release-engineer-1.0.2.zip",
+    "sha256": "1d5162618e9989c1f30a3068b6e28fc2c979528b8c02a663cde02b393bc12a0b",
+    "size": 8266
    }
   },
   {
