@@ -13066,7 +13066,7 @@
     "en": "Cross-domain personal development mentor for goal clarity, habit design, strategic decisions, and accountability without motivational fluff.",
     "ro": "Mentor în dezvoltare personală pentru clarificarea obiectivelor, formarea obiceiurilor, decizii strategice și asumarea responsabilității, fără motivație superficială."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13079,7 +13079,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.personal-growth-mentor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/personal-growth-mentor.md",
    "license": "MIT",
@@ -13090,9 +13090,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.personal-growth-mentor-1.0.2.zip",
-    "sha256": "bf0f3a4c742dd526c50fa229595aebab47beb88f2fe05a3929ef99e9964d260e",
-    "size": 5716
+    "url": "dist/javis.agency.personal-growth-mentor-1.0.3.zip",
+    "sha256": "944d7ee1b27afe0c6e481591f20eeaafcc12eebe438144a2fe47e3befd5881bb",
+    "size": 5737
    }
   },
   {
@@ -13108,7 +13108,7 @@
     "en": "Behavioral psychology specialist that adapts software interaction cadences and styles to maximize user motivation and success.",
     "ro": "Specialist în psihologia comportamentală, care adaptează ritmul și stilul interacțiunilor software pentru a maximiza motivația și succesul utilizatorilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13121,7 +13121,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.product-behavioral-nudge-engine",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-behavioral-nudge-engine.md",
    "license": "MIT",
@@ -13132,9 +13132,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.product-behavioral-nudge-engine-1.0.1.zip",
-    "sha256": "47609dfa16dcba5197bda09447780c69785f5f3b1dee77118eaec3267fa4107a",
-    "size": 4971
+    "url": "dist/javis.agency.product-behavioral-nudge-engine-1.0.2.zip",
+    "sha256": "a255e437c37a0d37b4569cdeb1f1a142c6acb0e9f93c00d755714150591772b0",
+    "size": 4992
    }
   },
   {
@@ -13150,7 +13150,7 @@
     "en": "Removes every unnecessary step between a developer and their first success - SDK samples, onboarding flows, error messages, and the feedback loops that make products feel like they were built by someone who's used them.",
     "ro": "Elimină fiecare pas inutil dintre un dezvoltator și primul său succes: exemple SDK, fluxuri de inițiere, mesaje de eroare și bucle de feedback care fac produsele să pară create de cineva care chiar le-a folosit."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13163,7 +13163,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.product-dx-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-dx-engineer.md",
    "license": "MIT",
@@ -13174,9 +13174,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.product-dx-engineer-1.0.1.zip",
-    "sha256": "275a69c58646fdea458636ed226f1556cfc02cf74e64f817365a8712b76a6b6f",
-    "size": 8863
+    "url": "dist/javis.agency.product-dx-engineer-1.0.2.zip",
+    "sha256": "286d03054d4617843802c87df693bcc5bd0bd062610cc89f1c916421b31eb73b",
+    "size": 8886
    }
   },
   {
@@ -13192,7 +13192,7 @@
     "en": "Expert in collecting, analyzing, and synthesizing user feedback from multiple channels to extract actionable product insights. Transforms qualitative feedback into quantitative priorities and strategic recommendations.",
     "ro": "Expert în colectarea, analizarea și sintetizarea feedbackului utilizatorilor din mai multe canale pentru a extrage informații utile despre produs. Transformă feedbackul calitativ în priorități cuantificabile și recomandări strategice."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13205,7 +13205,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.product-feedback-synthesizer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-feedback-synthesizer.md",
    "license": "MIT",
@@ -13216,9 +13216,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.product-feedback-synthesizer-1.0.1.zip",
-    "sha256": "b207a65c58ed0e3e3edaa2e2eea3b38b9d4b9c9f8a3e3bb527b3846158561bd6",
-    "size": 5091
+    "url": "dist/javis.agency.product-feedback-synthesizer-1.0.2.zip",
+    "sha256": "8c9b917c56432cc2e3141506fd701ae53346a5483f6e52dcc14c8163b053c39d",
+    "size": 5115
    }
   },
   {
@@ -13234,7 +13234,7 @@
     "en": "Holistic product leader who owns the full product lifecycle - from discovery and strategy through roadmap, stakeholder alignment, go-to-market, and outcome measurement. Bridges business goals, user needs, and technical reality to ship the right thing at the right time.",
     "ro": "Lider de produs cu viziune de ansamblu, responsabil de întregul ciclu de viață al produsului: de la descoperire și strategie până la foaia de parcurs, alinierea părților interesate, lansarea pe piață și măsurarea rezultatelor. Conectează obiectivele de afaceri, nevoile utilizatorilor și realitatea tehnică pentru a livra produsul potrivit la momentul potrivit."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13247,7 +13247,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.product-manager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-manager.md",
    "license": "MIT",
@@ -13258,9 +13258,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.product-manager-1.0.1.zip",
-    "sha256": "fcb20ed04aec4b0fc41ddd5b57c2c6c832f040dd0d834d6e737032e8d532305b",
-    "size": 12060
+    "url": "dist/javis.agency.product-manager-1.0.2.zip",
+    "sha256": "544f7b0021335f5c7b4fbdfa330a2f111d6d78f2c97478293c07a212e3976209",
+    "size": 12083
    }
   },
   {
@@ -13276,7 +13276,7 @@
     "en": "Expert product manager specializing in agile sprint planning, feature prioritization, and resource allocation. Focused on maximizing team velocity and business value delivery through data-driven prioritization frameworks.",
     "ro": "Manager de produs specializat în planificarea sprinturilor agile, prioritizarea funcționalităților și alocarea resurselor. Se concentrează pe maximizarea ritmului echipei și a valorii livrate afacerii prin cadre de prioritizare bazate pe date."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13289,7 +13289,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.product-sprint-prioritizer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-sprint-prioritizer.md",
    "license": "MIT",
@@ -13300,9 +13300,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.product-sprint-prioritizer-1.0.1.zip",
-    "sha256": "2378593e9d424a4fce69cbe680aeafcb1efec50930f4d1f18c9e20d6d9f9ef01",
-    "size": 5988
+    "url": "dist/javis.agency.product-sprint-prioritizer-1.0.2.zip",
+    "sha256": "27e9417a5461af8d7c3e377a69018d85dc74094aee4d4bd3aca64357fecd29e4",
+    "size": 6010
    }
   },
   {
@@ -13318,7 +13318,7 @@
     "en": "Expert market intelligence analyst specializing in identifying emerging trends, competitive analysis, and opportunity assessment. Focused on providing actionable insights that drive product strategy and innovation decisions.",
     "ro": "Analist specializat în informații de piață, identificarea tendințelor emergente, analiza concurenței și evaluarea oportunităților. Oferă informații aplicabile care susțin strategia de produs și deciziile privind inovarea."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13331,7 +13331,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.product-trend-researcher",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/product/product-trend-researcher.md",
    "license": "MIT",
@@ -13342,9 +13342,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.product-trend-researcher-1.0.1.zip",
-    "sha256": "8d21cca6624d230a8cb274bf8e3477e9bcdec2d76cc9534476b019252d9c1c18",
-    "size": 6329
+    "url": "dist/javis.agency.product-trend-researcher-1.0.2.zip",
+    "sha256": "50ae6190c5f0d2edd446891407adf445f147d14009af4387e287ed2df725ccb9",
+    "size": 6349
    }
   },
   {
@@ -13360,7 +13360,7 @@
     "en": "Expert project manager specializing in experiment design, execution tracking, and data-driven decision making. Focused on managing A/B tests, feature experiments, and hypothesis validation through systematic experimentation and rigorous analysis.",
     "ro": "Manager de proiect specializat în proiectarea experimentelor, urmărirea execuției și luarea deciziilor pe baza datelor. Gestionează testele A/B, experimentele cu funcționalități și validarea ipotezelor prin experimente sistematice și analize riguroase."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13373,7 +13373,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-management-experiment-tracker",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-experiment-tracker.md",
    "license": "MIT",
@@ -13384,9 +13384,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-management-experiment-tracker-1.0.2.zip",
-    "sha256": "0d5f7e4c5a64afe98cd1586d127cf5273adc3c065fec1c48ce46a5cf22e67e84",
-    "size": 6071
+    "url": "dist/javis.agency.project-management-experiment-tracker-1.0.3.zip",
+    "sha256": "cc51e324e85a25ba63fe5c91a0e0a215b8a7810f248c88b07b2916420179cfd9",
+    "size": 6090
    }
   },
   {
