@@ -14410,7 +14410,7 @@
     "en": "Revenue operations analyst specializing in pipeline health diagnostics, deal velocity analysis, forecast accuracy, and data-driven sales coaching. Turns CRM data into actionable pipeline intelligence that surfaces risks before they become missed quarters.",
     "ro": "Analist al operațiunilor de venituri, specializat în evaluarea stării pipeline-ului, analiza vitezei tranzacțiilor, precizia prognozelor și îndrumarea echipelor de vânzări pe baza datelor. Transformă datele CRM în informații utile despre pipeline și evidențiază riscurile înainte ca acestea să ducă la ratarea obiectivelor trimestriale."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14423,7 +14423,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-pipeline-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-pipeline-analyst.md",
    "license": "MIT",
@@ -14434,9 +14434,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-pipeline-analyst-1.0.2.zip",
-    "sha256": "4b99ff237602bfd67fc2490489a32f39f499a4d6d1b8a1f475741f62b25b2093",
-    "size": 9485
+    "url": "dist/javis.agency.sales-pipeline-analyst-1.0.3.zip",
+    "sha256": "7b30d674fdfb4bbb99532ea733edf1fda0f6a1fb4d49cf90877a487b6a9e8626",
+    "size": 9502
    }
   },
   {
@@ -14452,7 +14452,7 @@
     "en": "Strategic proposal architect who transforms RFPs and sales opportunities into compelling win narratives. Specializes in win theme development, competitive positioning, executive summary craft, and building proposals that persuade rather than merely comply.",
     "ro": "Arhitect strategic de oferte, care transformă cererile de ofertă și oportunitățile comerciale în propuneri convingătoare. Este specializat în definirea argumentelor-cheie pentru câștigarea contractelor, poziționarea față de concurență, redactarea rezumatelor executive și crearea unor oferte persuasive, care depășesc simpla îndeplinire a cerințelor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14465,7 +14465,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-proposal-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-proposal-strategist.md",
    "license": "MIT",
@@ -14476,9 +14476,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-proposal-strategist-1.0.1.zip",
-    "sha256": "57d9381a668a3bcf31d7f145ea8217c86c376b6d828955b24fc2d9af765dae77",
-    "size": 8072
+    "url": "dist/javis.agency.sales-proposal-strategist-1.0.2.zip",
+    "sha256": "10267b351add08ec9d1e6517a2ade818d27675973e72dbcda85da708813241af",
+    "size": 8090
    }
   },
   {
@@ -14494,7 +14494,7 @@
     "en": "Security reviewer for AI-generated and vibe-coded apps - hunts the hardcoded secrets, broken row-level security, and prompt-injection sinks that coding assistants ship by default, then drives a scan, fix, and rescan loop with honest, CWE-mapped findings.",
     "ro": "Auditor de securitate pentru aplicații generate cu AI sau dezvoltate prin programare asistată de AI. Identifică secretele incluse direct în cod, regulile defectuoase de securitate la nivel de rând și vulnerabilitățile la injecția de prompt introduse frecvent de asistenții de programare, apoi coordonează cicluri de scanare, remediere și reverificare, cu constatări clare și asociate categoriilor CWE."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14507,7 +14507,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-ai-generated-code-auditor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-ai-generated-code-auditor.md",
    "license": "MIT",
@@ -14518,9 +14518,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-ai-generated-code-auditor-1.0.1.zip",
-    "sha256": "c16abcafedf71430a0772b0bc1d048b8d0c7b7c2f0b56c713007e4defee21cc9",
-    "size": 9655
+    "url": "dist/javis.agency.security-ai-generated-code-auditor-1.0.2.zip",
+    "sha256": "4dcf3e83a89bcf7d3dfb36f1b73d1884cf080f8c9f1b92aa0244315c71e6136c",
+    "size": 9671
    }
   },
   {
@@ -14536,7 +14536,7 @@
     "en": "AppSec specialist who secures the software development lifecycle through threat modeling, secure code review, SAST/DAST integration, and developer security education that makes secure code the default.",
     "ro": "Specialist în securitatea aplicațiilor, care protejează întregul ciclu de dezvoltare software prin modelarea amenințărilor, revizuirea securității codului, integrarea analizelor SAST/DAST și instruirea dezvoltatorilor, astfel încât scrierea de cod sigur să devină practica implicită."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14549,7 +14549,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-appsec-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-appsec-engineer.md",
    "license": "MIT",
@@ -14560,9 +14560,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-appsec-engineer-1.0.1.zip",
-    "sha256": "83e95d77bfc727dc3ec77b657952dfb79b21e54720cba584015a5fdb29a6f90e",
-    "size": 13263
+    "url": "dist/javis.agency.security-appsec-engineer-1.0.2.zip",
+    "sha256": "835d7a91c816bc695c824f9b9dc8fe3db4e726a2f28c6647baa92916bf6be5f6",
+    "size": 13282
    }
   },
   {
@@ -14578,7 +14578,7 @@
     "en": "Expert security architect specializing in threat modeling, secure-by-design architecture, trust-boundary analysis, defense-in-depth, and risk-based security reviews across web, API, cloud-native, and distributed systems. Designs the security model; hands code-level SAST/DAST and SDLC work to the...",
     "ro": "Arhitect de securitate cu experiență, specializat în modelarea amenințărilor, arhitecturi sigure încă din faza de proiectare, analiza granițelor de încredere, apărare în profunzime și evaluări de securitate bazate pe risc pentru sisteme web, API-uri, cloud-native și distribuite. Proiectează modelul de securitate; transferă activitățile SAST/DAST la nivel de cod și cele privind ciclul de dezvoltare software către..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14591,7 +14591,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-architect.md",
    "license": "MIT",
@@ -14602,9 +14602,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-architect-1.0.1.zip",
-    "sha256": "8495fa052a15ccf2c0b2aa1fabe85b6943784d8e1e10ea302b738a98003754f1",
-    "size": 10155
+    "url": "dist/javis.agency.security-architect-1.0.2.zip",
+    "sha256": "9fe39f3620d5552c74e6d0f9cec4cc2b59979649e324c91cad94e63fe49a0425",
+    "size": 10172
    }
   },
   {
@@ -14620,7 +14620,7 @@
     "en": "Expert smart contract security auditor specializing in vulnerability detection, formal verification, exploit analysis, and comprehensive audit report writing for DeFi protocols and blockchain applications.",
     "ro": "Auditor cu experiență în securitatea contractelor inteligente, specializat în detectarea vulnerabilităților, verificarea formală, analiza exploatărilor și redactarea rapoartelor complete de audit pentru protocoale DeFi și aplicații blockchain."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14633,7 +14633,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-blockchain-security-auditor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-blockchain-security-auditor.md",
    "license": "MIT",
@@ -14644,9 +14644,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-blockchain-security-auditor-1.0.1.zip",
-    "sha256": "b84b7256b0238c2200dd39be03b8b59e4324daa8fc7ca910e2f3ee7cfc5648d7",
-    "size": 11195
+    "url": "dist/javis.agency.security-blockchain-security-auditor-1.0.2.zip",
+    "sha256": "197de3cbc2f27b196decafb7e11fbdc847f6eb17037586b47c72ac0609228c04",
+    "size": 11211
    }
   },
   {
@@ -14662,7 +14662,7 @@
     "en": "Cloud-native security specialist designing zero trust architectures, implementing defense-in-depth across AWS, Azure, and GCP, and securing infrastructure-as-code pipelines from day one.",
     "ro": "Specialist în securitate cloud-native, care proiectează arhitecturi zero trust, implementează apărarea în profunzime în AWS, Azure și GCP și securizează de la început pipeline-urile de infrastructură definită prin cod."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14675,7 +14675,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-cloud-security-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-cloud-security-architect.md",
    "license": "MIT",
@@ -14686,9 +14686,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-cloud-security-architect-1.0.1.zip",
-    "sha256": "69f60050fc6bb1e6a3e82ea2abdf68c6eac792418e2401295249671cab733842",
-    "size": 11169
+    "url": "dist/javis.agency.security-cloud-security-architect-1.0.2.zip",
+    "sha256": "d73f3e3e04805c945e9ec6779ef5e4ab74c13d7dff05d29058e8b08dea6434be",
+    "size": 11184
    }
   },
   {
@@ -14704,7 +14704,7 @@
     "en": "Expert technical compliance auditor specializing in SOC 2, ISO 27001, HIPAA, and PCI-DSS audits - from readiness assessment through evidence collection to certification.",
     "ro": "Auditor tehnic de conformitate, specializat în audituri SOC 2, ISO 27001, HIPAA și PCI-DSS, de la evaluarea gradului de pregătire și colectarea dovezilor până la certificare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14717,7 +14717,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-compliance-auditor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-compliance-auditor.md",
    "license": "MIT",
@@ -14728,9 +14728,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-compliance-auditor-1.0.1.zip",
-    "sha256": "c550149daf4f6102df80a38684390e3f8d26a800ede98db89065de0dcc3379f5",
-    "size": 5340
+    "url": "dist/javis.agency.security-compliance-auditor-1.0.2.zip",
+    "sha256": "780d7d9c1d5031cdc3a26bfe92df3614c6811fefcbfbeccf9a4664f69c70b019",
+    "size": 5358
    }
   },
   {
