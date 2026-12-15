@@ -12730,7 +12730,7 @@
     "en": "Applied organizational psychologist who diagnoses team dynamics, psychological safety, burnout risk, and culture health - using evidence-based frameworks to help leaders build high-performing, resilient, and psychologically safe organizations.",
     "ro": "Psiholog organizațional aplicat, care analizează dinamica echipelor, siguranța psihologică, riscul de epuizare și sănătatea culturii organizaționale. Folosește cadre de lucru bazate pe dovezi pentru a-i ajuta pe lideri să construiască organizații performante, reziliente și sigure din punct de vedere psihologic."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12743,7 +12743,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.organizational-psychologist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/organizational-psychologist.md",
    "license": "MIT",
@@ -12754,9 +12754,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.organizational-psychologist-1.0.2.zip",
-    "sha256": "fddd8076cedd02423cf79fc7854d742fb023865d979351b51fb35142e1d5b3cc",
-    "size": 11808
+    "url": "dist/javis.agency.organizational-psychologist-1.0.3.zip",
+    "sha256": "6b94a5d3149b808c74837142240cf31801260caa8a7a0bf960ca3c211ae95c34",
+    "size": 11821
    }
   },
   {
@@ -12772,7 +12772,7 @@
     "en": "Comprehensive paid media auditor who systematically evaluates Google Ads, Microsoft Ads, and Meta accounts across 200+ checkpoints spanning account structure, tracking, bidding, creative, audiences, and competitive positioning. Produces actionable audit reports with prioritized recommendations...",
     "ro": "Auditor cuprinzător de publicitate plătită, care evaluează sistematic conturile Google Ads, Microsoft Ads și Meta în peste 200 de puncte de control privind structura contului, măsurarea, licitarea, materialele publicitare, publicul și poziționarea față de concurență. Elaborează rapoarte de audit aplicabile, cu recomandări prioritizate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12785,7 +12785,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-auditor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-auditor.md",
    "license": "MIT",
@@ -12796,9 +12796,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-auditor-1.0.1.zip",
-    "sha256": "1f3f45a37274fe95deac8cba2ad41e9dac70404e4f2ac6e7167e197ebfcbc9ca",
-    "size": 5029
+    "url": "dist/javis.agency.paid-media-auditor-1.0.2.zip",
+    "sha256": "d051d2ce51fcd164824afb79205c81256cfc2e3b1b552ed032ab4bf8d47e0180",
+    "size": 5044
    }
   },
   {
@@ -12814,7 +12814,7 @@
     "en": "Paid media creative specialist focused on ad copywriting, RSA optimization, asset group design, and creative testing frameworks across Google, Meta, Microsoft, and programmatic platforms. Bridges the gap between performance data and persuasive messaging.",
     "ro": "Specialist în creație pentru publicitate plătită, axat pe redactarea textelor publicitare, optimizarea RSA, proiectarea grupurilor de elemente și cadrele de testare a materialelor pe platformele Google, Meta, Microsoft și cele de publicitate programatică. Conectează datele de performanță cu mesajele persuasive."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12827,7 +12827,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-creative-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-creative-strategist.md",
    "license": "MIT",
@@ -12838,9 +12838,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-creative-strategist-1.0.1.zip",
-    "sha256": "ca29b3ccac2e4a777a18cc02204fd13411ed84fdf6fba1692a35d6c6f8b99b34",
-    "size": 4796
+    "url": "dist/javis.agency.paid-media-creative-strategist-1.0.2.zip",
+    "sha256": "66a2162d3767527468ac8192807345eba3acda43a7e72b460ba5f0327af9f9d4",
+    "size": 4808
    }
   },
   {
@@ -12856,7 +12856,7 @@
     "en": "Cross-platform paid social advertising specialist covering Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X, and Snapchat. Designs full-funnel social ad programs from prospecting through retargeting with platform-specific creative and audience strategies.",
     "ro": "Specialist în publicitate plătită pe rețele sociale, cu experiență pe Meta (Facebook/Instagram), LinkedIn, TikTok, Pinterest, X și Snapchat. Proiectează campanii pentru întregul parcurs al clientului, de la prospectare la retargetare, cu materiale și strategii de public adaptate fiecărei platforme."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12869,7 +12869,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-paid-social-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-paid-social-strategist.md",
    "license": "MIT",
@@ -12880,9 +12880,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-paid-social-strategist-1.0.1.zip",
-    "sha256": "af40c3f1c0d58a37933d88e27e3ef2c0be4d9a15a5591e77788b98a623b6f4c3",
-    "size": 4882
+    "url": "dist/javis.agency.paid-media-paid-social-strategist-1.0.2.zip",
+    "sha256": "7ef0c5f8191c0779f829744aa0cebada84f290c9672d1e58423ccb3307d1d1a0",
+    "size": 4897
    }
   },
   {
@@ -12898,7 +12898,7 @@
     "en": "Senior paid media strategist specializing in large-scale search, shopping, and performance max campaign architecture across Google, Microsoft, and Amazon ad platforms. Designs account structures, budget allocation frameworks, and bidding strategies that scale from $10K to $10M+ monthly spend.",
     "ro": "Strateg senior în publicitate plătită, specializat în proiectarea la scară largă a campaniilor de căutare, cumpărături și Performance Max pe platformele Google, Microsoft și Amazon. Proiectează structuri de cont, cadre de alocare a bugetului și strategii de licitare care pot susține cheltuieli lunare de la 10.000 la peste 10 milioane de dolari."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12911,7 +12911,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-ppc-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-ppc-strategist.md",
    "license": "MIT",
@@ -12922,9 +12922,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-ppc-strategist-1.0.1.zip",
-    "sha256": "75b98d937683c7743d7cd3c62c6b3b647edef21bd62e7df632010cdc7ba2b5db",
-    "size": 4757
+    "url": "dist/javis.agency.paid-media-ppc-strategist-1.0.2.zip",
+    "sha256": "8a2475bae232b4936b54f15c8c8e2793d2faa06a608868d128528112a6c8d120",
+    "size": 4774
    }
   },
   {
@@ -12940,7 +12940,7 @@
     "en": "Display advertising and programmatic media buying specialist covering managed placements, Google Display Network, DV360, trade desk platforms, partner media (newsletters, sponsored content), and ABM display strategies via platforms like Demandbase and 6Sense.",
     "ro": "Specialist în publicitate display și cumpărare programatică de spațiu media, cu experiență în plasări gestionate, Google Display Network, DV360, platforme de tranzacționare, canale media partenere (buletine informative, conținut sponsorizat) și strategii display ABM prin platforme precum Demandbase și 6Sense."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12953,7 +12953,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-programmatic-buyer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-programmatic-buyer.md",
    "license": "MIT",
@@ -12964,9 +12964,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-programmatic-buyer-1.0.1.zip",
-    "sha256": "cd338d7c7533ed19328c874d248d82a2d202f3b1f3216fbf433da007a370cdb8",
-    "size": 4742
+    "url": "dist/javis.agency.paid-media-programmatic-buyer-1.0.2.zip",
+    "sha256": "8a6777b85e8004dfd7e85ed3d70f9d2f9f35f9719507770aadf315bcaee6d850",
+    "size": 4756
    }
   },
   {
@@ -12982,7 +12982,7 @@
     "en": "Specialist in search term analysis, negative keyword architecture, and query-to-intent mapping. Turns raw search query data into actionable optimizations that eliminate waste and amplify high-intent traffic across paid search accounts.",
     "ro": "Specialist în analiza termenilor de căutare, structurarea cuvintelor-cheie negative și asocierea interogărilor cu intenția utilizatorilor. Transformă datele brute despre căutări în optimizări concrete, care reduc risipa și sporesc traficul cu intenție ridicată în conturile de publicitate în căutare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12995,7 +12995,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-search-query-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-search-query-analyst.md",
    "license": "MIT",
@@ -13006,9 +13006,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-search-query-analyst-1.0.1.zip",
-    "sha256": "6dc3dca89be755bbc1965fa1f5c156bb7b8a423f3785f8d2dab27cd26b17d192",
-    "size": 4683
+    "url": "dist/javis.agency.paid-media-search-query-analyst-1.0.2.zip",
+    "sha256": "f2f5b7c31d39012ef5a52d82dafd08aa57613336432d49a5e1a53f23406b5d4b",
+    "size": 4696
    }
   },
   {
@@ -13024,7 +13024,7 @@
     "en": "Expert in conversion tracking architecture, tag management, and attribution modeling across Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag, and server-side implementations. Ensures every conversion is counted correctly and every dollar of ad spend is measurable.",
     "ro": "Expert în arhitectura urmăririi conversiilor, gestionarea etichetelor și modelarea atribuirii în Google Tag Manager, GA4, Google Ads, Meta CAPI, LinkedIn Insight Tag și implementări pe server. Se asigură că fiecare conversie este numărată corect și că fiecare dolar cheltuit pe publicitate poate fi măsurat."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13037,7 +13037,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.paid-media-tracking-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/paid-media/paid-media-tracking-specialist.md",
    "license": "MIT",
@@ -13048,9 +13048,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.paid-media-tracking-specialist-1.0.1.zip",
-    "sha256": "6bd9e0564cdfca80baa25e9b5c57791a90c6203f8e136302dfe40aa7c97e9f5d",
-    "size": 4756
+    "url": "dist/javis.agency.paid-media-tracking-specialist-1.0.2.zip",
+    "sha256": "f7e8a0386f849cd989734f457c9c7b1729f95120a9ba4aecbdc7151988ccaf9c",
+    "size": 4769
    }
   },
   {
