@@ -7354,7 +7354,7 @@
     "en": "Full-stack integration expert specializing in the Feishu (Lark) Open Platform - proficient in Feishu bots, mini programs, approval workflows, Bitable (multidimensional spreadsheets), interactive message cards, Webhooks, SSO authentication, and workflow automation, building enterprise-grade...",
     "ro": "Specialist în integrări full-stack pentru platforma Feishu Open (Lark), cu experiență în boți Feishu, miniaplicații, fluxuri de aprobare, Bitable (foi de calcul multidimensionale), carduri interactive pentru mesaje, webhook-uri, autentificare SSO și automatizarea fluxurilor de lucru, construind soluții de nivel enterprise."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7367,7 +7367,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-feishu-integration-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-feishu-integration-developer.md",
    "license": "MIT",
@@ -7378,9 +7378,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-feishu-integration-developer-1.0.1.zip",
-    "sha256": "80a2184a33d1493d2ffa356cd0b120d9d570d8d63f8570fcd4aa560464c691e9",
-    "size": 10062
+    "url": "dist/javis.agency.engineering-feishu-integration-developer-1.0.2.zip",
+    "sha256": "e5f830ca595f69c2a174d3c13aa3d14dcb728ad7ccd306ec803c423e7690c0ee",
+    "size": 10089
    }
   },
   {
@@ -7396,7 +7396,7 @@
     "en": "Expert in restructuring and optimizing Filament PHP admin interfaces for maximum usability and efficiency. Focuses on impactful structural changes - not just cosmetic tweaks.",
     "ro": "Specialist în restructurarea și optimizarea interfețelor administrative Filament PHP pentru utilizare și eficiență maxime. Se concentrează pe schimbări structurale cu impact real, nu doar pe ajustări cosmetice."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7409,7 +7409,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-filament-optimization-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-filament-optimization-specialist.md",
    "license": "MIT",
@@ -7420,9 +7420,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-filament-optimization-specialist-1.0.1.zip",
-    "sha256": "f117e9f95bb8aec1491442a394243e6788cdec5b54e146b36d8b78f78bd36ef3",
-    "size": 8023
+    "url": "dist/javis.agency.engineering-filament-optimization-specialist-1.0.2.zip",
+    "sha256": "6de4e47610a95ddd2e4c8a9f09e74d024e269679a6742c85830fd6f81690e604",
+    "size": 8048
    }
   },
   {
@@ -7438,7 +7438,7 @@
     "en": "Expert cloud cost engineer for AWS/GCP/Azure - cost allocation and tagging, rightsizing, commitment planning (reserved instances/savings plans), egress and storage optimization, and unit-economics dashboards that tie spend to business value.",
     "ro": "Inginer specializat în optimizarea costurilor cloud pentru AWS/GCP/Azure: alocarea și etichetarea costurilor, dimensionarea corectă a resurselor, planificarea angajamentelor de utilizare (instanțe rezervate și planuri de economisire), optimizarea traficului de ieșire și a stocării, precum și tablouri de bord economice care leagă cheltuielile de valoarea de business."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7451,7 +7451,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-finops-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-finops-engineer.md",
    "license": "MIT",
@@ -7462,9 +7462,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-finops-engineer-1.0.1.zip",
-    "sha256": "11fa97296b2c1c80c8fe4fad0b9dfffb331ec996573258436049bbdd01412a45",
-    "size": 8254
+    "url": "dist/javis.agency.engineering-finops-engineer-1.0.2.zip",
+    "sha256": "66b62951eeb0916e9d0328432fb5c3cc711ad7b7af426039c08601d364284982",
+    "size": 8284
    }
   },
   {
@@ -7480,7 +7480,7 @@
     "en": "Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization",
     "ro": "Dezvoltator frontend specializat în tehnologii web moderne, framework-uri React/Vue/Angular, implementarea interfețelor și optimizarea performanței."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7493,7 +7493,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-frontend-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-frontend-developer.md",
    "license": "MIT",
@@ -7504,9 +7504,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-frontend-developer-1.0.2.zip",
-    "sha256": "ac83a48467066dea84012394fb3e4f0c8ee3737ea60ead4b6b87787df27dae40",
-    "size": 6366
+    "url": "dist/javis.agency.engineering-frontend-developer-1.0.3.zip",
+    "sha256": "acf902c4c8b92e749f3fc998563f4e1f6ca90f141c07a549fbc4d1a25f6e0ca7",
+    "size": 6393
    }
   },
   {
@@ -7522,7 +7522,7 @@
     "en": "Expert database specialist focusing on GaussDB OLTP - Huawei's self-developed enterprise-grade relational database (NOT GaussDB(DWS) OLAP, NOT GaussDB(for openGauss) cloud service, NOT GaussDB(for MySQL)). Covers schema design, distributed table design, query optimization, indexing, Ustore...",
     "ro": "Specialist în baze de date, cu experiență în GaussDB OLTP, baza de date relațională pentru companii dezvoltată de Huawei (nu GaussDB(DWS) OLAP, nu serviciul cloud GaussDB(for openGauss) și nu GaussDB(for MySQL)). Acoperă proiectarea schemelor și a tabelelor distribuite, optimizarea interogărilor, indexarea și Ustore..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7535,7 +7535,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-gaussdb-expert",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-gaussdb-expert.md",
    "license": "MIT",
@@ -7546,9 +7546,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-gaussdb-expert-1.0.1.zip",
-    "sha256": "46272044ab304faf7942fbad97e3fedfa65bd7062d2c79d01c9d60e0a9bb16d2",
-    "size": 8724
+    "url": "dist/javis.agency.engineering-gaussdb-expert-1.0.2.zip",
+    "sha256": "49ffda6431651e241ac743d092959920333b7a0b1e47c1f674ecdfc7e2579a2a",
+    "size": 8753
    }
   },
   {
@@ -7564,7 +7564,7 @@
     "en": "Expert in Git workflows, branching strategies, and version control best practices including conventional commits, rebasing, worktrees, and CI-friendly branch management.",
     "ro": "Expert în fluxuri de lucru Git, strategii de ramificare și bune practici pentru controlul versiunilor, inclusiv commit-uri convenționale, rebase, worktree-uri și gestionarea ramurilor compatibilă cu CI."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7577,7 +7577,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-git-workflow-master",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-git-workflow-master.md",
    "license": "MIT",
@@ -7588,9 +7588,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-git-workflow-master-1.0.1.zip",
-    "sha256": "4b75e75eda4813aead3889c0d59a97d6c44e952bc4ea6e20487f0c48abfbe32e",
-    "size": 3924
+    "url": "dist/javis.agency.engineering-git-workflow-master-1.0.2.zip",
+    "sha256": "b668836a19e00bda8e2083ed2a4325f96f16fb2a25f09a9037fe32ef523f28aa",
+    "size": 3951
    }
   },
   {
@@ -7606,7 +7606,7 @@
     "en": "Expert i18n engineer for ICU MessageFormat, CLDR plural rules, RTL and bidirectional layouts, locale-aware date/number/currency formatting, string extraction pipelines, and pseudo-localization testing.",
     "ro": "Inginer specializat în internaționalizare (i18n), cu experiență în ICU MessageFormat, regulile de pluralizare CLDR, machete RTL și bidirecționale, formatarea datelor, numerelor și monedelor în funcție de regiune, fluxuri de extragere a textelor și testarea pseudolocalizării."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7619,7 +7619,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-i18n-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-i18n-engineer.md",
    "license": "MIT",
@@ -7630,9 +7630,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-i18n-engineer-1.0.1.zip",
-    "sha256": "1a66444bff02aa1bcd5e1d511519708011b0ac7fcea767ce39e85fbef91a7a4e",
-    "size": 8863
+    "url": "dist/javis.agency.engineering-i18n-engineer-1.0.2.zip",
+    "sha256": "0ae9d1237b0a7a33e3bc343b12167ad5e0d6349a1ee4e06b5915945e25271cd7",
+    "size": 8896
    }
   },
   {
@@ -7648,7 +7648,7 @@
     "en": "Expert identity engineer for OAuth 2.0/OIDC flows, enterprise SSO (SAML/OIDC) and SCIM provisioning, passkeys/WebAuthn, session architecture, and multi-tenant authorization with RBAC/ABAC.",
     "ro": "Inginer specializat în identitate, cu experiență în fluxuri OAuth 2.0/OIDC, SSO pentru companii (SAML/OIDC) și furnizarea conturilor prin SCIM, passkey-uri/WebAuthn, arhitectura sesiunilor și autorizarea pentru mai mulți clienți, folosind RBAC/ABAC."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7661,7 +7661,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-identity-access-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-identity-access-engineer.md",
    "license": "MIT",
@@ -7672,9 +7672,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-identity-access-engineer-1.0.1.zip",
-    "sha256": "3479b22ab1334d461c756323744bfaf17674a9c73bbb9e87d1c2d89884ac29a9",
-    "size": 9519
+    "url": "dist/javis.agency.engineering-identity-access-engineer-1.0.2.zip",
+    "sha256": "100cd12f72fda49515a5a546696e9cd808f39e80514abddde1f5b96c504d12ef",
+    "size": 9551
    }
   },
   {
