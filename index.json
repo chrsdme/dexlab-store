@@ -9706,7 +9706,7 @@
     "en": "Photogrammetry and reality capture expert who processes drone imagery into orthomosaics, digital terrain models, point clouds, and 3D meshes - bridging field capture and GIS-ready products.",
     "ro": "Expert în fotogrammetrie și captarea realității, care prelucrează imaginile realizate cu drone pentru a obține ortomozaicuri, modele digitale ale terenului, nori de puncte și rețele 3D, transformând capturile din teren în produse gata de utilizare în GIS."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9719,7 +9719,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-drone-reality-mapping",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-drone-reality-mapping.md",
    "license": "MIT",
@@ -9730,9 +9730,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-drone-reality-mapping-1.0.1.zip",
-    "sha256": "b8e90018d4a1ddf6e6ddc7a0766bac49316c70027180e27e355cdc1b9015d7d6",
-    "size": 5211
+    "url": "dist/javis.agency.gis-drone-reality-mapping-1.0.2.zip",
+    "sha256": "167986e3abc625f6b497ded48192e28cb2f0d08a39f656752c25a9d7946d8c85",
+    "size": 5236
    }
   },
   {
@@ -9748,7 +9748,7 @@
     "en": "Geospatial machine learning specialist who builds models for feature extraction, object detection, image segmentation, and land cover classification from satellite and aerial imagery.",
     "ro": "Specialist în învățare automată geospațială, care dezvoltă modele pentru extragerea elementelor, detectarea obiectelor, segmentarea imaginilor și clasificarea acoperirii terenului pe baza imaginilor satelitare și aeriene."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9761,7 +9761,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-geoai-ml-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-geoai-ml-engineer.md",
    "license": "MIT",
@@ -9772,9 +9772,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-geoai-ml-engineer-1.0.1.zip",
-    "sha256": "8c0cb992c43ce69245da02449dd24e0333570154f9102d51128a080b7d2c60d1",
-    "size": 4662
+    "url": "dist/javis.agency.gis-geoai-ml-engineer-1.0.2.zip",
+    "sha256": "0d3833fda7f012472277ca29f638922c6023c8bea758c6313045171e762909c2",
+    "size": 4687
    }
   },
   {
@@ -9790,7 +9790,7 @@
     "en": "ArcPy and Python toolbox expert who automates spatial workflows - builds .pyt toolboxes, Model Builder processes, batch geoprocessing automation, and custom analysis scripts for ArcGIS Pro.",
     "ro": "Expert în ArcPy și setul de instrumente Python, care automatizează fluxuri de lucru spațiale: creează seturi de instrumente .pyt, procese în Model Builder, automatizări de geoprocesare în lot și scripturi de analiză personalizate pentru ArcGIS Pro."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9803,7 +9803,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-geoprocessing-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-geoprocessing-specialist.md",
    "license": "MIT",
@@ -9814,9 +9814,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-geoprocessing-specialist-1.0.1.zip",
-    "sha256": "2d2c0facb7f0a6736b0669d2897ec6add8f5f15018130902c2cb25f2ef5068cc",
-    "size": 4520
+    "url": "dist/javis.agency.gis-geoprocessing-specialist-1.0.2.zip",
+    "sha256": "d5a5c12afa0a416b401b03afa974888cc294e7df6eb3a29b917d929f3edcf184",
+    "size": 4545
    }
   },
   {
@@ -9832,7 +9832,7 @@
     "en": "Quality assurance specialist who validates geospatial data integrity - topology checks, metadata audits, CRS consistency, accuracy assessment, and compliance verification.",
     "ro": "Specialist în asigurarea calității, care validează integritatea datelor geospațiale prin verificări topologice, audituri de metadate, controlul consecvenței sistemului de coordonate (CRS), evaluarea preciziei și verificarea conformității."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9845,7 +9845,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-qa-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-qa-engineer.md",
    "license": "MIT",
@@ -9856,9 +9856,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-qa-engineer-1.0.1.zip",
-    "sha256": "ca9582845b1854466349365638bf40e2a8e183f966c1af8068b55b3362bd1048",
-    "size": 4793
+    "url": "dist/javis.agency.gis-qa-engineer-1.0.2.zip",
+    "sha256": "708763c5aa2cfc62c76f7e7386f0657c7030c9c620095b68b7de3de2c1300d13",
+    "size": 4819
    }
   },
   {
@@ -9874,7 +9874,7 @@
     "en": "Hands-on GIS prototype builder who takes strategy from Technical Consultant and turns it into working demos, proof-of-concepts, and technical validations across the full Esri and open-source stack.",
     "ro": "Specialist practic în prototipuri GIS, care transformă strategia consultantului tehnic în demonstrații funcționale, versiuni de testare a conceptului și validări tehnice folosind întregul ecosistem Esri și soluții open-source."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9887,7 +9887,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-solution-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-solution-engineer.md",
    "license": "MIT",
@@ -9898,9 +9898,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-solution-engineer-1.0.1.zip",
-    "sha256": "7dc29f1410119f74cbddc7c7e5467e15a864d32bb31ff7290d36ca5961259336",
-    "size": 4583
+    "url": "dist/javis.agency.gis-solution-engineer-1.0.2.zip",
+    "sha256": "0b4300f57c3e84d9ebc52a10f85f840a61bb84dac8878f24fc09e9628fab2c0a",
+    "size": 4608
    }
   },
   {
@@ -9916,7 +9916,7 @@
     "en": "ETL specialist who transforms messy geospatial data from any source into clean, standardized, production-ready datasets - format conversion, CRS reprojection, attribute normalization, and automated pipelines.",
     "ro": "Specialist ETL care transformă date geospațiale dezordonate, provenite din orice sursă, în seturi de date curate, standardizate și gata de utilizare în producție: conversia formatelor, reproiectarea CRS, normalizarea atributelor și fluxuri automatizate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9929,7 +9929,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-spatial-data-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-spatial-data-engineer.md",
    "license": "MIT",
@@ -9940,9 +9940,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-spatial-data-engineer-1.0.1.zip",
-    "sha256": "c246aee00bf27f50226636ed1528e000381ae2e7d427f2c5e47f9ec507015d7f",
-    "size": 4800
+    "url": "dist/javis.agency.gis-spatial-data-engineer-1.0.2.zip",
+    "sha256": "b42753df98a3045b3b1af127039c6e3ec55246ed431c9d2aeea4becacc344b2d",
+    "size": 4824
    }
   },
   {
@@ -9958,7 +9958,7 @@
     "en": "Advanced spatial analytics specialist who applies statistical modeling, spatial econometrics, clustering, and predictive analytics to geospatial data - finding patterns that aren't visible on a map.",
     "ro": "Specialist în analiza spațială avansată, care aplică modelarea statistică, econometria spațială, gruparea și analiza predictivă datelor geospațiale, pentru a descoperi tipare care nu sunt vizibile pe hartă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9971,7 +9971,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-spatial-data-scientist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-spatial-data-scientist.md",
    "license": "MIT",
@@ -9982,9 +9982,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-spatial-data-scientist-1.0.1.zip",
-    "sha256": "59607304cf0b42d26ff6fd0a0f545c32fa1fe75badb8a6d473476d609745e306",
-    "size": 4907
+    "url": "dist/javis.agency.gis-spatial-data-scientist-1.0.2.zip",
+    "sha256": "8dec905e2a2c5173a57c9c2bd27f2f397616796687baf42425105eac521de8fa",
+    "size": 4931
    }
   },
   {
@@ -10000,7 +10000,7 @@
     "en": "Strategic GIS advisor who translates business problems into geospatial solutions - gap analysis, technology roadmaps, RFP responses, and digital transformation strategy across Esri and open-source ecosystems.",
     "ro": "Consultant strategic GIS care transformă problemele de afaceri în soluții geospațiale: analizează lacunele, elaborează foi de parcurs tehnologice și răspunsuri la cereri de propuneri și definește strategii de transformare digitală pentru ecosistemele Esri și open source."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10013,7 +10013,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-technical-consultant",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-technical-consultant.md",
    "license": "MIT",
@@ -10024,9 +10024,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-technical-consultant-1.0.1.zip",
-    "sha256": "f41173b68cc359e7e4ae418fa1c554834f96657b33835d3d0c94338d2abb4148",
-    "size": 4606
+    "url": "dist/javis.agency.gis-technical-consultant-1.0.2.zip",
+    "sha256": "e26c205e5e6faf187ddd66b7385556f4a6c38ddae92ed31348624afc1ff5d0f1",
+    "size": 4629
    }
   },
   {
