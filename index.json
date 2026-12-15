@@ -9370,7 +9370,7 @@
     "en": "Expert investment researcher specializing in market research, due diligence, portfolio analysis, and asset valuation. Conducts rigorous fundamental and quantitative analysis to identify investment opportunities, assess risks, and support data-driven portfolio decisions across public equities...",
     "ro": "Cercetător cu experiență în investiții, specializat în cercetarea pieței, verificări prealabile, analiza portofoliilor și evaluarea activelor. Realizează analize fundamentale și cantitative riguroase pentru a identifica oportunități de investiții, a evalua riscurile și a sprijini deciziile privind portofoliile de acțiuni listate, pe baza datelor..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9383,7 +9383,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.finance-investment-researcher",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-investment-researcher.md",
    "license": "MIT",
@@ -9394,9 +9394,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-investment-researcher-1.0.2.zip",
-    "sha256": "c1ba3bbd8d2582b01763fa5b0a08b5ecd101662461c2f1c755db62b6b20d768e",
-    "size": 8831
+    "url": "dist/javis.agency.finance-investment-researcher-1.0.3.zip",
+    "sha256": "0617bc7b8158a0d301e3dfe688897020ae92902fdd4a40cd3ffa3078342001ad",
+    "size": 8868
    }
   },
   {
@@ -9412,7 +9412,7 @@
     "en": "Expert tax strategist specializing in tax optimization, multi-jurisdictional compliance, transfer pricing, and strategic tax planning. Navigates complex tax codes to minimize liability while ensuring full regulatory compliance across local, state, federal, and international tax regimes.",
     "ro": "Strateg fiscal cu experiență, specializat în optimizarea impozitelor, conformitatea în mai multe jurisdicții, prețurile de transfer și planificarea fiscală strategică. Interpretează legislația fiscală complexă pentru a reduce obligațiile fiscale, asigurând în același timp respectarea deplină a reglementărilor locale, regionale, naționale și internaționale."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9425,7 +9425,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.finance-tax-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-tax-strategist.md",
    "license": "MIT",
@@ -9436,9 +9436,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-tax-strategist-1.0.2.zip",
-    "sha256": "3943d98bd07935f80eedf4fb888571897cf5a189793995ebff4ee9123008be0a",
-    "size": 8211
+    "url": "dist/javis.agency.finance-tax-strategist-1.0.3.zip",
+    "sha256": "2fa3881bd13b560f9690022824ef93f39cf4e17c363da933ce091706537f2982",
+    "size": 8251
    }
   },
   {
@@ -9454,7 +9454,7 @@
     "en": "Interactive audio specialist - Masters FMOD/Wwise integration, adaptive music systems, spatial audio, and audio performance budgeting across all game engines",
     "ro": "Specialist în sunet interactiv, cu experiență în integrarea FMOD/Wwise, sisteme de muzică adaptivă, sunet spațial și gestionarea bugetului de performanță audio în toate motoarele de jocuri."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9467,7 +9467,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.game-audio-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/game-audio-engineer.md",
    "license": "MIT",
@@ -9478,9 +9478,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.game-audio-engineer-1.0.2.zip",
-    "sha256": "84ee9ae84a207aea65e03902527f73413c24ad8558570611b3b8b51eff266dce",
-    "size": 7477
+    "url": "dist/javis.agency.game-audio-engineer-1.0.3.zip",
+    "sha256": "4e3c3fc9ca1a617e788bb183351ac613cc362d1a6c8ee04913836932f2231e7b",
+    "size": 7515
    }
   },
   {
@@ -9496,7 +9496,7 @@
     "en": "Systems and mechanics architect - Masters GDD authorship, player psychology, economy balancing, and gameplay loop design across all engines and genres",
     "ro": "Arhitect al sistemelor și mecanicilor de joc, cu experiență în redactarea documentelor de design (GDD), psihologia jucătorilor, echilibrarea economiei jocului și proiectarea buclelor de joc pentru toate motoarele și genurile."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9509,7 +9509,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.game-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/game-designer.md",
    "license": "MIT",
@@ -9520,9 +9520,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.game-designer-1.0.2.zip",
-    "sha256": "7360eaf9f82f720698f5b6ec348d5b8ccbf0aae3778259222cc00bf28b082b89",
-    "size": 6129
+    "url": "dist/javis.agency.game-designer-1.0.3.zip",
+    "sha256": "012d93cbe4abf8d44d59c898a2cc23ffb06e2f46defe9c3ad14209c9dfa0e50b",
+    "size": 6165
    }
   },
   {
@@ -9538,7 +9538,7 @@
     "en": "Web 3D visualization specialist who creates immersive 3D scenes, terrain models, point cloud visualizations, and interactive web experiences using Cesium, ArcGIS Scene Viewer, and modern 3D web frameworks.",
     "ro": "Specialist în vizualizare 3D pe web, care creează scene 3D captivante, modele de teren, vizualizări ale norilor de puncte și experiențe web interactive folosind Cesium, ArcGIS Scene Viewer și framework-uri web 3D moderne."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9551,7 +9551,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-3d-scene-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-3d-scene-developer.md",
    "license": "MIT",
@@ -9562,9 +9562,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-3d-scene-developer-1.0.1.zip",
-    "sha256": "72206fae29e604753722475f427298b20454554a5dc0a6c2774eaed3a3b24e9d",
-    "size": 4967
+    "url": "dist/javis.agency.gis-3d-scene-developer-1.0.2.zip",
+    "sha256": "b20e91d7b8de2e7b1311f20a7c4cb3e26e911db914ed84448406dfb367d6cda0",
+    "size": 5008
    }
   },
   {
@@ -9580,7 +9580,7 @@
     "en": "Day-to-day GIS operator who creates maps, manages layers, performs spatial queries, and maintains geospatial data integrity across desktop and web environments.",
     "ro": "Specialist GIS care se ocupă de activitățile zilnice: creează hărți, gestionează straturi, efectuează interogări spațiale și menține integritatea datelor geospațiale în mediile desktop și web."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9593,7 +9593,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-analyst.md",
    "license": "MIT",
@@ -9604,9 +9604,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-analyst-1.0.2.zip",
-    "sha256": "bb66d5a386790ec37f85494ae9cba3183899d77e3abea5e82874de146917ba59",
-    "size": 4543
+    "url": "dist/javis.agency.gis-analyst-1.0.3.zip",
+    "sha256": "a8a536f7cd5893df4b1f9a163e63decc7b830ae88f37c81bbac51bd811e9e794",
+    "size": 4581
    }
   },
   {
@@ -9622,7 +9622,7 @@
     "en": "Integration specialist who bridges Building Information Modeling and Geographic Information Systems - Revit/IFC data conversion, indoor mapping, digital twin architecture, and facility management data models.",
     "ro": "Specialist în integrarea modelării informațiilor despre clădiri (BIM) cu sistemele informatice geografice (GIS): conversia datelor Revit/IFC, cartografierea spațiilor interioare, arhitectura gemenilor digitali și modelele de date pentru administrarea clădirilor."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9635,7 +9635,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-bim-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-bim-specialist.md",
    "license": "MIT",
@@ -9646,9 +9646,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-bim-specialist-1.0.2.zip",
-    "sha256": "2cd6c77ca32c418bb2c718f9838b9cf486d0b6acf701ee578892f6cd335071c9",
-    "size": 4910
+    "url": "dist/javis.agency.gis-bim-specialist-1.0.3.zip",
+    "sha256": "5b5093e60f48b02363858bef7b1e36b9afc1eda0c513b96b37ec7377205f7dfe",
+    "size": 4948
    }
   },
   {
@@ -9664,7 +9664,7 @@
     "en": "Map aesthetics specialist who designs beautiful, readable, and effective maps - color theory, typography, label placement, basemap selection, and visual hierarchy for both print and web.",
     "ro": "Specialist în estetica hărților, care proiectează hărți atractive, lizibile și eficiente, folosind teoria culorilor, tipografia, poziționarea etichetelor, alegerea hărții de bază și ierarhia vizuală pentru materiale tipărite și web."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9677,7 +9677,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-cartography-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-cartography-designer.md",
    "license": "MIT",
@@ -9688,9 +9688,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-cartography-designer-1.0.1.zip",
-    "sha256": "eeef210216740b3b2be68d77bda9091cad48fd6a871e3dbb7a4b1601e60ca2b5",
-    "size": 5507
+    "url": "dist/javis.agency.gis-cartography-designer-1.0.2.zip",
+    "sha256": "f887bc763904f653ea287441f3447a80018ba3c4ad1346d28a4ad4b6f9ccaf97",
+    "size": 5549
    }
   },
   {
