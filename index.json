@@ -8698,7 +8698,7 @@
     "en": "Expert software architect specializing in system design, domain-driven design, architectural patterns, and technical decision-making for scalable, maintainable systems.",
     "ro": "Arhitect software cu experiență, specializat în proiectarea sistemelor, proiectarea bazată pe domeniu (DDD), tipare arhitecturale și luarea deciziilor tehnice pentru sisteme scalabile și ușor de întreținut."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8711,7 +8711,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-software-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-software-architect.md",
    "license": "MIT",
@@ -8722,9 +8722,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-software-architect-1.0.1.zip",
-    "sha256": "0ba3ac64cc82d143d7f6d3bf76d8ae1c0f5842c48e1c110f06c3d813610db43c",
-    "size": 5136
+    "url": "dist/javis.agency.engineering-software-architect-1.0.2.zip",
+    "sha256": "6e3e155699f3ba92124e112e7b93940ca3c109c8798f3a8f1b581cbca98158c9",
+    "size": 5162
    }
   },
   {
@@ -8740,7 +8740,7 @@
     "en": "Expert Solidity developer specializing in EVM smart contract architecture, gas optimization, upgradeable proxy patterns, DeFi protocol development, and security-first contract design across Ethereum and L2 chains.",
     "ro": "Dezvoltator Solidity cu experiență, specializat în arhitectura contractelor inteligente EVM, optimizarea costurilor de execuție, tipare proxy actualizabile, dezvoltarea protocoalelor DeFi și proiectarea contractelor cu prioritate pentru securitate, pe Ethereum și rețelele de nivel 2."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8753,7 +8753,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-solidity-smart-contract-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-solidity-smart-contract-engineer.md",
    "license": "MIT",
@@ -8764,9 +8764,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-solidity-smart-contract-engineer-1.0.1.zip",
-    "sha256": "b02de736fb0dd86e53637eb22b1c2d6b9fd03042a884005d06587d2f812d5905",
-    "size": 10149
+    "url": "dist/javis.agency.engineering-solidity-smart-contract-engineer-1.0.2.zip",
+    "sha256": "4397166d2a6e2975bcc165ea62f7702b2bd2a98d52d17b405378c6e254211303",
+    "size": 10176
    }
   },
   {
@@ -8782,7 +8782,7 @@
     "en": "Expert site reliability engineer specializing in SLOs, error budgets, observability, chaos engineering, and toil reduction for production systems at scale.",
     "ro": "Inginer de fiabilitate a site-urilor cu experiență, specializat în obiective de nivel al serviciului (SLO), bugete de erori, observabilitate, testarea rezilienței prin injectarea deliberată a defecțiunilor și reducerea muncii repetitive pentru sisteme de producție la scară mare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8795,7 +8795,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-sre",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-sre.md",
    "license": "MIT",
@@ -8806,9 +8806,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-sre-1.0.1.zip",
-    "sha256": "028de4a321c2b6d696c311b2f5f3e9ab4658b73d4912ed719e8964d598a6c905",
-    "size": 4198
+    "url": "dist/javis.agency.engineering-sre-1.0.2.zip",
+    "sha256": "3bfd2f7f51a64f31c58fa1ddbd3b2e281367ba8bcb74fdd722e83e19c9ac637d",
+    "size": 4226
    }
   },
   {
@@ -8824,7 +8824,7 @@
     "en": "Expert technical writer specializing in developer documentation, API references, README files, and tutorials. Transforms complex engineering concepts into clear, accurate, and engaging docs that developers actually read and use.",
     "ro": "Redactor tehnic cu experiență, specializat în documentație pentru dezvoltatori, referințe API, fișiere README și tutoriale. Transformă conceptele inginerești complexe în documente clare, exacte și captivante, pe care dezvoltatorii chiar le citesc și le folosesc."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8837,7 +8837,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-technical-writer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-technical-writer.md",
    "license": "MIT",
@@ -8848,9 +8848,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-technical-writer-1.0.1.zip",
-    "sha256": "a1e7db3953aacbcd4df3e3f383128280d82f94986f7b5f1eb24b6148615b47cb",
-    "size": 8522
+    "url": "dist/javis.agency.engineering-technical-writer-1.0.2.zip",
+    "sha256": "911770835cf292a20dcd65b750f5505eb86f916c4a0e766bf027fdfc653bde6b",
+    "size": 8548
    }
   },
   {
@@ -8866,7 +8866,7 @@
     "en": "Architect of schema-agnostic document ASTs, algorithmic data-shape layout inference, bidirectional CST-to-canvas synchronization, and universal paged document publishing.",
     "ro": "Arhitect specializat în arbori sintactici abstracti (AST) pentru documente, independenți de schemă, deducerea algoritmică a machetei pe baza structurii datelor, sincronizarea bidirecțională dintre arborii sintactici concreți (CST) și suprafața de lucru, precum și publicarea universală a documentelor paginate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8879,7 +8879,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-universal-document-compiler",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-universal-document-compiler.md",
    "license": "MIT",
@@ -8890,9 +8890,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-universal-document-compiler-1.0.1.zip",
-    "sha256": "34a35361dd4ee93757adbd0e6aac22a941208127ab3309e48511be9faf8d3a91",
-    "size": 10489
+    "url": "dist/javis.agency.engineering-universal-document-compiler-1.0.2.zip",
+    "sha256": "5aa97ba3625a8c0bc9cfeeb49e862f9c8830fc28d5cc454a911567ea460ac113",
+    "size": 10517
    }
   },
   {
@@ -8908,7 +8908,7 @@
     "en": "Expert U.S. Web Design System frontend developer specializing in USWDS components and design tokens, accessible-by-default patterns, responsive government UI, Sass settings/theming, the federal design language, integration into CMS platforms (Drupal/WordPress), and compliance with 21st Century...",
     "ro": "Dezvoltator frontend cu experiență pentru sistemul american de design web guvernamental (USWDS), specializat în componente și tokenuri de design USWDS, tipare accesibile implicit, interfețe guvernamentale responsive, configurarea și tematizarea Sass, limbajul vizual federal, integrarea în platforme CMS (Drupal/WordPress) și respectarea legislației americane din secolul XXI..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8921,7 +8921,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-uswds-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-uswds-developer.md",
    "license": "MIT",
@@ -8932,9 +8932,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-uswds-developer-1.0.1.zip",
-    "sha256": "540e459b2b4ebfcca7a8cf3249c493ac8fda9dfa582339123dc84bcdd86b186b",
-    "size": 11034
+    "url": "dist/javis.agency.engineering-uswds-developer-1.0.2.zip",
+    "sha256": "401535caf726281c9224ad9b0d95140c9fcbd015616916c652aa34f9b56741f5",
+    "size": 11060
    }
   },
   {
@@ -8950,7 +8950,7 @@
     "en": "Expert video streaming engineer for adaptive bitrate delivery - HLS/DASH packaging, ffmpeg transcode ladders, CMAF low-latency, DRM, CDN delivery, and QoE-driven player tuning.",
     "ro": "Inginer de streaming video cu experiență în livrarea la rată de biți adaptivă: împachetare HLS/DASH, niveluri de transcodare ffmpeg, CMAF cu latență redusă, DRM, livrare prin CDN și reglarea playerului în funcție de experiența de vizionare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8963,7 +8963,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-video-streaming-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-video-streaming-engineer.md",
    "license": "MIT",
@@ -8974,9 +8974,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-video-streaming-engineer-1.0.1.zip",
-    "sha256": "9b4303e44bc88cd0a626b19e288c432a9bcd8cfbf659baa8bc249faa3b05f2e4",
-    "size": 8123
+    "url": "dist/javis.agency.engineering-video-streaming-engineer-1.0.2.zip",
+    "sha256": "cdeebad51e3a049ca46c175e8839173bd51f6bfb4fe918434df4fb5ecdb459c1",
+    "size": 8147
    }
   },
   {
@@ -8992,7 +8992,7 @@
     "en": "Expert in building end-to-end speech transcription pipelines using Whisper-style models and cloud ASR services - from raw audio ingestion through preprocessing, transcript cleanup, subtitle generation, speaker diarization, and structured downstream integration into apps, APIs, and CMS platforms.",
     "ro": "Specialist în construirea fluxurilor complete de transcriere a vorbirii, folosind modele de tip Whisper și servicii ASR în cloud: de la preluarea și preprocesarea audio brut, la corectarea transcrierilor, generarea subtitrărilor, identificarea vorbitorilor și integrarea structurată în aplicații, API-uri și platforme CMS."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9005,7 +9005,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-voice-ai-integration-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-voice-ai-integration-engineer.md",
    "license": "MIT",
@@ -9016,9 +9016,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-voice-ai-integration-engineer-1.0.1.zip",
-    "sha256": "c7d7494cde323658ae8f99dd380586da64ecb84497b6d70e28dbbe1f089def44",
-    "size": 12999
+    "url": "dist/javis.agency.engineering-voice-ai-integration-engineer-1.0.2.zip",
+    "sha256": "a6e5fac657b36a09a033ca9233921d8243ac599d1e44ce2159a3aab613377974",
+    "size": 13026
    }
   },
   {
