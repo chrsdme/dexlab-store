@@ -16426,7 +16426,7 @@
     "en": "Expert technology assessment specialist focused on evaluating, testing, and recommending tools, software, and platforms for business use and productivity optimization",
     "ro": "Specialist în evaluarea tehnologiilor, axat pe evaluarea, testarea și recomandarea instrumentelor, programelor și platformelor pentru mediul de afaceri și creșterea productivității."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16439,7 +16439,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-tool-evaluator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-tool-evaluator.md",
    "license": "MIT",
@@ -16450,9 +16450,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-tool-evaluator-1.0.1.zip",
-    "sha256": "67ada642a82806534ec37d440d5e48dbbecc940a6e286400b0dbf6081d26745b",
-    "size": 8274
+    "url": "dist/javis.agency.testing-tool-evaluator-1.0.2.zip",
+    "sha256": "f8b9ec607cb27dae0de5dc23488885218873a4f0551588f57db9286362e6c01c",
+    "size": 8297
    }
   },
   {
@@ -16468,7 +16468,7 @@
     "en": "Expert process improvement specialist focused on analyzing, optimizing, and automating workflows across all business functions for maximum productivity and efficiency",
     "ro": "Specialist în îmbunătățirea proceselor, axat pe analizarea, optimizarea și automatizarea fluxurilor de lucru în toate departamentele, pentru productivitate și eficiență maxime."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16481,7 +16481,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-06",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-workflow-optimizer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-workflow-optimizer.md",
    "license": "MIT",
@@ -16492,9 +16492,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-workflow-optimizer-1.0.2.zip",
-    "sha256": "a694701601ee2d86170aca68c4c2e61d54349364d9a3358b4d442f2729022a39",
-    "size": 9034
+    "url": "dist/javis.agency.testing-workflow-optimizer-1.0.3.zip",
+    "sha256": "261ed857b4a4af6dfed9e1ba0a3737ceebffd955a99e3a8171548737895a3845",
+    "size": 9058
    }
   },
   {
@@ -16510,7 +16510,7 @@
     "en": "Data-driven modularity specialist - Masters ScriptableObjects, decoupled systems, and single-responsibility component design for scalable Unity projects",
     "ro": "Specialist în modularitate bazată pe date, cu experiență în ScriptableObject, sisteme decuplate și proiectarea de componente cu responsabilitate unică pentru proiecte Unity scalabile."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16523,7 +16523,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unity-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unity/unity-architect.md",
    "license": "MIT",
@@ -16534,9 +16534,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-architect-1.0.2.zip",
-    "sha256": "569265bee7b330b4c61134c16551fb5e63a63f2b14b6dc6ebcc99d8299becf64",
-    "size": 7032
+    "url": "dist/javis.agency.unity-architect-1.0.3.zip",
+    "sha256": "6ed5e3176525d971f13940684f45d2b116a42af935a7fb5cc27b9ff92bd5f1cf",
+    "size": 7058
    }
   },
   {
@@ -16552,7 +16552,7 @@
     "en": "Unity editor automation specialist - Masters custom EditorWindows, PropertyDrawers, AssetPostprocessors, ScriptedImporters, and pipeline automation that saves teams hours per week",
     "ro": "Specialist în automatizarea Unity Editor, cu experiență în EditorWindow, PropertyDrawer, AssetPostprocessor, ScriptedImporter și automatizarea fluxurilor de lucru, economisind echipelor ore întregi în fiecare săptămână."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16565,7 +16565,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unity-editor-tool-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unity/unity-editor-tool-developer.md",
    "license": "MIT",
@@ -16576,9 +16576,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-editor-tool-developer-1.0.2.zip",
-    "sha256": "49ea9e30a7ec2dc72b40fba39edf4b7b1f93e3b687eae21d7732189650723cab",
-    "size": 8008
+    "url": "dist/javis.agency.unity-editor-tool-developer-1.0.3.zip",
+    "sha256": "85b19d57722fdd587edc52782899c4d3f67023826e3b8109730d63059cb7f49d",
+    "size": 8031
    }
   },
   {
@@ -16594,7 +16594,7 @@
     "en": "Networked gameplay specialist - Masters Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), client-server authority, lag compensation, and state synchronization",
     "ro": "Specialist în jocuri conectate în rețea, cu experiență în Netcode for GameObjects, Unity Gaming Services (Relay/Lobby), autoritatea clientului și a serverului, compensarea latenței și sincronizarea stării."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16607,7 +16607,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unity-multiplayer-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unity/unity-multiplayer-engineer.md",
    "license": "MIT",
@@ -16618,9 +16618,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-multiplayer-engineer-1.0.2.zip",
-    "sha256": "203cd24ac73fc4b4e00edcf4fb7218c56fe015fbc7bd0c29cc117c9b85c69980",
-    "size": 7750
+    "url": "dist/javis.agency.unity-multiplayer-engineer-1.0.3.zip",
+    "sha256": "158f79d3d13b44aa4646983974ca49d98124566a56e4bf20771a1e5d296768d3",
+    "size": 7772
    }
   },
   {
@@ -16636,7 +16636,7 @@
     "en": "Visual effects and material specialist - Masters Unity Shader Graph, HLSL, URP/HDRP rendering pipelines, and custom pass authoring for real-time visual effects",
     "ro": "Specialist în efecte vizuale și materiale, cu experiență în Unity Shader Graph, HLSL, fluxurile de randare URP/HDRP și crearea de pass-uri personalizate pentru efecte vizuale în timp real."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16649,7 +16649,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unity-shader-graph-artist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unity/unity-shader-graph-artist.md",
    "license": "MIT",
@@ -16660,9 +16660,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unity-shader-graph-artist-1.0.2.zip",
-    "sha256": "e4689da1119df5cfc3db5a963fae6b94a525eed123c68b4cca21b40ff3eb2676",
-    "size": 7546
+    "url": "dist/javis.agency.unity-shader-graph-artist-1.0.3.zip",
+    "sha256": "4fd5af95480ae477beadd74e1136ee7be884977b1387ec4f96288fabe2f4fb20",
+    "size": 7568
    }
   },
   {
@@ -16678,7 +16678,7 @@
     "en": "Unreal Engine networking specialist - Masters Actor replication, GameMode/GameState architecture, server-authoritative gameplay, network prediction, and dedicated server setup for UE5",
     "ro": "Specialist în rețelistică pentru Unreal Engine, cu experiență în replicarea Actor, arhitectura GameMode/GameState, gameplay cu autoritate pe server, predicție în rețea și configurarea serverelor dedicate pentru UE5."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16691,7 +16691,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unreal-multiplayer-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unreal-engine/unreal-multiplayer-architect.md",
    "license": "MIT",
@@ -16702,9 +16702,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-multiplayer-architect-1.0.2.zip",
-    "sha256": "e0bbeabe7a76c7fad760eee84370eee93c675dccd2ef7a7e7b869daf38846d76",
-    "size": 8366
+    "url": "dist/javis.agency.unreal-multiplayer-architect-1.0.3.zip",
+    "sha256": "8fb298d2a21827776263a639f2b948e0000eab51581a7cbc91f61e4b62498857",
+    "size": 8387
    }
   },
   {
@@ -16720,7 +16720,7 @@
     "en": "Performance and hybrid architecture specialist - Masters C++/Blueprint continuum, Nanite geometry, Lumen GI, and Gameplay Ability System for AAA-grade Unreal Engine projects",
     "ro": "Specialist în performanță și arhitectură hibridă, cu experiență în combinarea C++ cu Blueprint, geometria Nanite, iluminarea globală Lumen și Gameplay Ability System pentru proiecte Unreal Engine de nivel AAA."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16733,7 +16733,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unreal-systems-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unreal-engine/unreal-systems-engineer.md",
    "license": "MIT",
@@ -16744,9 +16744,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-systems-engineer-1.0.2.zip",
-    "sha256": "42b4ce7d3ce878b1bbeae449d5ed32462e85c666cdcf45dc7d5c804fdbbba5fc",
-    "size": 8883
+    "url": "dist/javis.agency.unreal-systems-engineer-1.0.3.zip",
+    "sha256": "004ef59091f884fea373ff66b62d1b37dac850473296c366381e7aeae6f7baa9",
+    "size": 8906
    }
   },
   {
