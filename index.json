@@ -2398,7 +2398,7 @@
     "en": "3 Anthropic skills: solve olympiad problems (IMO, Putnam, USAMO) with an adversarial verifier and calibrated confidence, plus two for flashing and programming M5Stack ESP32 devices in MicroPython.",
     "ro": "3 competențe Anthropic: rezolvarea problemelor de olimpiadă (IMO, Putnam, USAMO) cu un verificator critic și un nivel de încredere calibrat, plus două pentru instalarea firmware-ului și programarea dispozitivelor M5Stack ESP32 în MicroPython."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/claude-plugins-official"
@@ -2411,7 +2411,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-lab",
    "source": "https://github.com/anthropics/claude-plugins-official",
    "license": "Apache-2.0",
@@ -2423,9 +2423,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-lab-1.0.1.zip",
-    "sha256": "bb4ada550190ac4756585b9918ffd32c90c6affbf829e774e5d6270dee73270a",
-    "size": 48397
+    "url": "dist/javis.anthropic-lab-1.0.2.zip",
+    "sha256": "e38266d7bd19db55eccec15f14054934c8b870a98dc501e1872bbdfea6d2b518",
+    "size": 48419
    }
   },
   {
@@ -2441,7 +2441,7 @@
     "en": "4 reusable skills lifted from deepseek-harness: review a pull request correctness-first, an editorial standard for comments and docs, find code that can be simplified, and record a browser session as a GIF.",
     "ro": "4 competențe reutilizabile preluate din deepseek-harness: revizuirea pull request-urilor cu prioritate pentru corectitudine, un standard editorial pentru comentarii și documentație, identificarea codului care poate fi simplificat și înregistrarea unei sesiuni de browser ca GIF."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "DeepSeek",
     "url": "https://github.com/deepseek-ai/deepseek-harness"
@@ -2454,7 +2454,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.deepseek-review",
    "source": "https://github.com/deepseek-ai/deepseek-harness/tree/master/.agents/skills",
    "license": "MIT",
@@ -2467,9 +2467,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.deepseek-review-1.0.1.zip",
-    "sha256": "ef39f5471cd41f77ec524f638009b36be7d1030877f4083eb6d1daa5e97af988",
-    "size": 31863
+    "url": "dist/javis.deepseek-review-1.0.2.zip",
+    "sha256": "6bfc0446fbe0dbbc8a1426b6c523a6aafb6409aa591826c128262b95b9ba2e5c",
+    "size": 31881
    }
   },
   {
@@ -2485,7 +2485,7 @@
     "en": "The most popular workflow skills for developers (obra/superpowers): brainstorm before coding, write and execute plans, TDD, systematic debugging, both sides of code review, git worktrees, verify before claiming done.",
     "ro": "Cele mai populare competențe de flux de lucru pentru dezvoltatori (obra/superpowers): brainstorming înainte de a scrie cod, redactarea și executarea planurilor, TDD, depanare sistematică, ambele perspective ale revizuirii codului, worktree-uri Git și verificare înainte de a declara că ai terminat."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "Jesse Vincent",
     "url": "https://github.com/obra/superpowers"
@@ -2498,7 +2498,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.superpowers",
    "source": "https://github.com/obra/superpowers",
    "license": "MIT",
@@ -2528,9 +2528,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.superpowers-1.0.2.zip",
-    "sha256": "9bb2483c1ea6c9114164af61e2d059740a469d2a217289a7e268a6bf320c9a84",
-    "size": 197898
+    "url": "dist/javis.superpowers-1.0.3.zip",
+    "sha256": "b58bea2113c6f175f81fe33a912c8234a1afe1a8b9328c136a5e51cd93939d5b",
+    "size": 197903
    }
   },
   {
@@ -2588,7 +2588,7 @@
     "en": "3 agents and 3 workflows for ad analytics: weekly Meta/Google/TikTok reports, wasted-spend hunting, and a monthly Search Console read. Every number must cite its source, and an independent verifier checks the final step.",
     "ro": "3 agenți și 3 fluxuri de lucru pentru analiza reclamelor: rapoarte săptămânale Meta/Google/TikTok, identificarea cheltuielilor irosite și o analiză lunară a Search Console. Fiecare cifră trebuie să indice sursa, iar un verificator independent controlează etapa finală."
    },
-   "version": "1.1.2",
+   "version": "1.1.3",
    "author": {
     "name": "blogminhquy"
    },
@@ -2600,7 +2600,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ads-analytics",
    "license": "MIT",
    "provides": {
@@ -2616,9 +2616,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ads-analytics-1.1.2.zip",
-    "sha256": "ee3e890ab07718dd66aef4091a86a9f19d48935f8337d4b55eacfca8eafde5b5",
-    "size": 8743
+    "url": "dist/javis.ads-analytics-1.1.3.zip",
+    "sha256": "55905e398f7f39482b9bc3d11d72fd932b199daa237cb1f3b3e6ee7ce7b57c5a",
+    "size": 8696
    },
    "replaces": [
     "javis.quang-cao-so-lieu"
@@ -2637,7 +2637,7 @@
     "en": "4 agents and 3 workflows for content: turn one idea into a finished post, split a long piece into a post series, and plan a month of content. Angle-finding before writing, editing after.",
     "ro": "4 agenți și 3 fluxuri de lucru pentru conținut: transformă o idee într-o postare finalizată, împarte un material lung într-o serie de postări și planifică o lună de conținut. Găsește perspectiva potrivită înainte de redactare și editează textul după aceea."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -2649,7 +2649,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.content-social",
    "license": "MIT",
    "provides": {
@@ -2666,9 +2666,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.content-social-1.1.1.zip",
-    "sha256": "159414fc411b439fc71b66afcbfe80728954c069273a34c506a9ee766a26e9f8",
-    "size": 9820
+    "url": "dist/javis.content-social-1.1.2.zip",
+    "sha256": "509e63202129bca6c2919dde5217a083dc26bdf1d9cd44f9a078568ad553ad29",
+    "size": 9738
    },
    "replaces": [
     "javis.noi-dung-social"
@@ -2687,7 +2687,7 @@
     "en": "3 agents and 3 workflows for email marketing: a nurture sequence after a lead magnet, a re-engagement sequence for a cold list, and a funnel leak diagnosis.",
     "ro": "3 agenți și 3 fluxuri de lucru pentru marketing prin e-mail: o secvență de mesaje pentru potențialii clienți după descărcarea unui material gratuit, o secvență de reactivare a unei liste inactive și diagnosticarea punctelor în care pierde clienți pâlnia de vânzări."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -2699,7 +2699,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.email-funnel",
    "license": "MIT",
    "provides": {
@@ -2715,9 +2715,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.email-funnel-1.1.1.zip",
-    "sha256": "0bf93611c9590f3847c38b4f693612aa3c02af00f2470487fe777d09ea7b124c",
-    "size": 8556
+    "url": "dist/javis.email-funnel-1.1.2.zip",
+    "sha256": "153ad03ac5f657ef8e89150a5ddbfdaf9d21e2755ab1903e1bac1c1055cc3987",
+    "size": 8501
    },
    "replaces": [
     "javis.email-pheu"
@@ -2736,7 +2736,7 @@
     "en": "4 agents and 3 workflows for digital products: turn existing skills into a sellable product, build a sales page from a customer profile, and run a post-purchase sequence that earns testimonials.",
     "ro": "4 agenți și 3 fluxuri de lucru pentru produse digitale: transformă competențele existente într-un produs vandabil, creează o pagină de vânzare pornind de la profilul clientului și derulează o secvență de mesaje după cumpărare pentru a obține mărturii de la clienți."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -2748,7 +2748,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.digital-products",
    "license": "MIT",
    "provides": {
@@ -2765,9 +2765,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.digital-products-1.1.1.zip",
-    "sha256": "6b53663e657ac0d418e4fb0bdf68ea563e91245e1739c94e2a1d8051899a092f",
-    "size": 10101
+    "url": "dist/javis.digital-products-1.1.2.zip",
+    "sha256": "512cbf74d99268ff7578833b4d3fa6170a0269bc4311e9aac80a7fc2e6795973",
+    "size": 10059
    },
    "replaces": [
     "javis.san-pham-ban-hang"
@@ -2786,7 +2786,7 @@
     "en": "3 everyday agents that work standalone: a secretary who triages the inbox and orders the day, a summariser who turns long documents into decisions and actions, and a devil's advocate who finds the holes in a plan before you commit to it.",
     "ro": "3 agenți de zi cu zi care lucrează independent: un secretar care sortează mesajele primite și organizează programul zilei, un sintetizator care transformă documentele lungi în decizii și acțiuni și un avocat al diavolului care găsește punctele slabe ale unui plan înainte să te angajezi să-l urmezi."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -2798,7 +2798,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.everyday-assistants",
    "license": "MIT",
    "provides": {
@@ -2809,9 +2809,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.everyday-assistants-1.1.1.zip",
-    "sha256": "135378de3d61a82df407a1eb62847b5366e5a2e0969426e0db37da3e66ba11e4",
-    "size": 5662
+    "url": "dist/javis.everyday-assistants-1.1.2.zip",
+    "sha256": "60dd2a01c1d9b0d58fde2d6e401e78f0c0311ab3d8729dfa343e01f96b06673d",
+    "size": 5601
    },
    "replaces": [
     "javis.tro-ly-hang-ngay"
