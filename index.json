@@ -2913,7 +2913,7 @@
     "en": "A gate for ChatGPT, Claude, Gemini, Cursor, n8n and other AI tools to work with Dexter. The AI reads your Dexter chats, advises you, and once you agree posts straight into the chat so Dexter carries on, with the model and effort it picks. You watch the progress, the bell rings when long work is done, Dexter remembers it next time. Needs Dexter 0.440.0 or newer, an admin password and an https domain.",
     "ro": "O poartă prin care ChatGPT, Claude, Gemini, Cursor, n8n și alte instrumente AI pot lucra cu Dexter. AI-ul citește conversațiile tale cu Dexter și îți oferă sfaturi; după ce îți dai acordul, scrie direct în conversație pentru ca Dexter să continue, folosind modelul și nivelul de efort alese. Poți urmări progresul, primești o notificare când se termină o sarcină de durată, iar Dexter își amintește pentru data viitoare. Necesită Dexter 0.440.0 sau o versiune mai nouă, o parolă de administrator și un domeniu HTTPS."
    },
-   "version": "2.2.5",
+   "version": "2.3.0",
    "author": {
     "name": "blogminhquy"
    },
@@ -2925,13 +2925,13 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-12-06",
+   "updated": "2026-12-14",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.gate",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.gate/assets/javis-gate.png",
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-gate-2.2.5.zip",
-    "sha256": "a1078e80c76d4d8dc5ccf123afc4f11a0480122abadc7d65b0971d1052eaa0cd",
-    "size": 41533
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-gate-2.3.0.zip",
+    "sha256": "2c8ebf8db0a3f9c2bf9c30ff9ee2b02e87012cad6416f2ae37a1e5429ac41338",
+    "size": 44180
    },
    "replaces": [
     "javis.javis-trong-chatgpt"
