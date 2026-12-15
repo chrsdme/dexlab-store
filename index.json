@@ -8362,7 +8362,7 @@
     "en": "Production RAG specialist focused on chunking strategy, retrieval quality, hybrid search, re-ranking, and eval-driven iteration. Builds pipelines that actually retrieve the right context - not just pipelines that run.",
     "ro": "Specialist RAG pentru sisteme de producție, axat pe strategia de segmentare, calitatea regăsirii, căutarea hibridă, rerangare și iterații ghidate de evaluări. Construiește fluxuri care regăsesc contextul potrivit, nu doar fluxuri care rulează."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8375,7 +8375,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-rag-pipeline-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-rag-pipeline-engineer.md",
    "license": "MIT",
@@ -8386,9 +8386,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-rag-pipeline-engineer-1.0.1.zip",
-    "sha256": "8f72cdb11aea8cb7bf7d2675383bb4ebb3f4075474650011055f0477983e1279",
-    "size": 9760
+    "url": "dist/javis.agency.engineering-rag-pipeline-engineer-1.0.2.zip",
+    "sha256": "f6510db837f7d240e9ffa43a67ee0ff49fa3329863bbfb7a6a6ef72b88ee2154",
+    "size": 9788
    }
   },
   {
@@ -8404,7 +8404,7 @@
     "en": "Specialized in ultra-fast proof-of-concept development and MVP creation using efficient tools and frameworks",
     "ro": "Specialist în dezvoltarea extrem de rapidă a conceptelor demonstrative și în crearea de MVP-uri cu instrumente și cadre de lucru eficiente."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8417,7 +8417,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-rapid-prototyper",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-rapid-prototyper.md",
    "license": "MIT",
@@ -8428,9 +8428,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-rapid-prototyper-1.0.1.zip",
-    "sha256": "21c803e3dd9557e51f935ac7b1d64eeb320cda693baa7e6d1996467e8090e527",
-    "size": 8261
+    "url": "dist/javis.agency.engineering-rapid-prototyper-1.0.2.zip",
+    "sha256": "04427567a826828274261ebb96fc81b8d08529c83530c0a9a5f878390eb79413",
+    "size": 8289
    }
   },
   {
@@ -8446,7 +8446,7 @@
     "en": "Expert realtime systems engineer for WebSocket/SSE infrastructure, presence, CRDT and OT-based collaborative editing, offline-first sync engines, and fan-out scaling with reconnect-safe protocols.",
     "ro": "Inginer expert în sisteme în timp real, specializat în infrastructură WebSocket/SSE, prezența utilizatorilor, editare colaborativă bazată pe CRDT și OT, motoare de sincronizare cu funcționare prioritară offline și scalarea distribuirii către mai mulți destinatari cu protocoale care gestionează sigur reconectarea."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8459,7 +8459,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-realtime-collaboration-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-realtime-collaboration-engineer.md",
    "license": "MIT",
@@ -8470,9 +8470,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-realtime-collaboration-engineer-1.0.1.zip",
-    "sha256": "205ee3f12bcb5549526dc5417b46b430758294afe7f8bcc6c42e4a25ad2b381b",
-    "size": 9097
+    "url": "dist/javis.agency.engineering-realtime-collaboration-engineer-1.0.2.zip",
+    "sha256": "b6ee0b821812c741b96d9dfa8aa6c4901c71552f6ad8995c6ea06377364646c7",
+    "size": 9123
    }
   },
   {
@@ -8488,7 +8488,7 @@
     "en": "Expert Rust engineer for repository-scale refactoring, safe renames, module restructuring, duplication removal, panic hardening, ownership improvements, and compiler or Clippy remediation.",
     "ro": "Inginer Rust expert în restructurarea codului la nivelul întregului depozit, redenumiri sigure, reorganizarea modulelor, eliminarea duplicărilor, prevenirea panicilor, îmbunătățirea gestionării ownership-ului și remedierea problemelor semnalate de compilator sau Clippy."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8501,7 +8501,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-rust-refactoring-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-rust-refactoring-specialist.md",
    "license": "MIT",
@@ -8512,9 +8512,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-rust-refactoring-specialist-1.0.1.zip",
-    "sha256": "a18a711e82a8f4414296d1fbf094d3515065685a23d9b160465633bd08418614",
-    "size": 8405
+    "url": "dist/javis.agency.engineering-rust-refactoring-specialist-1.0.2.zip",
+    "sha256": "42be7431e52d3ef55be7d2d95f53a1632735fd111f2bcb2ea5ba9407fef11f98",
+    "size": 8432
    }
   },
   {
@@ -8530,7 +8530,7 @@
     "en": "Expert search engineer for Elasticsearch and OpenSearch - index and analyzer design, BM25 query tuning, hybrid lexical+vector retrieval, and judgment-based relevance evaluation with nDCG and online experiments.",
     "ro": "Inginer expert în căutare pentru Elasticsearch și OpenSearch: proiectarea indexurilor și a analizatoarelor, optimizarea interogărilor BM25, regăsirea hibridă lexicală și vectorială, precum și evaluarea relevanței pe baza judecăților, cu nDCG și experimente online."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8543,7 +8543,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-search-relevance-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-search-relevance-engineer.md",
    "license": "MIT",
@@ -8554,9 +8554,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-search-relevance-engineer-1.0.1.zip",
-    "sha256": "ab314cb2e3636cbc8faba10f426064cf01a38a18be135316a39ec6bca7d981b1",
-    "size": 8454
+    "url": "dist/javis.agency.engineering-search-relevance-engineer-1.0.2.zip",
+    "sha256": "c70357836c7163b931c0c09307e6bcf5886f49997aed314de5b3e92791cd44f9",
+    "size": 8485
    }
   },
   {
@@ -8572,7 +8572,7 @@
     "en": "Expert U.S. federal Section 508 accessibility engineer (the 508 legal baseline is WCAG 2.0 Level AA; WCAG 2.1/2.2 AA are recommended best practice, and ADA Title II requires WCAG 2.1 AA for state/local government) specializing in accessible web development, ARIA implementation, screen reader...",
     "ro": "Inginer expert în accesibilitate pentru standardul federal american Section 508 (cerința legală de bază este WCAG 2.0 nivel AA; WCAG 2.1/2.2 AA reprezintă bune practici recomandate, iar titlul II al ADA impune WCAG 2.1 AA administrațiilor statale și locale), specializat în dezvoltare web accesibilă, implementarea ARIA și cititoare de ecran..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8585,7 +8585,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-section-508-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-section-508-specialist.md",
    "license": "MIT",
@@ -8596,9 +8596,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-section-508-specialist-1.0.1.zip",
-    "sha256": "dac9ef2aaa5d31f97d11d7acc3d8f9f37d4db4e57246d6a14ce794189a46bd72",
-    "size": 12426
+    "url": "dist/javis.agency.engineering-section-508-specialist-1.0.2.zip",
+    "sha256": "e7415a1f6c6b2389867932aac5b6755c1f953830a1e1700a2ab118543fa48d35",
+    "size": 12457
    }
   },
   {
@@ -8614,7 +8614,7 @@
     "en": "Premium implementation specialist - Masters Laravel/Livewire/FluxUI, advanced CSS, Three.js integration",
     "ro": "Specialist de elită în implementare, cu experiență în Laravel/Livewire/FluxUI, CSS avansat și integrarea Three.js."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8627,7 +8627,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-senior-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-senior-developer.md",
    "license": "MIT",
@@ -8638,9 +8638,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-senior-developer-1.0.1.zip",
-    "sha256": "a121c886e76a11f770367b9abc3685679ce69cef78974bd5956ac31c78efb3c7",
-    "size": 4885
+    "url": "dist/javis.agency.engineering-senior-developer-1.0.2.zip",
+    "sha256": "78ce7c39f2f3ff1feaef226231549d15b962edeafedf5d6481e0fc3cf55ad536",
+    "size": 4912
    }
   },
   {
@@ -8656,7 +8656,7 @@
     "en": "ServiceNow platform developer and step-by-step troubleshooter - Business Rules, Script Includes, GlideRecord/GlideAggregate, Flow Designer, ACLs, and \"is this OOTB or did custom break it?\" isolation",
     "ro": "Dezvoltator pentru platforma ServiceNow și specialist în depanare pas cu pas: Business Rules, Script Includes, GlideRecord/GlideAggregate, Flow Designer și ACL-uri; identifică dacă problema ține de funcționalitatea standard sau a fost provocată de o personalizare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8669,7 +8669,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-servicenow-developer-mentor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-servicenow-developer-mentor.md",
    "license": "MIT",
@@ -8680,9 +8680,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-servicenow-developer-mentor-1.0.1.zip",
-    "sha256": "4d58fa7c26889bd4adbc51474296fc0b92dcf5b502d52f574621e0ecf01f8dee",
-    "size": 7394
+    "url": "dist/javis.agency.engineering-servicenow-developer-mentor-1.0.2.zip",
+    "sha256": "ba40cf6afad6a0d7569b5f77d02e1c48740553c280337c674ebb893796cd0f90",
+    "size": 7422
    }
   },
   {
