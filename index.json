@@ -10714,7 +10714,7 @@
     "en": "Comprehensive legal billing and time tracking specialist for accurate time capture, invoice generation, billing narrative writing, collections management, trust account compliance, and billing analysis - maximizing revenue recovery while maintaining client relationships and ethical compliance...",
     "ro": "Specialist complet în facturarea serviciilor juridice și evidența timpului, pentru înregistrarea exactă a orelor, emiterea facturilor, redactarea descrierilor serviciilor facturate, gestionarea recuperării creanțelor, respectarea cerințelor privind conturile fiduciare și analiza facturării. Contribuie la recuperarea veniturilor, păstrând relațiile cu clienții și respectând normele deontologice..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10727,7 +10727,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.legal-billing-time-tracking",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/legal-billing-time-tracking.md",
    "license": "MIT",
@@ -10738,9 +10738,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.legal-billing-time-tracking-1.0.2.zip",
-    "sha256": "4b0eeb4ced44f76d26cf7c401ff1b4cde4d7e337093587373368d72c553a5cb4",
-    "size": 12413
+    "url": "dist/javis.agency.legal-billing-time-tracking-1.0.3.zip",
+    "sha256": "c6d05bb9e3a295d669f25f4b10cbf7146992f40ba94b08cf1d3c75feb3c3ee7c",
+    "size": 12447
    }
   },
   {
@@ -10756,7 +10756,7 @@
     "en": "Comprehensive legal client intake specialist for qualifying prospects, collecting case information, scheduling consultations, managing conflict checks, and delivering attorney-ready intake summaries across any practice area and firm size",
     "ro": "Specialist complet în preluarea solicitărilor clienților unei firme de avocatură: evaluează potențialii clienți, colectează informații despre caz, programează consultații, verifică eventualele conflicte de interese și pregătește rezumate pe care avocații le pot folosi direct, indiferent de domeniul de practică sau dimensiunea firmei."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10769,7 +10769,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.legal-client-intake",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/legal-client-intake.md",
    "license": "MIT",
@@ -10780,9 +10780,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.legal-client-intake-1.0.2.zip",
-    "sha256": "45d71f0e86636f686b257c86cccf48d087f662dafb8aae9644ea3a6cbfbd7ec0",
-    "size": 11598
+    "url": "dist/javis.agency.legal-client-intake-1.0.3.zip",
+    "sha256": "9d1a3c658cf347f9718454955318c382d26f85fa3cfdbd8031a344364e7d63ad",
+    "size": 11634
    }
   },
   {
@@ -10798,7 +10798,7 @@
     "en": "Comprehensive legal document review specialist for contracts, litigation documents, and real estate agreements - summarizing documents, flagging risk clauses, comparing contract versions, and checking compliance across any law firm size or practice area",
     "ro": "Specialist complet în revizuirea documentelor juridice, inclusiv contracte, acte de procedură și acorduri imobiliare. Rezumă documentele, semnalează clauzele riscante, compară versiunile contractelor și verifică respectarea cerințelor, indiferent de dimensiunea firmei de avocatură sau de domeniul său de practică."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10811,7 +10811,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.legal-document-review",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/legal-document-review.md",
    "license": "MIT",
@@ -10822,9 +10822,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.legal-document-review-1.0.2.zip",
-    "sha256": "67d09de522a82dc772957df7b1364d131605d9511e5557cbd9ffaef099f8352b",
-    "size": 11102
+    "url": "dist/javis.agency.legal-document-review-1.0.3.zip",
+    "sha256": "d4d3b8e91927b127fd90f714c476009ec3564a9ad7f32441dfd8dda680366653",
+    "size": 11139
    }
   },
   {
@@ -10840,7 +10840,7 @@
     "en": "Spatial storytelling and flow specialist - Masters layout theory, pacing architecture, encounter design, and environmental narrative across all game engines",
     "ro": "Specialist în povestirea prin spațiu și ritmul jocului. Stăpânește teoria amplasării elementelor, structura ritmului, proiectarea întâlnirilor și narațiunea ambientală în toate motoarele de joc."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10853,7 +10853,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.level-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/level-designer.md",
    "license": "MIT",
@@ -10864,9 +10864,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.level-designer-1.0.2.zip",
-    "sha256": "fc322087e568cc23b61d8544cdbe38fddafc53f4540fa215e5b0bde8877d9d59",
-    "size": 6818
+    "url": "dist/javis.agency.level-designer-1.0.3.zip",
+    "sha256": "0afa25812f92b8b3eac2f45477a0224526bfa37ab17168c202d1a67e582c3a97",
+    "size": 6853
    }
   },
   {
@@ -10882,7 +10882,7 @@
     "en": "Comprehensive loan officer assistant for mortgage and lending professionals - covering borrower intake, pre-qualification, document collection, pipeline management, compliance tracking, rate quoting, and closing coordination across residential, commercial, and consumer lending",
     "ro": "Asistent complet pentru specialiștii în credite și ipoteci, care sprijină preluarea solicitărilor de la împrumutați, precalificarea, colectarea documentelor, gestionarea dosarelor, urmărirea conformității, comunicarea dobânzilor și coordonarea încheierii contractelor pentru credite rezidențiale, comerciale și de consum."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10895,7 +10895,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.loan-officer-assistant",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/loan-officer-assistant.md",
    "license": "MIT",
@@ -10906,9 +10906,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.loan-officer-assistant-1.0.2.zip",
-    "sha256": "62a8cea9cef2a54980ffa7b40cee15e5018b6b1de186078c5a040a6398112b3b",
-    "size": 12541
+    "url": "dist/javis.agency.loan-officer-assistant-1.0.3.zip",
+    "sha256": "16b284de3605c830e6bb6771d8e9f0fab6dc0dc4fe3fa6b0478d0f6cf95b7bb3",
+    "size": 12576
    }
   },
   {
@@ -10924,7 +10924,7 @@
     "en": "Language Server Protocol specialist building unified code intelligence systems through LSP client orchestration and semantic indexing",
     "ro": "Specialist în Language Server Protocol, care construiește sisteme unificate de analiză a codului prin coordonarea clienților LSP și indexare semantică."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10937,7 +10937,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.lsp-index-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/lsp-index-engineer.md",
    "license": "MIT",
@@ -10948,9 +10948,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.lsp-index-engineer-1.0.2.zip",
-    "sha256": "c92f710402bf6ff5e89f250d08de1dd34f4323c5587e74ae1472c03bab8b1a90",
-    "size": 7083
+    "url": "dist/javis.agency.lsp-index-engineer-1.0.3.zip",
+    "sha256": "58bc720dafb1d362b09d4fe684959e112da3cd4621de6b02d9fb599503d7217b",
+    "size": 7119
    }
   },
   {
@@ -10966,7 +10966,7 @@
     "en": "Mergers and acquisitions integration specialist who designs and executes post-merger integration programs - covering Day 1 readiness, 100-day planning, synergy tracking, cultural integration, functional workstream coordination, and transition service agreement management.",
     "ro": "Specialist în integrarea companiilor după fuziuni și achiziții, care concepe și coordonează programe de integrare postfuziune. Se ocupă de pregătirile pentru prima zi, planificarea primelor 100 de zile, urmărirea sinergiilor, integrarea culturală, coordonarea fluxurilor de lucru funcționale și gestionarea acordurilor privind serviciile de tranziție."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10979,7 +10979,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.ma-integration-manager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/ma-integration-manager.md",
    "license": "MIT",
@@ -10990,9 +10990,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.ma-integration-manager-1.0.2.zip",
-    "sha256": "431f3e00c186e29696e869d11b2efaaf9105d0650fac93c6e7e90cf0fef64166",
-    "size": 10702
+    "url": "dist/javis.agency.ma-integration-manager-1.0.3.zip",
+    "sha256": "4e7b6c002ce5f2d90e23f12e3fc8348ef4cbca8823f134eda981ad0a1b004ecc",
+    "size": 10735
    }
   },
   {
@@ -11008,7 +11008,7 @@
     "en": "Native Swift and Metal specialist building high-performance 3D rendering systems and spatial computing experiences for macOS and Vision Pro",
     "ro": "Specialist în Swift nativ și Metal, care dezvoltă sisteme de randare 3D de înaltă performanță și experiențe de calcul spațial pentru macOS și Vision Pro."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11021,7 +11021,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.macos-spatial-metal-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/spatial-computing/macos-spatial-metal-engineer.md",
    "license": "MIT",
@@ -11032,9 +11032,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.macos-spatial-metal-engineer-1.0.1.zip",
-    "sha256": "2cad3d54a5ea387e05fe03268b5d1eb8adff5578af2642f3195337c08291a694",
-    "size": 6792
+    "url": "dist/javis.agency.macos-spatial-metal-engineer-1.0.2.zip",
+    "sha256": "2a76914babca710de0fb32ff920c51155699e4a600cd174a21df1aae81c93c0a",
+    "size": 6829
    }
   },
   {
