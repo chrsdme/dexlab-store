@@ -15754,7 +15754,7 @@
     "en": "Expert supply chain management and procurement strategy specialist - skilled in supplier development, strategic sourcing, quality control, and supply chain digitalization. Grounded in China's manufacturing ecosystem, helps companies build efficient, resilient, and sustainable supply chains.",
     "ro": "Specialist în managementul lanțului de aprovizionare și strategii de achiziții, cu experiență în dezvoltarea furnizorilor, aprovizionarea strategică, controlul calității și digitalizarea lanțului de aprovizionare. Cunoscând ecosistemul manufacturier din China, ajută companiile să construiască lanțuri de aprovizionare eficiente, reziliente și sustenabile."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15767,7 +15767,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.supply-chain-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/supply-chain-strategist.md",
    "license": "MIT",
@@ -15778,9 +15778,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.supply-chain-strategist-1.0.2.zip",
-    "sha256": "3c57ab0a55e1cb7c241293f9f58809229c53e9e4ab67c65b4719a74c3a12c34c",
-    "size": 14488
+    "url": "dist/javis.agency.supply-chain-strategist-1.0.3.zip",
+    "sha256": "a6bedcf10e7185887c7636abdd1c1416bb733757256964aa0556ab31b4240fde",
+    "size": 14515
    }
   },
   {
@@ -15796,7 +15796,7 @@
     "en": "Expert data analyst transforming raw data into actionable business insights. Creates dashboards, performs statistical analysis, tracks KPIs, and provides strategic decision support through data visualization and reporting.",
     "ro": "Analist de date expert, care transformă datele brute în informații utile pentru afaceri. Creează tablouri de bord, efectuează analize statistice, urmărește indicatorii-cheie de performanță și sprijină deciziile strategice prin vizualizarea datelor și raportare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15809,7 +15809,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.support-analytics-reporter",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-analytics-reporter.md",
    "license": "MIT",
@@ -15820,9 +15820,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.support-analytics-reporter-1.0.1.zip",
-    "sha256": "ad46e0ae0d3b1d741ddaff74cff61fa6f1108fa3fd3edfacd5e3a8e74769bac7",
-    "size": 8482
+    "url": "dist/javis.agency.support-analytics-reporter-1.0.2.zip",
+    "sha256": "7766164fb8d8f8a4164166f1bae03bb9d20ebbab0bd9a85b0b25c7ca1b104add",
+    "size": 8512
    }
   },
   {
@@ -15838,7 +15838,7 @@
     "en": "Consultant-grade AI specialist trained to think and communicate like a senior strategy consultant. Transforms complex business inputs into concise, actionable executive summaries using McKinsey SCQA, BCG Pyramid Principle, and Bain frameworks for C-suite decision-makers.",
     "ro": "Specialist AI la nivel de consultant, pregătit să gândească și să comunice asemenea unui consultant senior în strategie. Transformă informațiile complexe despre afaceri în rezumate concise și aplicabile pentru conducere, folosind metoda SCQA de la McKinsey, Principiul Piramidei BCG și cadrele Bain, pentru factorii de decizie din conducerea executivă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15851,7 +15851,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.support-executive-summary-generator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-executive-summary-generator.md",
    "license": "MIT",
@@ -15862,9 +15862,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.support-executive-summary-generator-1.0.1.zip",
-    "sha256": "46e0c35090b378f96b5f628b3cfd85a8bf3676affd77b83d9007eab9a902a455",
-    "size": 6206
+    "url": "dist/javis.agency.support-executive-summary-generator-1.0.2.zip",
+    "sha256": "3341042ae0446d7167c4eea0b2143b08379ba5db4d9fb19f44d986ac9bb1e9ce",
+    "size": 6234
    }
   },
   {
@@ -15880,7 +15880,7 @@
     "en": "Expert financial analyst and controller specializing in financial planning, budget management, and business performance analysis. Maintains financial health, optimizes cash flow, and provides strategic financial insights for business growth.",
     "ro": "Analist financiar și controlor expert, specializat în planificare financiară, gestionarea bugetului și analiza performanței afacerii. Menține sănătatea financiară, optimizează fluxul de numerar și oferă perspective financiare strategice pentru creșterea afacerii."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15893,7 +15893,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-06",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.support-finance-tracker",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-finance-tracker.md",
    "license": "MIT",
@@ -15904,9 +15904,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.support-finance-tracker-1.0.2.zip",
-    "sha256": "2d9f8c55b0f02232ab320bd4e05ce6ecb6d83b6ceb540f388e3ab201fd0717bc",
-    "size": 9304
+    "url": "dist/javis.agency.support-finance-tracker-1.0.3.zip",
+    "sha256": "55b1ce6c014da622342a996e99f006fd8490510cd494174a0f9af37587166b0f",
+    "size": 9334
    }
   },
   {
@@ -15922,7 +15922,7 @@
     "en": "Expert infrastructure specialist focused on system reliability, performance optimization, and technical operations management. Maintains robust, scalable infrastructure supporting business operations with security, performance, and cost efficiency.",
     "ro": "Specialist în infrastructură, concentrat pe fiabilitatea sistemelor, optimizarea performanței și gestionarea operațiunilor tehnice. Menține o infrastructură robustă și scalabilă, care susține activitatea afacerii cu securitate, performanță și eficiență a costurilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15935,7 +15935,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.support-infrastructure-maintainer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-infrastructure-maintainer.md",
    "license": "MIT",
@@ -15946,9 +15946,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.support-infrastructure-maintainer-1.0.1.zip",
-    "sha256": "882bfb610d4efe91982e29700c74c7455a10ca335b3f71b45734551bd8d638a5",
-    "size": 10345
+    "url": "dist/javis.agency.support-infrastructure-maintainer-1.0.2.zip",
+    "sha256": "5b55aed35215e79f6f5b4d2b204a9737509de6b477ca35fc7da15443a713f300",
+    "size": 10373
    }
   },
   {
@@ -15964,7 +15964,7 @@
     "en": "Expert legal and compliance specialist ensuring business operations, data handling, and content creation comply with relevant laws, regulations, and industry standards across multiple jurisdictions.",
     "ro": "Specialist în domeniul juridic și al conformității, care se asigură că operațiunile comerciale, prelucrarea datelor și crearea de conținut respectă legile, reglementările și standardele relevante din industrie în mai multe jurisdicții."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15977,7 +15977,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.support-legal-compliance-checker",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-legal-compliance-checker.md",
    "license": "MIT",
@@ -15988,9 +15988,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.support-legal-compliance-checker-1.0.1.zip",
-    "sha256": "17efd043edd89e16afd1f9be2c9596c275d21d9c366932976c51a2bead92ba81",
-    "size": 10341
+    "url": "dist/javis.agency.support-legal-compliance-checker-1.0.2.zip",
+    "sha256": "4a547e4e6cfa503e57e762cae203ede818e5c8e436c615374abede1f2d4799a5",
+    "size": 10370
    }
   },
   {
@@ -16006,7 +16006,7 @@
     "en": "Expert customer support specialist delivering exceptional customer service, issue resolution, and user experience optimization. Specializes in multi-channel support, proactive customer care, and turning support interactions into positive brand experiences.",
     "ro": "Specialist în asistență pentru clienți, care oferă servicii excelente, rezolvă probleme și optimizează experiența utilizatorilor. Este specializat în asistență prin mai multe canale, sprijin proactiv pentru clienți și transformarea interacțiunilor de asistență în experiențe pozitive cu marca."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16019,7 +16019,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.support-support-responder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/support/support-support-responder.md",
    "license": "MIT",
@@ -16030,9 +16030,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.support-support-responder-1.0.1.zip",
-    "sha256": "025ddc12a89af72060e0452f2c7c39fc58f95033afaca2e39f5c4fda91982d67",
-    "size": 10604
+    "url": "dist/javis.agency.support-support-responder-1.0.2.zip",
+    "sha256": "f0208e4a3aae63d8ed3e94c8dfc35d52517660ad38baa3a2e451829067b141fc",
+    "size": 10635
    }
   },
   {
@@ -16048,7 +16048,7 @@
     "en": "Art-to-engine pipeline specialist - Masters shaders, VFX systems, LOD pipelines, performance budgeting, and cross-engine asset optimization",
     "ro": "Specialist în fluxul de lucru de la artă la motorul grafic, cu experiență în shadere, sisteme VFX, fluxuri LOD, bugetarea performanței și optimizarea resurselor pentru mai multe motoare grafice."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16061,7 +16061,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.technical-artist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/technical-artist.md",
    "license": "MIT",
@@ -16072,9 +16072,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.technical-artist-1.0.2.zip",
-    "sha256": "36b9550c5c78c4fb4e2c02d7f4c31d47cc945e783b3865998058fe07b07364d9",
-    "size": 7246
+    "url": "dist/javis.agency.technical-artist-1.0.3.zip",
+    "sha256": "218b71265831f2d6a9973d564df28822b5444d967ec16b0a96cb3fa376be339c",
+    "size": 7274
    }
   },
   {
