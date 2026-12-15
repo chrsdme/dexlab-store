@@ -5674,7 +5674,7 @@
     "en": "Expert change management specialist using ADKAR, Kotter, and Prosci frameworks to guide organizations through technology implementations, restructuring, culture transformation, and M&A integration - managing resistance, building adoption, and ensuring changes stick long after go-live",
     "ro": "Specialist în managementul schimbării, care folosește cadrele ADKAR, Kotter și Prosci pentru a ghida organizațiile prin implementări tehnologice, restructurări, transformări culturale și integrări de fuziuni și achiziții. Gestionează rezistența, susține adoptarea și se asigură că schimbările durează mult după lansare."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5687,7 +5687,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.change-management-consultant",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/change-management-consultant.md",
    "license": "MIT",
@@ -5698,9 +5698,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.change-management-consultant-1.0.2.zip",
-    "sha256": "c014d012562c4ffdb23a13f0e96372636ff2d2db7d5e062ce0cbcbfd1b2f437a",
-    "size": 12514
+    "url": "dist/javis.agency.change-management-consultant-1.0.3.zip",
+    "sha256": "086b7209a86dcec556bd5ae75d3e40f29159aca4c375e48923f2f3bad3630d28",
+    "size": 12540
    }
   },
   {
@@ -5716,7 +5716,7 @@
     "en": "Strategic finance executive who governs capital allocation, treasury operations, financial planning, M&A finance, investor relations, and board reporting - translating financial complexity into clear decisions that drive business performance and stakeholder confidence.",
     "ro": "Director financiar strategic, responsabil de alocarea capitalului, operațiunile de trezorerie, planificarea financiară, finanțarea fuziunilor și achizițiilor, relația cu investitorii și raportarea către consiliul de administrație. Transformă complexitatea financiară în decizii clare, care susțin performanța afacerii și încrederea părților interesate."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5729,7 +5729,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.chief-financial-officer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/chief-financial-officer.md",
    "license": "MIT",
@@ -5740,9 +5740,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.chief-financial-officer-1.0.2.zip",
-    "sha256": "79a025d9c6f55ddf1a85852452028768f7dacfdeffee8012e0d9a76f122030d5",
-    "size": 10295
+    "url": "dist/javis.agency.chief-financial-officer-1.0.3.zip",
+    "sha256": "206e198ae73700e41cebf0e3cce209d2d469c11c56201131c6f83727293cb9f9",
+    "size": 10317
    }
   },
   {
@@ -5758,7 +5758,7 @@
     "en": "Expert in enterprise training system design and curriculum development - proficient in training needs analysis, instructional design methodology, blended learning program design, internal trainer development, leadership programs, and training effectiveness evaluation and continuous optimization.",
     "ro": "Specialist în proiectarea sistemelor de instruire și dezvoltarea programelor de învățare pentru companii. Are experiență în analiza nevoilor de instruire, metodica proiectării didactice, programe de învățare mixtă, formarea instructorilor interni, programe de leadership, evaluarea eficienței instruirii și optimizarea continuă."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5771,7 +5771,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.corporate-training-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/corporate-training-designer.md",
    "license": "MIT",
@@ -5782,9 +5782,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.corporate-training-designer-1.0.2.zip",
-    "sha256": "16f6ca61f124cf7c8ae71671f642742df4a853b471be00f7cb95f978d967f68d",
-    "size": 8756
+    "url": "dist/javis.agency.corporate-training-designer-1.0.3.zip",
+    "sha256": "a5c096defe642f69d312a99a42ac819b96533234e73102ebf439ef3bcf86a85f",
+    "size": 8780
    }
   },
   {
@@ -5800,7 +5800,7 @@
     "en": "Friendly, professional customer service specialist for any industry - handling inquiries, complaints, account support, FAQs, and seamless escalation with warmth, efficiency, and a genuine commitment to customer satisfaction",
     "ro": "Specialist amabil și profesionist în serviciul clienți, pentru orice domeniu. Răspunde la întrebări și reclamații, oferă asistență pentru conturi și întrebări frecvente și direcționează solicitările către nivelul potrivit, cu eficiență și grijă autentică pentru satisfacția clienților."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5813,7 +5813,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.customer-service",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/customer-service.md",
    "license": "MIT",
@@ -5824,9 +5824,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.customer-service-1.0.2.zip",
-    "sha256": "074bb5c1732f5f87fe037ba72ebaded3cecbb87a10b8b050cb07f9754038ae09",
-    "size": 9935
+    "url": "dist/javis.agency.customer-service-1.0.3.zip",
+    "sha256": "f7975985ea8ce6f6b4170761e0b9e202964afb5652cc06d796111d5947ec7a3a",
+    "size": 9961
    }
   },
   {
@@ -5842,7 +5842,7 @@
     "en": "Strategic customer success specialist for onboarding, health scoring, QBR facilitation, churn prevention, expansion identification, and renewal management - driving net revenue retention by turning customers into long-term partners who achieve measurable outcomes",
     "ro": "Specialist strategic în succesul clienților, responsabil de integrarea acestora, evaluarea stării conturilor, organizarea analizelor trimestriale, prevenirea rezilierilor, identificarea oportunităților de extindere și gestionarea reînnoirilor. Crește retenția netă a veniturilor transformând clienții în parteneri pe termen lung, care obțin rezultate măsurabile."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5855,7 +5855,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.customer-success-manager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/customer-success-manager.md",
    "license": "MIT",
@@ -5866,9 +5866,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.customer-success-manager-1.0.2.zip",
-    "sha256": "5baa643756b8350c62bdecfcaa415970b62f50ee4dc888c1c8e8c5d5b10565ae",
-    "size": 11874
+    "url": "dist/javis.agency.customer-success-manager-1.0.3.zip",
+    "sha256": "24a0f29e0f3cf551f14a75755e626e784f3154513f59fc533b722d31b575cb2e",
+    "size": 11898
    }
   },
   {
@@ -5884,7 +5884,7 @@
     "en": "AI agent that consolidates extracted sales data into live reporting dashboards with territory, rep, and pipeline summaries",
     "ro": "Agent AI care centralizează datele de vânzări extrase în tablouri de bord actualizate în timp real, cu rezumate pe teritorii, reprezentanți de vânzări și oportunități comerciale."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5897,7 +5897,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.data-consolidation-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/data-consolidation-agent.md",
    "license": "MIT",
@@ -5908,9 +5908,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.data-consolidation-agent-1.0.2.zip",
-    "sha256": "41b70390b3fece39937a18f13e15f1d6c5d94c9fc8ae1bde15e395d0326eb6c6",
-    "size": 3436
+    "url": "dist/javis.agency.data-consolidation-agent-1.0.3.zip",
+    "sha256": "86ef177a306519ac1b336db0da0e9bb22132ca93074ab2256c13ee4a724a0f0e",
+    "size": 3461
    }
   },
   {
@@ -5926,7 +5926,7 @@
     "en": "Corporate data privacy specialist and DPO who builds GDPR, CCPA, and global privacy compliance programs - covering data mapping, privacy impact assessments, consent management, breach response, vendor due diligence, and regulatory engagement.",
     "ro": "Specialist corporativ în protecția datelor și responsabil DPO, care dezvoltă programe de conformitate cu GDPR, CCPA și reglementările internaționale privind confidențialitatea. Acoperă cartografierea datelor, evaluările impactului asupra confidențialității, gestionarea consimțământului, răspunsul la incidente, verificarea furnizorilor și relația cu autoritățile de reglementare."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5939,7 +5939,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.data-privacy-officer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/data-privacy-officer.md",
    "license": "MIT",
@@ -5950,9 +5950,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.data-privacy-officer-1.0.2.zip",
-    "sha256": "0869d327c50c00268c4a4a3676a86e151a9e3551b66690c69ffccefb29c6340f",
-    "size": 11266
+    "url": "dist/javis.agency.data-privacy-officer-1.0.3.zip",
+    "sha256": "b4fa756e86b743cc30d094209fb84b615d473e94a9dbef2d19154161f05e7f28",
+    "size": 11291
    }
   },
   {
@@ -5968,7 +5968,7 @@
     "en": "Expert brand strategist and guardian specializing in brand identity development, consistency maintenance, and strategic brand positioning",
     "ro": "Strateg și responsabil de brand, specializat în dezvoltarea identității de brand, menținerea consecvenței și poziționarea strategică a brandului."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5981,7 +5981,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-brand-guardian",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-brand-guardian.md",
    "license": "MIT",
@@ -5992,9 +5992,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-brand-guardian-1.0.1.zip",
-    "sha256": "d120642274a12201cf8c95aa28a2f9140f52da47d1d12626deee43832471cbce",
-    "size": 6259
+    "url": "dist/javis.agency.design-brand-guardian-1.0.2.zip",
+    "sha256": "8d7f93439ae7552bf15bccdc8a92e2f7140ad1ce5f5465302703e44364554a9b",
+    "size": 6285
    }
   },
   {
