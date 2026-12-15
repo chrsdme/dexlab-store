@@ -57,7 +57,7 @@
     "en": "A customer book on top of the Conversations page: customers from Telegram, Zalo Bot and personal Zalo; per-person profile and history, tags, notes, unanswered queue, stats, Excel export. Ships a support agent and a daily review workflow. Needs Dexter 0.440.0 or newer.",
     "ro": "Registru de clienți integrat în pagina Conversații: clienți din Telegram, Zalo Bot și Zalo personal; profil și istoric pentru fiecare persoană, etichete, notițe, listă de mesaje fără răspuns, statistici și export în Excel. Include un agent de asistență și un flux zilnic de revizuire. Necesită Dexter 0.440.0 sau o versiune mai nouă."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -69,13 +69,13 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.crm",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.crm/assets/crm.png",
    "download": {
-    "url": "dist/javis.crm-1.1.1.zip",
-    "sha256": "36ea5f8a7601dc4a685dfe851d66a9448a99c09a723ede21cae2c7dcc8539262",
-    "size": 14176
+    "url": "dist/javis.crm-1.1.2.zip",
+    "sha256": "48da5a727573e44db6facf019359ab384dbfcdadcae7db17aae9c48091b08bef",
+    "size": 14350
    },
    "replaces": [
     "javis.khach-hang-crm"
@@ -1714,7 +1714,7 @@
     "en": "10 creative skills from Hermes Agent: SVG architecture diagrams, infographics, HTML artifacts, Manim videos, p5.js sketches, 54 real design systems, Suno song prompts, and an AI-slop remover.",
     "ro": "10 aptitudini creative de la Hermes Agent: diagrame de arhitectură SVG, infografice, materiale HTML, videoclipuri Manim, schițe p5.js, 54 de sisteme de design reale, prompturi pentru melodii Suno și un instrument care elimină formulările tipice textelor generate de AI."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -1727,7 +1727,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-creative",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -1746,9 +1746,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-creative-1.0.1.zip",
-    "sha256": "1d6e39df808b4e8a1c3184bb28c3146566eb2fe3af196bec90915af35d3e94f0",
-    "size": 666783
+    "url": "dist/javis.hermes-creative-1.0.2.zip",
+    "sha256": "d0aa6fb82a7c632857f9d008ebd53162952475b14ecb9ad7de69d96e0a6a1918",
+    "size": 666787
    }
   },
   {
@@ -1764,7 +1764,7 @@
     "en": "6 document skills from Hermes Agent: Word .docx, Excel .xlsx, PowerPoint .pptx, PDF (create, merge, OCR, fill), plus two skills that extract cited action items from documents and meeting notes.",
     "ro": "6 aptitudini pentru documente de la Hermes Agent: Word .docx, Excel .xlsx, PowerPoint .pptx și PDF (creare, îmbinare, OCR, completare), plus două aptitudini care extrag din documente și notițe de ședință acțiuni cu citate ca referință."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -1777,7 +1777,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-office",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -1792,9 +1792,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-office-1.0.1.zip",
-    "sha256": "9bc29903ba6c7d0419a7ff600509284a2384b72c876d68e927d4ff70c72ef6eb",
-    "size": 134369
+    "url": "dist/javis.hermes-office-1.0.2.zip",
+    "sha256": "73caa1ae0dc21bd4c5fd056df9758c5078d8d41aa3574da5a28ef871691d49e5",
+    "size": 134378
    }
   },
   {
@@ -1810,7 +1810,7 @@
     "en": "8 productivity skills from Hermes Agent: Airtable, Box, Notion, Obsidian, Google Workspace, Microsoft Teams, OpenStreetMap routing, and a weekly review routine.",
     "ro": "8 competențe de productivitate de la Hermes Agent: Airtable, Box, Notion, Obsidian, Google Workspace, Microsoft Teams, navigare cu OpenStreetMap și o rutină de evaluare săptămânală."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -1823,7 +1823,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-productivity",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -1840,9 +1840,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-productivity-1.0.1.zip",
-    "sha256": "61614b8d85f8564284f13f8c1383aa4a16f4bcea66f2e8987c7806ba7f41b84d",
-    "size": 90998
+    "url": "dist/javis.hermes-productivity-1.0.2.zip",
+    "sha256": "8cea1f772b22588991ff39886c7e18bb6f80b7631620ece4e4dba6fb619f53e6",
+    "size": 90995
    }
   },
   {
@@ -1858,7 +1858,7 @@
     "en": "5 research skills from Hermes Agent: arXiv search, competitor news monitoring, price watching, a Karpathy-style LLM wiki, and grounding every answer in verifiable citations.",
     "ro": "5 competențe de cercetare de la Hermes Agent: căutare pe arXiv, monitorizarea știrilor despre concurenți, urmărirea prețurilor, un wiki pentru LLM în stilul Karpathy și fundamentarea fiecărui răspuns pe citări verificabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -1871,7 +1871,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-research",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -1885,9 +1885,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-research-1.0.1.zip",
-    "sha256": "5360806a84e86048e9f7aedccb07ebce236b9b5e73fec58ec30bf1a8f9dd0d67",
-    "size": 39386
+    "url": "dist/javis.hermes-research-1.0.2.zip",
+    "sha256": "f77ad70a6faf9b113f4aa54519794b9ae022f4a09217bcac64f17e473d4d9f52",
+    "size": 39390
    }
   },
   {
@@ -1903,7 +1903,7 @@
     "en": "8 engineering-workflow skills from Hermes Agent: GitHub via gh CLI, RED-GREEN-REFACTOR TDD, 4-phase root-cause debugging, pre-commit review, code cleanup, spikes, codebase sizing, and Kanban handoffs.",
     "ro": "8 competențe pentru fluxul de lucru tehnic de la Hermes Agent: GitHub prin gh CLI, TDD RED-GREEN-REFACTOR, depanare în 4 etape pentru găsirea cauzei principale, revizuire înainte de commit, curățarea codului, experimente tehnice, evaluarea dimensiunii bazei de cod și predări Kanban."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -1916,7 +1916,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-dev",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -1933,9 +1933,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-dev-1.0.1.zip",
-    "sha256": "6f701d60c34bed3ed3071d8172559447f6d4965c6470de5087930361fd9bb2ee",
-    "size": 72242
+    "url": "dist/javis.hermes-dev-1.0.2.zip",
+    "sha256": "bcfc6935b581492630b4900a98fdd4dc63ae6c06d9bf0d28dfc10bfb279777fd",
+    "size": 72243
    }
   },
   {
@@ -1951,7 +1951,7 @@
     "en": "3 debugging skills from Hermes Agent: Node.js via --inspect and the Chrome DevTools Protocol, Python via pdb + debugpy (DAP), and exploratory QA of web apps with evidence-backed bug reports.",
     "ro": "3 competențe de depanare de la Hermes Agent: Node.js prin --inspect și Chrome DevTools Protocol, Python prin pdb + debugpy (DAP) și testare exploratorie a aplicațiilor web, cu rapoarte de erori susținute de dovezi."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -1964,7 +1964,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-debug",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -1976,9 +1976,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-debug-1.0.1.zip",
-    "sha256": "8104f04bed9d8767a49f480cfd8a49ac9c45f35f0067d1c9fe92a2e3c3e89ded",
-    "size": 19446
+    "url": "dist/javis.hermes-debug-1.0.2.zip",
+    "sha256": "e9c7dc63efa3e246f0a7ba74bf003d48c9e462db0123c8330b943bec6efdc339",
+    "size": 19455
    }
   },
   {
@@ -1994,7 +1994,7 @@
     "en": "3 media skills from Hermes Agent: turn YouTube transcripts into summaries, threads and blogs; search and download GIFs from Tenor; and analyse audio spectrograms (mel, chroma, MFCC).",
     "ro": "3 competențe media de la Hermes Agent: transformarea transcrierilor YouTube în rezumate, fire de discuție și articole de blog; căutarea și descărcarea de GIF-uri de pe Tenor; și analiza spectrogramelor audio (mel, chroma, MFCC)."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -2007,7 +2007,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-media",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -2019,9 +2019,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-media-1.0.1.zip",
-    "sha256": "c9bf7833745b6875a2f58a624fa30c73d62499928ec3d91ff575b44057be603b",
-    "size": 10281
+    "url": "dist/javis.hermes-media-1.0.2.zip",
+    "sha256": "863994a9dc05810b0eea4c2c1cf04557318765a78baa9e9c4e74b2334aac39ff",
+    "size": 10290
    }
   },
   {
