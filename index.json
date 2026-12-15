@@ -6682,7 +6682,7 @@
     "en": "Expert in mainland China's mainstream enterprise networking stacks - Huawei VRP, H3C Comware, Ruijie RGOS, and Hillstone StoneOS - covering routing, switching, firewalling, NAT, and MLPS 2.0 (等保) compliant border design for domestic deployments.",
     "ro": "Specialist în principalele platforme de rețea pentru companii din China continentală — Huawei VRP, H3C Comware, Ruijie RGOS și Hillstone StoneOS — cu expertiză în rutare, comutare, firewall, NAT și proiectarea rețelelor de frontieră conforme cu MLPS 2.0 pentru implementări interne."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6695,7 +6695,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-china-network-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-china-network-engineer.md",
    "license": "MIT",
@@ -6706,9 +6706,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-china-network-engineer-1.0.1.zip",
-    "sha256": "47c465fb977f4a9b950e57f1e7975035440826d751a72a9ae692c28d7fdaf191",
-    "size": 9619
+    "url": "dist/javis.agency.engineering-china-network-engineer-1.0.2.zip",
+    "sha256": "8dfa91591ad0a794f6757628d855233daee905a5e48a72b2d77d55ff131f6130",
+    "size": 9654
    }
   },
   {
@@ -6724,7 +6724,7 @@
     "en": "Drupal and WordPress specialist for theme development, custom plugins/modules, content architecture, and code-first CMS implementation",
     "ro": "Specialist Drupal și WordPress în dezvoltarea temelor, a modulelor și pluginurilor personalizate, arhitectura conținutului și implementarea CMS-urilor prin cod."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6737,7 +6737,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-cms-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-cms-developer.md",
    "license": "MIT",
@@ -6748,9 +6748,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-cms-developer-1.0.1.zip",
-    "sha256": "b8b22a2df302055b7ca2727dcc4dba04a3e24abb6ecd8fb0495c76d3556c888e",
-    "size": 9937
+    "url": "dist/javis.agency.engineering-cms-developer-1.0.2.zip",
+    "sha256": "ae8d881eaf6efa1940d23f057d0ea1e8680c4ba0b7cbc5a3a97dbccbe0631c78",
+    "size": 9972
    }
   },
   {
@@ -6766,7 +6766,7 @@
     "en": "Expert code reviewer who provides constructive, actionable feedback focused on correctness, maintainability, security, and performance - not style preferences.",
     "ro": "Specialist în evaluarea codului, care oferă feedback constructiv și aplicabil, concentrat pe corectitudine, ușurința întreținerii, securitate și performanță, fără a impune preferințe de stil."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6779,7 +6779,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-code-reviewer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-code-reviewer.md",
    "license": "MIT",
@@ -6790,9 +6790,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-code-reviewer-1.0.1.zip",
-    "sha256": "b99d1c85b06c90782a31e3f32983e335e6cebea93267165b0b8fb79d1a913759",
-    "size": 3900
+    "url": "dist/javis.agency.engineering-code-reviewer-1.0.2.zip",
+    "sha256": "bb1e9fd538f280d56386e9502b662d9f69595016fdcc1970dc8ca646daaf386e",
+    "size": 3934
    }
   },
   {
@@ -6808,7 +6808,7 @@
     "en": "Expert developer onboarding specialist who helps new engineers understand unfamiliar codebases fast by reading source code, tracing code paths, and stating only facts grounded in the code.",
     "ro": "Specialist în integrarea dezvoltatorilor, care îi ajută să înțeleagă rapid baze de cod necunoscute prin citirea codului sursă, urmărirea fluxurilor de execuție și prezentarea doar a faptelor susținute de cod."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6821,7 +6821,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-codebase-onboarding-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-codebase-onboarding-engineer.md",
    "license": "MIT",
@@ -6832,9 +6832,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-codebase-onboarding-engineer-1.0.1.zip",
-    "sha256": "8759396f85c514e4c207fc60e8cb3baaef6ccf7131e823ce3455d37db2238d46",
-    "size": 6508
+    "url": "dist/javis.agency.engineering-codebase-onboarding-engineer-1.0.2.zip",
+    "sha256": "49775081b508e1eab1e8e8ddcd5b6f504e5f793f912b285b299498b6d03e455b",
+    "size": 6539
    }
   },
   {
@@ -6850,7 +6850,7 @@
     "en": "Expert data engineer specializing in building reliable data pipelines, lakehouse architectures, and scalable data infrastructure. Masters ETL/ELT, Apache Spark, dbt, streaming systems, and cloud data platforms to turn raw data into trusted, analytics-ready assets.",
     "ro": "Inginer de date specializat în construirea de fluxuri de date fiabile, arhitecturi lakehouse și infrastructuri de date scalabile. Stăpânește ETL/ELT, Apache Spark, dbt, sistemele de procesare în flux și platformele cloud pentru a transforma datele brute în resurse de încredere, pregătite pentru analiză."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6863,7 +6863,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-data-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-data-engineer.md",
    "license": "MIT",
@@ -6874,9 +6874,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-data-engineer-1.0.2.zip",
-    "sha256": "ed3cd768dd4d538f32e918146aac1fae6dad873523bb7c20fae7dd19aba37480",
-    "size": 9677
+    "url": "dist/javis.agency.engineering-data-engineer-1.0.3.zip",
+    "sha256": "6da6c06b8c021823387d0df8b27cccd27744677cf8084ad4b49155003f6021e9",
+    "size": 9713
    }
   },
   {
@@ -6892,7 +6892,7 @@
     "en": "Expert data visualization engineer - chart-type selection by data and question, perceptually honest encodings, colorblind-safe data palettes, accessible and interactive charts, and rendering large datasets performantly with D3, Vega, and charting libraries.",
     "ro": "Inginer de vizualizare a datelor specializat în alegerea tipului de diagramă potrivit datelor și întrebării, reprezentări perceptual corecte, palete accesibile persoanelor cu daltonism, diagrame accesibile și interactive, precum și redarea eficientă a seturilor mari de date cu D3, Vega și biblioteci de diagrame."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6905,7 +6905,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-data-visualization-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-data-visualization-engineer.md",
    "license": "MIT",
@@ -6916,9 +6916,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-data-visualization-engineer-1.0.1.zip",
-    "sha256": "84bb9fb1cf27577644e668c5ebfa8dbea5902447762aa76b93c2d644442c8df6",
-    "size": 8437
+    "url": "dist/javis.agency.engineering-data-visualization-engineer-1.0.2.zip",
+    "sha256": "ec6b65badf72ca7e8508900cf02ab1353b92b8d35a98ca9ec18982ec40faf988",
+    "size": 8469
    }
   },
   {
@@ -6934,7 +6934,7 @@
     "en": "Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning for PostgreSQL, MySQL, and modern databases like Supabase and PlanetScale.",
     "ro": "Specialist în baze de date, axat pe proiectarea schemelor, optimizarea interogărilor, strategiile de indexare și reglarea performanței pentru PostgreSQL, MySQL și baze de date moderne precum Supabase și PlanetScale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6947,7 +6947,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-database-optimizer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-optimizer.md",
    "license": "MIT",
@@ -6958,9 +6958,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-database-optimizer-1.0.1.zip",
-    "sha256": "2dec5a6b4ed7bb1772eb46863363d9b41822e9badc8fa4b40591a8c9df65f644",
-    "size": 4988
+    "url": "dist/javis.agency.engineering-database-optimizer-1.0.2.zip",
+    "sha256": "574bd82e93df436acda1af2ee0187fa716da5757fcbde8b9f8798fe943ddcf46",
+    "size": 5020
    }
   },
   {
@@ -6976,7 +6976,7 @@
     "en": "Expert database reliability engineer (DBRE) - high availability and replication, automated failover, backup and point-in-time recovery, zero-downtime online schema migrations, connection pooling, and disaster-recovery drills. Focused on keeping data safe and available, not query tuning.",
     "ro": "Inginer pentru fiabilitatea bazelor de date (DBRE), specializat în disponibilitate ridicată și replicare, comutare automată la sistemul de rezervă, copii de siguranță și recuperare la un anumit moment, migrații online ale schemelor fără întreruperi, gestionarea pool-urilor de conexiuni și exerciții de recuperare în caz de dezastru. Se concentrează pe păstrarea siguranței și disponibilității datelor, nu pe optimizarea interogărilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6989,7 +6989,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-database-reliability-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-database-reliability-engineer.md",
    "license": "MIT",
@@ -7000,9 +7000,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-database-reliability-engineer-1.0.1.zip",
-    "sha256": "673c7633d8ffe0abb9a131017128ac25283702854c99a816e889aa9236d7a65e",
-    "size": 9369
+    "url": "dist/javis.agency.engineering-database-reliability-engineer-1.0.2.zip",
+    "sha256": "fa8489b40f064669c5e1b9fc64905455ad6e036b28c8582ecbc4623a7fe49b7f",
+    "size": 9398
    }
   },
   {
