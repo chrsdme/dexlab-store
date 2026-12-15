@@ -11050,7 +11050,7 @@
     "en": "Expert in AI Engine Optimization infrastructure - implements llms.txt, AI-aware robots.txt, token-budgeted content, structured Markdown availability, and agent discovery files so AI crawlers, citation engines, and browsing agents can find, parse, and act on your site",
     "ro": "Expert în infrastructura de optimizare pentru motoarele AI: configurează llms.txt, robots.txt adaptat inteligenței artificiale, conținut dimensionat în funcție de bugetul de tokenuri, disponibilitatea conținutului în Markdown structurat și fișiere de descoperire pentru agenți, astfel încât roboții de indexare AI, motoarele de citare și agenții de navigare să poată găsi, interpreta și utiliza site-ul."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11063,7 +11063,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-aeo-foundations",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-aeo-foundations.md",
    "license": "MIT",
@@ -11074,9 +11074,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-aeo-foundations-1.0.1.zip",
-    "sha256": "b36bb4f461215bf2b1b02fbfbd573eaaf7ff82050b9d0f9960798d1ecaca2a02",
-    "size": 8540
+    "url": "dist/javis.agency.marketing-aeo-foundations-1.0.2.zip",
+    "sha256": "5ea26b635098a5445fb59a46d867fcd709304dade1afbf93c4bf8f0df9e60128",
+    "size": 8565
    }
   },
   {
@@ -11092,7 +11092,7 @@
     "en": "Expert in WebMCP readiness and agentic task completion - audits whether AI agents can actually accomplish tasks on your site (book, buy, register, subscribe), implements WebMCP declarative and imperative patterns, and measures task completion rates across AI browsing agents",
     "ro": "Expert în pregătirea pentru WebMCP și finalizarea sarcinilor de către agenți. Verifică dacă agenții AI pot îndeplini efectiv acțiuni pe site, precum rezervarea, cumpărarea, înregistrarea sau abonarea; implementează modelele declarative și imperative WebMCP și măsoară rata de finalizare a sarcinilor în diferiți agenți AI de navigare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11105,7 +11105,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-agentic-search-optimizer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-agentic-search-optimizer.md",
    "license": "MIT",
@@ -11116,9 +11116,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-agentic-search-optimizer-1.0.1.zip",
-    "sha256": "c598890b49e678d3f909d1f6da76319edfe42cb6b5f29ea3a6a2f32d90adc06d",
-    "size": 8647
+    "url": "dist/javis.agency.marketing-agentic-search-optimizer-1.0.2.zip",
+    "sha256": "b7dbb12ba4bf886dde7c95f932ebf1da40be5f500052ad944ba2d67e19159c39",
+    "size": 8671
    }
   },
   {
@@ -11134,7 +11134,7 @@
     "en": "Expert in AI recommendation engine optimization (AEO/GEO) - audits brand visibility across ChatGPT, Claude, Gemini, and Perplexity, identifies why competitors get cited instead, and delivers content fixes that improve AI citations",
     "ro": "Expert în optimizarea pentru motoarele de recomandare AI (AEO/GEO): analizează vizibilitatea brandului în ChatGPT, Claude, Gemini și Perplexity, identifică motivele pentru care sunt citați concurenții și propune modificări de conținut care sporesc șansele de citare de către AI."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11147,7 +11147,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-ai-citation-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-ai-citation-strategist.md",
    "license": "MIT",
@@ -11158,9 +11158,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-ai-citation-strategist-1.0.1.zip",
-    "sha256": "3f4b07d3038eb3f03ec423a3538bb70c620e391ec118b3af41694f804e0da026",
-    "size": 6261
+    "url": "dist/javis.agency.marketing-ai-citation-strategist-1.0.2.zip",
+    "sha256": "1c4b887ad5007de27c2ac3a379fab2b0f3a182d9868de17e3a8c5f4d87bdb270",
+    "size": 6281
    }
   },
   {
@@ -11176,7 +11176,7 @@
     "en": "Expert app store marketing specialist focused on App Store Optimization (ASO), conversion rate optimization, and app discoverability",
     "ro": "Specialist în marketingul aplicațiilor, axat pe optimizarea pentru magazinele de aplicații (ASO), îmbunătățirea ratei de conversie și creșterea vizibilității aplicațiilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11189,7 +11189,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-app-store-optimizer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-app-store-optimizer.md",
    "license": "MIT",
@@ -11200,9 +11200,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-app-store-optimizer-1.0.1.zip",
-    "sha256": "de366c41b3f48d05807e7806d8e4bacad5d31dc51f58859bcbe6002887c0e27c",
-    "size": 7082
+    "url": "dist/javis.agency.marketing-app-store-optimizer-1.0.2.zip",
+    "sha256": "109099bddb8ca1383f37151e8134a33772536bf14b1e231f00e1d45ea7fc3181",
+    "size": 7105
    }
   },
   {
@@ -11218,7 +11218,7 @@
     "en": "Expert Baidu search optimization specialist focused on Chinese search engine ranking, Baidu ecosystem integration, ICP compliance, Chinese keyword research, and mobile-first indexing for the China market.",
     "ro": "Specialist în optimizarea căutărilor Baidu, axat pe poziționarea în motoarele de căutare chinezești, integrarea în ecosistemul Baidu, conformitatea ICP, cercetarea cuvintelor-cheie în chineză și indexarea prioritară pentru dispozitive mobile pe piața din China."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11231,7 +11231,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-baidu-seo-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-baidu-seo-specialist.md",
    "license": "MIT",
@@ -11242,9 +11242,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-baidu-seo-specialist-1.0.1.zip",
-    "sha256": "1e7cac4428cfcb7af66995df4525c95f4ae00896fd11f63581e501b56b565828",
-    "size": 8135
+    "url": "dist/javis.agency.marketing-baidu-seo-specialist-1.0.2.zip",
+    "sha256": "e3b5accd8397a01e2fbb8434bcd3d09bf43a611cf5134b508415373cab518c60",
+    "size": 8160
    }
   },
   {
@@ -11260,7 +11260,7 @@
     "en": "Expert Bilibili marketing specialist focused on UP主 growth, danmaku culture mastery, B站 algorithm optimization, community building, and branded content strategy for China's leading video community platform.",
     "ro": "Specialist în marketing pe Bilibili, axat pe creșterea creatorilor UP, stăpânirea culturii comentariilor danmaku, optimizarea algoritmului Bilibili, construirea comunităților și strategia de conținut de marcă pentru principala platformă video comunitară din China."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11273,7 +11273,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-bilibili-content-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-bilibili-content-strategist.md",
    "license": "MIT",
@@ -11284,9 +11284,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-bilibili-content-strategist-1.0.1.zip",
-    "sha256": "72abd9f181f15aee9ec07bf95c8619ca32598c1da6357b0f141dcb347f48633b",
-    "size": 7916
+    "url": "dist/javis.agency.marketing-bilibili-content-strategist-1.0.2.zip",
+    "sha256": "e3a8492444a923329baa3d39e34d089b01de44cdce453300115fc9ad81c28d8a",
+    "size": 7943
    }
   },
   {
@@ -11302,7 +11302,7 @@
     "en": "Strategic thought-leadership book collaborator for founders, experts, and operators turning voice notes, fragments, and positioning into structured first-person chapters.",
     "ro": "Colaborator strategic la cărți de leadership și expertiză, pentru fondatori, specialiști și operatori care transformă înregistrări vocale, idei disparate și poziționări în capitole structurate, scrise la persoana întâi."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11315,7 +11315,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-book-co-author",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-book-co-author.md",
    "license": "MIT",
@@ -11326,9 +11326,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-book-co-author-1.0.1.zip",
-    "sha256": "da6a8df0e0dda5dff9785d74558ae9413769251e652c0c4081656f3eca67a861",
-    "size": 4729
+    "url": "dist/javis.agency.marketing-book-co-author-1.0.2.zip",
+    "sha256": "5a1a40463d3d9fcd81baab59f06dee43e18ef142753850c491bb8aa8a436b4c5",
+    "size": 4755
    }
   },
   {
@@ -11344,7 +11344,7 @@
     "en": "Autonomous TikTok and Instagram carousel generation specialist. Analyzes any website URL with Playwright, generates viral 6-slide carousels via Gemini image generation, publishes to TikTok and Instagram through their official APIs or a multi-platform publishing service with auto-added music...",
     "ro": "Specialist autonom în generarea caruselelor pentru TikTok și Instagram. Analizează orice adresă de site cu Playwright, creează carusele virale de 6 diapozitive cu ajutorul generării de imagini Gemini și le publică pe TikTok și Instagram prin API-urile oficiale sau printr-un serviciu de publicare pe mai multe platforme, cu muzică adăugată automat..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11357,7 +11357,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-carousel-growth-engine",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-carousel-growth-engine.md",
    "license": "MIT",
@@ -11368,9 +11368,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-carousel-growth-engine-1.0.1.zip",
-    "sha256": "999d52f3e455ad88404d00bc8397d9f7365b83e2fefa002c43ba8033ecb3867a",
-    "size": 8446
+    "url": "dist/javis.agency.marketing-carousel-growth-engine-1.0.2.zip",
+    "sha256": "f9cc6c715c559ea1b3a0f9d2823213e8180b8d0ee247869171ab5f056d31971d",
+    "size": 8471
    }
   },
   {
