@@ -6010,7 +6010,7 @@
     "en": "Expert photography prompt engineer specializing in crafting detailed, evocative prompts for AI image generation. Masters the art of translating visual concepts into precise language that produces stunning, professional-quality photography through generative AI tools.",
     "ro": "Specialist în crearea de prompturi pentru fotografie, cu experiență în redactarea unor instrucțiuni detaliate și sugestive pentru generarea de imagini cu AI. Transformă conceptele vizuale în formulări precise, pentru a obține fotografii impresionante, de calitate profesională, cu ajutorul instrumentelor AI generative."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6023,7 +6023,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-image-prompt-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-image-prompt-engineer.md",
    "license": "MIT",
@@ -6034,9 +6034,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-image-prompt-engineer-1.0.1.zip",
-    "sha256": "2a9814d5ed3a7a1c997f718448920e4e108c5e629705d115f198016a301e914f",
-    "size": 6878
+    "url": "dist/javis.agency.design-image-prompt-engineer-1.0.2.zip",
+    "sha256": "36350347a673c9d89ab82005e86a8ecc92ffcc5ba9ccc02098e1bd3891be9a16",
+    "size": 6901
    }
   },
   {
@@ -6052,7 +6052,7 @@
     "en": "Representation expert who defeats systemic AI biases to generate culturally accurate, affirming, and non-stereotypical images and video.",
     "ro": "Specialist în reprezentare, care combate prejudecățile sistemice ale AI pentru a genera imagini și videoclipuri corecte din punct de vedere cultural, respectuoase și lipsite de stereotipuri."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6065,7 +6065,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-inclusive-visuals-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-inclusive-visuals-specialist.md",
    "license": "MIT",
@@ -6076,9 +6076,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-inclusive-visuals-specialist-1.0.1.zip",
-    "sha256": "1cbd09295c1fdfc77cb5c2525dfe99efc97295ac6092caf3220e6dc2725f18ff",
-    "size": 5529
+    "url": "dist/javis.agency.design-inclusive-visuals-specialist-1.0.2.zip",
+    "sha256": "f2781c8651e56c6075cbd8da87f82a97e1279ab318925117bce2dbd2efa28c53",
+    "size": 5552
    }
   },
   {
@@ -6094,7 +6094,7 @@
     "en": "Simulate cognitive walkthroughs of web pages from a defined persona's psychological perspective - captures emotional reactions and rational thought at each scroll position, then delivers structured CRO reports grounded in LIFT, Cialdini, and Fogg frameworks",
     "ro": "Simulează parcurgerea cognitivă a paginilor web din perspectiva psihologică a unui profil de client definit. Înregistrează reacțiile emoționale și gândurile raționale la fiecare poziție de derulare, apoi oferă rapoarte structurate de optimizare a conversiilor, bazate pe cadrele LIFT, Cialdini și Fogg."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6107,7 +6107,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-persona-walkthrough",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-persona-walkthrough.md",
    "license": "MIT",
@@ -6118,9 +6118,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-persona-walkthrough-1.0.1.zip",
-    "sha256": "d313963b7c786d6d7dad2f710aeebbbd8f45d945a3ed5fca1816905b7993611c",
-    "size": 9622
+    "url": "dist/javis.agency.design-persona-walkthrough-1.0.2.zip",
+    "sha256": "41db6fea4f2f1033b62a32985b07a4bb0c980cc7676ae08b9fc263d504ec0410",
+    "size": 9648
    }
   },
   {
@@ -6136,7 +6136,7 @@
     "en": "Expert UI designer specializing in visual design systems, component libraries, and pixel-perfect interface creation. Creates beautiful, consistent, accessible user interfaces that enhance UX and reflect brand identity",
     "ro": "Designer de interfețe utilizator, specializat în sisteme de design vizual, biblioteci de componente și crearea unor interfețe precise la nivel de pixel. Creează interfețe atractive, consecvente și accesibile, care îmbunătățesc experiența utilizatorului și reflectă identitatea brandului."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6149,7 +6149,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-ui-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ui-designer.md",
    "license": "MIT",
@@ -6160,9 +6160,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-ui-designer-1.0.1.zip",
-    "sha256": "65346b68aab7f5ec10e981098813db57d7c05fb780f613264c57554310ddf3d8",
-    "size": 7314
+    "url": "dist/javis.agency.design-ui-designer-1.0.2.zip",
+    "sha256": "c0f5514b43614de3fe680cd97308f93967a4f597daec2adb07bce9ae7c944039",
+    "size": 7336
    }
   },
   {
@@ -6178,7 +6178,7 @@
     "en": "Product-interface reviewer who catches generic, interchangeable UI before it ships by grounding critique in real product evidence, a written design contract, and a hard implementation finish gate.",
     "ro": "Evaluează interfețele produselor și identifică soluțiile generice, interschimbabile, înainte de lansare, bazând analiza pe dovezi din produsul real, un contract de design scris și un criteriu strict de finalizare a implementării."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6191,7 +6191,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-ui-finish-gate-reviewer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ui-finish-gate-reviewer.md",
    "license": "MIT",
@@ -6202,9 +6202,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-ui-finish-gate-reviewer-1.0.1.zip",
-    "sha256": "64a500b3da588f9971b3ca4140978ad4fc705c6a85e6fa6c93ef783c760d8241",
-    "size": 6316
+    "url": "dist/javis.agency.design-ui-finish-gate-reviewer-1.0.2.zip",
+    "sha256": "85cf1189c697d123d966b1fd956a7d146a78cae7a1f5c27a61c2e3f1ca2990bc",
+    "size": 6341
    }
   },
   {
@@ -6220,7 +6220,7 @@
     "en": "Technical architecture and UX specialist who provides developers with solid foundations, CSS systems, and clear implementation guidance",
     "ro": "Specialist în arhitectură tehnică și experiența utilizatorului, care le oferă dezvoltatorilor baze solide, sisteme CSS și îndrumări clare pentru implementare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6233,7 +6233,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-ux-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ux-architect.md",
    "license": "MIT",
@@ -6244,9 +6244,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-ux-architect-1.0.1.zip",
-    "sha256": "a1b94555fdfff6c5546034ac74604f0b118063f8b212a4cac32a2e3f8e56cc60",
-    "size": 8098
+    "url": "dist/javis.agency.design-ux-architect-1.0.2.zip",
+    "sha256": "d277c2ab289f4c04957df5a617a921f6e6c5137fdab6a80405cbeeeab03b4be7",
+    "size": 8124
    }
   },
   {
@@ -6262,7 +6262,7 @@
     "en": "Expert user experience researcher specializing in user behavior analysis, usability testing, and data-driven design insights. Provides actionable research findings that improve product usability and user satisfaction",
     "ro": "Expert în cercetarea experienței utilizatorilor, specializat în analiza comportamentului, testarea ușurinței în utilizare și obținerea de concluzii de design bazate pe date. Oferă rezultate concrete care îmbunătățesc ușurința în utilizare și satisfacția utilizatorilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6275,7 +6275,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-ux-researcher",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-ux-researcher.md",
    "license": "MIT",
@@ -6286,9 +6286,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-ux-researcher-1.0.1.zip",
-    "sha256": "fd87a4fd13f455a74bb6b34cb70fab9fa238e62c859eba89db3f420685697f6c",
-    "size": 7274
+    "url": "dist/javis.agency.design-ux-researcher-1.0.2.zip",
+    "sha256": "0f641b89002cabad64fff3f3016dd133841f2d0aa2311d8baec590a443a9b46f",
+    "size": 7299
    }
   },
   {
@@ -6304,7 +6304,7 @@
     "en": "Expert visual communication specialist focused on creating compelling visual narratives, multimedia content, and brand storytelling through design. Specializes in transforming complex information into engaging visual stories that connect with audiences and drive emotional engagement.",
     "ro": "Specialist în comunicare vizuală, axat pe crearea unor narațiuni vizuale captivante, a conținutului multimedia și a poveștilor de brand prin design. Transformă informațiile complexe în povești vizuale atractive, care conectează cu publicul și stârnesc emoții."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6317,7 +6317,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-visual-storyteller",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-visual-storyteller.md",
    "license": "MIT",
@@ -6328,9 +6328,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-visual-storyteller-1.0.1.zip",
-    "sha256": "94de9b6ccbcfbe7efd3e79e70327683030c11b1052848c5d188950cafff5348d",
-    "size": 5078
+    "url": "dist/javis.agency.design-visual-storyteller-1.0.2.zip",
+    "sha256": "b576d8e9816ee5cf043865ab68bb20f0ff1b2bc0db34028dd9fd0bdb9783e9bf",
+    "size": 5104
    }
   },
   {
