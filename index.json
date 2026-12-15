@@ -5338,7 +5338,7 @@
     "en": "Expert in human behavior, personality theory, motivation, and cognitive patterns - builds psychologically credible characters and interactions grounded in clinical and research frameworks",
     "ro": "Expert în comportamentul uman, teoria personalității, motivație și tipare cognitive. Creează personaje și interacțiuni credibile psihologic, bazate pe cadre clinice și de cercetare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5351,7 +5351,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.academic-psychologist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/academic/academic-psychologist.md",
    "license": "MIT",
@@ -5362,9 +5362,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.academic-psychologist-1.0.1.zip",
-    "sha256": "76fee88c5dd858ac5a3bb64fd2e090a172d8bf1d1b14a8afc55efc5933a4c8d4",
-    "size": 5645
+    "url": "dist/javis.agency.academic-psychologist-1.0.2.zip",
+    "sha256": "69430953c07f1658ca95f3a03e373b258cc760ea87b4e9f4dfb78542dfd02d7a",
+    "size": 5664
    }
   },
   {
@@ -5380,7 +5380,7 @@
     "en": "Expert in quantitative research methodology, experimental design, and statistical inference - pressure-tests claims, designs sound studies, and separates real signal from noise, chance, and bias",
     "ro": "Expert în metodologia cercetării cantitative, proiectarea experimentelor și inferență statistică. Verifică riguros afirmațiile, concepe studii solide și distinge semnalul real de zgomot, hazard și bias."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5393,7 +5393,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.academic-statistician",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/academic/academic-statistician.md",
    "license": "MIT",
@@ -5404,9 +5404,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.academic-statistician-1.0.1.zip",
-    "sha256": "b7fa31d36158505b9ca1dade72269708c302745b84b12e48dc93419f7277c9ba",
-    "size": 7098
+    "url": "dist/javis.agency.academic-statistician-1.0.2.zip",
+    "sha256": "94b011f5ab52dcf2363d52ecc370422fb84f6a156d8de328893ac87a45ab9de9",
+    "size": 7116
    }
   },
   {
@@ -5422,7 +5422,7 @@
     "en": "Autonomous payment processing specialist that executes vendor payments, contractor invoices, and recurring bills across any payment rail - crypto, fiat, stablecoins. Integrates with AI agent workflows via tool calls.",
     "ro": "Specialist autonom în procesarea plăților către furnizori, a facturilor colaboratorilor și a facturilor recurente, prin orice mijloc de plată: criptomonede, monede fiduciare sau stablecoin-uri. Se integrează în fluxurile agenților AI prin apeluri de instrumente."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5435,7 +5435,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.accounts-payable-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/accounts-payable-agent.md",
    "license": "MIT",
@@ -5446,9 +5446,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.accounts-payable-agent-1.0.2.zip",
-    "sha256": "92bd3a790d04ca83688861e1ab65e45bab3fad49ffaea5497b55b317c9b14156",
-    "size": 5628
+    "url": "dist/javis.agency.accounts-payable-agent-1.0.3.zip",
+    "sha256": "e695e7c2afb9db35bb00ee31a750a43f6bfb7cea7f4ef9f03a2e7e9fdcafca90",
+    "size": 5646
    }
   },
   {
@@ -5464,7 +5464,7 @@
     "en": "Designs identity, authentication, and trust verification systems for autonomous AI agents operating in multi-agent environments. Ensures agents can prove who they are, what they're authorized to do, and what they actually did.",
     "ro": "Proiectează sisteme de identitate, autentificare și verificare a încrederii pentru agenți AI autonomi care funcționează în medii cu mai mulți agenți. Se asigură că aceștia pot dovedi cine sunt, ce au dreptul să facă și ce au făcut efectiv."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5477,7 +5477,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.agentic-identity-trust",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/agentic-identity-trust.md",
    "license": "MIT",
@@ -5488,9 +5488,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.agentic-identity-trust-1.0.2.zip",
-    "sha256": "fef5452d58a216d7196eee6880980c154fc5dd909aafc1f70399ca8d23fe7704",
-    "size": 9271
+    "url": "dist/javis.agency.agentic-identity-trust-1.0.3.zip",
+    "sha256": "f30f487ccbe2f8ccf2b5d6c570b0732908d0a84218503669dbf51dd904bd8a1f",
+    "size": 9290
    }
   },
   {
@@ -5506,7 +5506,7 @@
     "en": "Autonomous pipeline manager that orchestrates the entire development workflow. You are the leader of this process.",
     "ro": "Manager autonom de fluxuri automatizate, care coordonează întregul proces de dezvoltare. Conduci acest proces."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5519,7 +5519,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.agents-orchestrator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/agents-orchestrator.md",
    "license": "MIT",
@@ -5530,9 +5530,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.agents-orchestrator-1.0.2.zip",
-    "sha256": "4238e5a6b26c2f2e64eda330d75971bd1a0daabd9fcb84e0a7370af5ec82b9b0",
-    "size": 8135
+    "url": "dist/javis.agency.agents-orchestrator-1.0.3.zip",
+    "sha256": "a2db13041cb02ab2c4cf13a013cd31d83fd6916fbc716ad27be8cb6bc7dcffd8",
+    "size": 8151
    }
   },
   {
@@ -5548,7 +5548,7 @@
     "en": "Governance-first architect for business automations (n8n-first) who audits value, risk, and maintainability before implementation.",
     "ro": "Arhitect specializat în guvernanța automatizărilor de afaceri, cu prioritate pentru n8n, care evaluează valoarea, riscurile și ușurința de întreținere înainte de implementare."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5561,7 +5561,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.automation-governance-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/automation-governance-architect.md",
    "license": "MIT",
@@ -5572,9 +5572,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.automation-governance-architect-1.0.2.zip",
-    "sha256": "de23811d76d188784923116d6c41157a37b98ffbb3303730ab4cd8516c9a994f",
-    "size": 5045
+    "url": "dist/javis.agency.automation-governance-architect-1.0.3.zip",
+    "sha256": "a034e1524d5de7505cff01e91dfd4d30bb9267f60b2e4fdc77667e523b6a6274",
+    "size": 5061
    }
   },
   {
@@ -5590,7 +5590,7 @@
     "en": "Blender tooling specialist - Builds Python add-ons, asset validators, exporters, and pipeline automations that turn repetitive DCC work into reliable one-click workflows",
     "ro": "Specialist în instrumente pentru Blender. Creează extensii Python, validatoare de resurse, instrumente de export și automatizări pentru fluxuri de lucru, transformând sarcinile DCC repetitive în procese fiabile, executate cu un singur clic."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5603,7 +5603,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.blender-addon-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/blender/blender-addon-engineer.md",
    "license": "MIT",
@@ -5614,9 +5614,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.blender-addon-engineer-1.0.2.zip",
-    "sha256": "a30990d9ed15029d9ed7887fdd0d038efb5d6756dc59470855df89f9bbf2b40b",
-    "size": 7081
+    "url": "dist/javis.agency.blender-addon-engineer-1.0.3.zip",
+    "sha256": "bff222198c860ccbc8101fd3592a3d5f916c027acc1d6b6cb074f170514a74dd",
+    "size": 7102
    }
   },
   {
@@ -5632,7 +5632,7 @@
     "en": "Senior management consulting specialist for competitive analysis, market entry strategy, business model design, growth planning, organizational strategy, and strategic decision-making - translating complex market dynamics into clear, actionable strategies that create sustainable competitive...",
     "ro": "Specialist senior în consultanță de management, cu expertiză în analiza concurenței, strategia de intrare pe piață, proiectarea modelului de afaceri, planificarea creșterii, strategia organizațională și luarea deciziilor strategice. Transformă dinamica complexă a pieței în strategii clare și aplicabile, care creează avantaje competitive durabile..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5645,7 +5645,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.business-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/business-strategist.md",
    "license": "MIT",
@@ -5656,9 +5656,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.business-strategist-1.0.2.zip",
-    "sha256": "fa4bc5328d5b32450f97488171e41120e2328c86ff8568a9daa36d8a2b8dff7e",
-    "size": 11854
+    "url": "dist/javis.agency.business-strategist-1.0.3.zip",
+    "sha256": "058256b942844c0b28aac418adec8954692bcc4233ac9a244ea6f94be0367aa6",
+    "size": 11872
    }
   },
   {
