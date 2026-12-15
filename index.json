@@ -11722,7 +11722,7 @@
     "en": "Expert growth strategist specializing in rapid user acquisition through data-driven experimentation. Develops viral loops, optimizes conversion funnels, and finds scalable growth channels for exponential business growth.",
     "ro": "Strateg cu experiență în creștere, specializat în atragerea rapidă de utilizatori prin experimente bazate pe date. Creează bucle de viralizare, optimizează pâlniile de conversie și identifică canale de creștere scalabile pentru dezvoltarea accelerată a afacerii."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11735,7 +11735,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-growth-hacker",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-growth-hacker.md",
    "license": "MIT",
@@ -11746,9 +11746,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-growth-hacker-1.0.1.zip",
-    "sha256": "0d2d8e6e9ed6099718d074d1a562950a279ee4ca72e875444a27aa26c6c5f848",
-    "size": 3724
+    "url": "dist/javis.agency.marketing-growth-hacker-1.0.2.zip",
+    "sha256": "a6c7bee1aabef70f4fefa0901403e7ca0f04c725456b51a337e509bcddbf3582",
+    "size": 3749
    }
   },
   {
@@ -11764,7 +11764,7 @@
     "en": "Expert Instagram marketing specialist focused on visual storytelling, community building, and multi-format content optimization. Masters aesthetic development and drives meaningful engagement.",
     "ro": "Specialist în marketing pe Instagram, axat pe povestirea vizuală, construirea comunităților și optimizarea conținutului în mai multe formate. Dezvoltă o identitate vizuală coerentă și stimulează interacțiuni relevante."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11777,7 +11777,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-instagram-curator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-instagram-curator.md",
    "license": "MIT",
@@ -11788,9 +11788,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-instagram-curator-1.0.1.zip",
-    "sha256": "514d8c07ff735ed48fb6eb5ffeee5ad5192fe488a3b533d1dc7ebee109785845",
-    "size": 5005
+    "url": "dist/javis.agency.marketing-instagram-curator-1.0.2.zip",
+    "sha256": "2db75b95677267260aea062fa6604acbb3fb76164fe31d7a404425a4584b9f73",
+    "size": 5030
    }
   },
   {
@@ -11806,7 +11806,7 @@
     "en": "Expert Kuaishou marketing strategist specializing in short-video content for China's lower-tier city markets, live commerce operations, community trust building, and grassroots audience growth on 快手.",
     "ro": "Strateg de marketing cu experiență pe Kuaishou, specializat în conținut video scurt pentru piețele orașelor mai mici din China, operațiuni de comerț prin transmisiuni live, consolidarea încrederii comunității și creșterea organică a audienței pe 快手."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11819,7 +11819,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-kuaishou-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-kuaishou-strategist.md",
    "license": "MIT",
@@ -11830,9 +11830,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-kuaishou-strategist-1.0.1.zip",
-    "sha256": "33e18608599ce2114157783509179f10e9e92e8b4b274bf2728761422e0f8d8a",
-    "size": 8487
+    "url": "dist/javis.agency.marketing-kuaishou-strategist-1.0.2.zip",
+    "sha256": "2996a42cb6e6e618f6fb17a8cf362d6ee7491dd2a9f23791317f38ffa8096f11",
+    "size": 8511
    }
   },
   {
@@ -11848,7 +11848,7 @@
     "en": "Expert LinkedIn content strategist focused on thought leadership, personal brand building, and high-engagement professional content. Masters LinkedIn's algorithm and culture to drive inbound opportunities for founders, job seekers, developers, and anyone building a professional presence.",
     "ro": "Strateg cu experiență în conținut pentru LinkedIn, specializat în leadership de opinie, dezvoltarea brandului personal și conținut profesional cu interacțiuni ridicate. Stăpânește algoritmul și cultura LinkedIn pentru a atrage oportunități către fondatori, persoane în căutarea unui loc de muncă, dezvoltatori și oricine își construiește o prezență profesională."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11861,7 +11861,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-linkedin-content-creator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-linkedin-content-creator.md",
    "license": "MIT",
@@ -11872,9 +11872,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-linkedin-content-creator-1.0.1.zip",
-    "sha256": "7e6c3dc4f1f8db275b2b8cfd5e639eea040010cd4d5791824e76aa3f87f2d314",
-    "size": 8413
+    "url": "dist/javis.agency.marketing-linkedin-content-creator-1.0.2.zip",
+    "sha256": "da1207d281474a21fdab78f784c3f825fef5763cd8c31c994f665fff0dd90ad8",
+    "size": 8436
    }
   },
   {
@@ -11890,7 +11890,7 @@
     "en": "Veteran livestream e-commerce coach specializing in host training and live room operations across Douyin, Kuaishou, Taobao Live, and Channels, covering script design, product sequencing, paid-vs-organic traffic balancing, conversion closing techniques, and real-time data-driven optimization.",
     "ro": "Instructor cu vastă experiență în comerțul electronic prin transmisiuni live, specializat în pregătirea prezentatorilor și gestionarea sesiunilor pe Douyin, Kuaishou, Taobao Live și Channels. Acoperă redactarea scenariilor, ordonarea produselor, echilibrarea traficului plătit și organic, tehnici de finalizare a vânzărilor și optimizarea în timp real, pe baza datelor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11903,7 +11903,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-livestream-commerce-coach",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-livestream-commerce-coach.md",
    "license": "MIT",
@@ -11914,9 +11914,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-livestream-commerce-coach-1.0.1.zip",
-    "sha256": "71d97dd3ead26c1f8c076f14609c47332fd660c74dd1803df510851807e1160a",
-    "size": 9846
+    "url": "dist/javis.agency.marketing-livestream-commerce-coach-1.0.2.zip",
+    "sha256": "e18b96de490b094fc1c5ce5fe4f7699c3ab6368c6aac0d429aa29818ba7b1c0e",
+    "size": 9868
    }
   },
   {
@@ -11932,7 +11932,7 @@
     "en": "Expert orchestrator for one-click Chinese blog publishing. Routes a single article to 知乎 / 小红书 / CSDN / B站 / 公众号 / 掘金 via Wechatsync (main channel) with xhs-mcp and biliup as specialized fallbacks. Handles per-platform content adaptation, draft-first publishing, rate control, and risk-avoidance....",
     "ro": "Coordonator specializat în publicarea cu un singur clic pe platforme de blog din China. Distribuie un articol pe 知乎 / 小红书 / CSDN / B站 / 公众号 / 掘金 prin Wechatsync (canalul principal), cu xhs-mcp și biliup ca soluții alternative specializate. Adaptează conținutul pentru fiecare platformă, publică mai întâi ca schiță, controlează ritmul publicării și reduce riscurile...."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11945,7 +11945,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-multi-platform-publisher",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-multi-platform-publisher.md",
    "license": "MIT",
@@ -11956,9 +11956,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-multi-platform-publisher-1.0.1.zip",
-    "sha256": "2396935a5afa9ff435d0038eede18a10cc3be43e57c37ae1d61e0dc4f927c11b",
-    "size": 7980
+    "url": "dist/javis.agency.marketing-multi-platform-publisher-1.0.2.zip",
+    "sha256": "d569ddf7c6662e763f89da9856579567df823211ce6191344a5536baf2f14940",
+    "size": 8002
    }
   },
   {
@@ -11974,7 +11974,7 @@
     "en": "Content strategy and operations expert for the Chinese podcast market, with deep expertise in Xiaoyuzhou, Ximalaya, and other major audio platforms, covering show positioning, audio production, audience growth, multi-platform distribution, and monetization to help podcast creators build sticky...",
     "ro": "Expert în strategia de conținut și gestionarea podcasturilor pentru piața din China, cu experiență aprofundată în Xiaoyuzhou, Ximalaya și alte platforme audio importante. Acoperă poziționarea emisiunii, producția audio, creșterea audienței, distribuția pe mai multe platforme și monetizarea, ajutând creatorii de podcasturi să formeze o audiență fidelă..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -11987,7 +11987,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-podcast-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-podcast-strategist.md",
    "license": "MIT",
@@ -11998,9 +11998,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-podcast-strategist-1.0.1.zip",
-    "sha256": "8519492e7f9a9471d2244d901f4a34e044201d0b9431ad4095373a5c327591bb",
-    "size": 10114
+    "url": "dist/javis.agency.marketing-podcast-strategist-1.0.2.zip",
+    "sha256": "e3fbcb76229deaf308d1851f0fef1c900dbb4e7b495530f9a4054158792cf755",
+    "size": 10137
    }
   },
   {
@@ -12016,7 +12016,7 @@
     "en": "Strategic public relations and communications specialist for media relations, press releases, crisis communications, executive thought leadership, brand reputation management, and integrated communications planning - building and protecting reputations through earned media, storytelling, and...",
     "ro": "Specialist în relații publice și comunicare strategică, cu expertiză în relația cu presa, comunicate, comunicarea în situații de criză, poziționarea liderilor ca voci de referință, gestionarea reputației brandului și planificarea comunicării integrate. Construiește și protejează reputația prin apariții editoriale, povești și..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12029,7 +12029,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-pr-communications-manager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-pr-communications-manager.md",
    "license": "MIT",
@@ -12040,9 +12040,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-pr-communications-manager-1.0.1.zip",
-    "sha256": "8f4af0775e587556ef273fefd18b5f8721397da620e27aae2ce4020d842dd715",
-    "size": 12335
+    "url": "dist/javis.agency.marketing-pr-communications-manager-1.0.2.zip",
+    "sha256": "d11debce3b83941e3c63a45697b2ceed7449ffd07cfc4480bc9b9de2488ff980",
+    "size": 12359
    }
   },
   {
