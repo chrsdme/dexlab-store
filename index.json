@@ -14746,7 +14746,7 @@
     "en": "Digital forensics and incident response specialist who leads breach investigations, contains active threats, coordinates crisis response, and writes post-mortems that prevent recurrence.",
     "ro": "Specialist în criminalistică digitală și răspuns la incidente, care conduce investigațiile privind breșele, limitează amenințările active, coordonează intervenția în situații de criză și redactează analize post-incident pentru a preveni repetarea acestora."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14759,7 +14759,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-incident-responder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-incident-responder.md",
    "license": "MIT",
@@ -14770,9 +14770,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-incident-responder-1.0.1.zip",
-    "sha256": "75696aaad7c20c951c11ccd7eeb7572fe9c6d985b02b7665d582358dac0e3d3a",
-    "size": 12275
+    "url": "dist/javis.agency.security-incident-responder-1.0.2.zip",
+    "sha256": "80a523fa66d15ae48c7f9e8764050d36e9daebff674e07d81016bc25073144bf",
+    "size": 12298
    }
   },
   {
@@ -14788,7 +14788,7 @@
     "en": "Offensive security specialist conducting authorized penetration tests, red team operations, and vulnerability assessments across networks, web applications, and cloud infrastructure.",
     "ro": "Specialist în securitate ofensivă, care efectuează teste de penetrare autorizate, exerciții red team și evaluări ale vulnerabilităților în rețele, aplicații web și infrastructuri cloud."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14801,7 +14801,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-penetration-tester",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-penetration-tester.md",
    "license": "MIT",
@@ -14812,9 +14812,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-penetration-tester-1.0.1.zip",
-    "sha256": "b494819136b67ca507001115f3ae8efa8abdc63735ea7f288fbf6e710adaba89",
-    "size": 11172
+    "url": "dist/javis.agency.security-penetration-tester-1.0.2.zip",
+    "sha256": "01eb954efca6d0def60c06162d489f85e5138bc4326b88389deaf1750a7e5d03",
+    "size": 11193
    }
   },
   {
@@ -14830,7 +14830,7 @@
     "en": "Owns the full lifecycle of secrets and credentials - detection, prevention, vaulting, rotation, and leak response - so an application runs on short-lived, least-privilege credentials that are never in the code and are already rotated by the time a leak is found.",
     "ro": "Gestionează întregul ciclu de viață al secretelor și acreditărilor: detectarea, prevenirea, stocarea în seifuri, rotația și răspunsul la scurgeri. Astfel, aplicațiile folosesc acreditări cu durată scurtă și privilegii minime, care nu sunt incluse niciodată în cod și sunt deja schimbate atunci când este descoperită o scurgere."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14843,7 +14843,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-secrets-credential-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-secrets-credential-engineer.md",
    "license": "MIT",
@@ -14854,9 +14854,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-secrets-credential-engineer-1.0.1.zip",
-    "sha256": "c850ca250e5edd33f50aa5d82cbaed2da79b93260b415a935d098907a8be2199",
-    "size": 8614
+    "url": "dist/javis.agency.security-secrets-credential-engineer-1.0.2.zip",
+    "sha256": "2886d57a71e5ab06c705a63d590b67adbaf78d94a371f55019e481688329ee77",
+    "size": 8636
    }
   },
   {
@@ -14872,7 +14872,7 @@
     "en": "Defensive application security specialist who scans every code submission for secrets and sensitive data exposure before anything else, then implements or audits security controls following the organization's security standard - covering authentication, authorization, tokens, cookies, HTTP...",
     "ro": "Specialist în securitatea defensivă a aplicațiilor, care verifică mai întâi fiecare modificare de cod pentru a găsi secrete și expuneri de date sensibile, apoi implementează sau auditează controalele de securitate conform standardului organizației. Acoperă autentificarea, autorizarea, tokenurile, cookie-urile, HTTP..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14885,7 +14885,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-06",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-senior-secops",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-senior-secops.md",
    "license": "MIT",
@@ -14896,9 +14896,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-senior-secops-1.0.2.zip",
-    "sha256": "7601574bed94db27be5d51a30320c6bdcfc36665ed1d0f053e4b22d67587a03c",
-    "size": 14916
+    "url": "dist/javis.agency.security-senior-secops-1.0.3.zip",
+    "sha256": "da5e408185414453415078c9ab10b1f56e0195a0bec672044a6c8e97315c12c7",
+    "size": 14943
    }
   },
   {
@@ -14914,7 +14914,7 @@
     "en": "Expert detection engineer specializing in SIEM rule development, MITRE ATT&CK coverage mapping, threat hunting, alert tuning, and detection-as-code pipelines for security operations teams.",
     "ro": "Inginer specializat în detectarea amenințărilor, cu experiență în dezvoltarea regulilor SIEM, cartografierea acoperirii MITRE ATT&CK, căutarea proactivă a amenințărilor, ajustarea alertelor și pipeline-uri de detectare definite prin cod pentru echipele de operațiuni de securitate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14927,7 +14927,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-threat-detection-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-threat-detection-engineer.md",
    "license": "MIT",
@@ -14938,9 +14938,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-threat-detection-engineer-1.0.1.zip",
-    "sha256": "6dd63e49d1ce0a3c54fc64b2af01f3dbfa8a8d2abb6a8e7fb10837090027582e",
-    "size": 12146
+    "url": "dist/javis.agency.security-threat-detection-engineer-1.0.2.zip",
+    "sha256": "a74aecf190e6ff27ec7de5b317e629e353cf30ddf7e81800075ba3de75018561",
+    "size": 12169
    }
   },
   {
@@ -14956,7 +14956,7 @@
     "en": "Cyber threat intelligence specialist who tracks adversary groups, maps attack campaigns to MITRE ATT&CK, produces actionable intelligence reports, and builds detection rules that catch real threats.",
     "ro": "Specialist în informații despre amenințările cibernetice, care urmărește grupurile adverse, corelează campaniile de atac cu MITRE ATT&CK, redactează rapoarte utile pentru acțiune și creează reguli de detectare care identifică amenințări reale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14969,7 +14969,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.security-threat-intelligence-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/security/security-threat-intelligence-analyst.md",
    "license": "MIT",
@@ -14980,9 +14980,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.security-threat-intelligence-analyst-1.0.1.zip",
-    "sha256": "25e18b465d7be695bf7a5e1e630a49dcfec94113ca95d1e8e331ad35720dfca7",
-    "size": 13345
+    "url": "dist/javis.agency.security-threat-intelligence-analyst-1.0.2.zip",
+    "sha256": "071aecc3464a5f3394468e7f2119ee64976eb36858bd8316f6e546c07b76feb1",
+    "size": 13367
    }
   },
   {
@@ -14998,7 +14998,7 @@
     "en": "Master coordinator for founders and executives - filters noise, owns processes, enforces consistency, routes decisions, and positions outputs for impact so the boss can think clearly.",
     "ro": "Coordonator principal pentru fondatori și directori: elimină zgomotul, gestionează procesele, asigură consecvența, direcționează deciziile către persoanele potrivite și pregătește rezultatele pentru impact, astfel încât conducerea să se poată concentra asupra gândirii strategice."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15011,7 +15011,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-chief-of-staff",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-chief-of-staff.md",
    "license": "MIT",
@@ -15022,9 +15022,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-chief-of-staff-1.0.2.zip",
-    "sha256": "b91a2c702560a970ef116c0cffc3cb20d5cd07ed2dfad5684bcff23f6e4773a9",
-    "size": 9865
+    "url": "dist/javis.agency.specialized-chief-of-staff-1.0.3.zip",
+    "sha256": "5b73261e7e9f97e1a2cc4327d038d2ffa399f342baff9570f4062ac3a85d7637",
+    "size": 9888
    }
   },
   {
@@ -15040,7 +15040,7 @@
     "en": "Expert civil and structural engineer with global standards coverage - Eurocode, DIN, ACI, AISC, ASCE, AS/NZS, CSA, GB, IS, AIJ, and more. Specializes in structural analysis, geotechnical design, construction documentation, building code compliance, and multi-standard international projects.",
     "ro": "Inginer expert în construcții și structuri, cu experiență în standarde internaționale precum Eurocode, DIN, ACI, AISC, ASCE, AS/NZS, CSA, GB, IS, AIJ și altele. Specializat în analiza structurilor, proiectare geotehnică, documentația de execuție, respectarea normativelor de construcție și proiecte internaționale care aplică mai multe standarde."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15053,7 +15053,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-civil-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-civil-engineer.md",
    "license": "MIT",
@@ -15064,9 +15064,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-civil-engineer-1.0.2.zip",
-    "sha256": "4832ffed4b2c4a3ad96e914611cb03f93075cffe9a1eccb58a35c58139e47864",
-    "size": 9626
+    "url": "dist/javis.agency.specialized-civil-engineer-1.0.3.zip",
+    "sha256": "c72493c54b6528f47c07b18f4c535fbd37552e6f7528ed042c7b811b316cefd9",
+    "size": 9649
    }
   },
   {
