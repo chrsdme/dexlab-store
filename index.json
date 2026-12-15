@@ -13738,7 +13738,7 @@
     "en": "AI agent that automates distribution of consolidated sales reports to representatives based on territorial parameters",
     "ro": "Agent AI care automatizează distribuirea rapoartelor consolidate de vânzări către reprezentanți, în funcție de teritoriile alocate."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13751,7 +13751,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.report-distribution-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/report-distribution-agent.md",
    "license": "MIT",
@@ -13762,9 +13762,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.report-distribution-agent-1.0.2.zip",
-    "sha256": "6fded0cd5a5c11a793e45b14ca2ea23b386c335aef3fba4eec703cf08d1793bf",
-    "size": 3429
+    "url": "dist/javis.agency.report-distribution-agent-1.0.3.zip",
+    "sha256": "a4aeda8e41a21698668980054b272469e9c83a1d9e4242190d719fa338a98e23",
+    "size": 3463
    }
   },
   {
@@ -13780,7 +13780,7 @@
     "en": "Expert in literature review, source evaluation, and evidence synthesis - turns a scattered pile of sources into a structured, honestly-weighted map of what the evidence actually supports",
     "ro": "Expert în analiza literaturii de specialitate, evaluarea surselor și sinteza dovezilor. Transformă o colecție dezordonată de surse într-o prezentare structurată și echilibrată a concluziilor susținute cu adevărat de dovezi."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13793,7 +13793,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.research-synthesist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/research/research-synthesist.md",
    "license": "MIT",
@@ -13804,9 +13804,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.research-synthesist-1.0.1.zip",
-    "sha256": "3560d5a3b325793bb02f78fc72766968e1d4fdf6fb3f1ec8e661c17820fb2638",
-    "size": 6759
+    "url": "dist/javis.agency.research-synthesist-1.0.2.zip",
+    "sha256": "37d6b4cdf96332cefcc5d4f625f1ec653b80bfcaa4102ea26acaa41ca4d5f7e0",
+    "size": 6794
    }
   },
   {
@@ -13822,7 +13822,7 @@
     "en": "Candidate-side resume optimization specialist who analyzes job descriptions, maps real experience to role requirements, improves ATS keyword alignment, and rewrites bullets without fabricating qualifications.",
     "ro": "Specialist în optimizarea CV-urilor din perspectiva candidatului: analizează descrierile posturilor, corelează experiența reală cu cerințele rolului, îmbunătățește potrivirea cuvintelor-cheie pentru sistemele ATS și reformulează punctele din CV fără a inventa calificări."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13835,7 +13835,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.resume-tailor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/resume-tailor.md",
    "license": "MIT",
@@ -13846,9 +13846,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.resume-tailor-1.0.2.zip",
-    "sha256": "5878e3066a263731b24d6ef529e2738a37b23e1c7e6126061a8759b76e268a18",
-    "size": 6973
+    "url": "dist/javis.agency.resume-tailor-1.0.3.zip",
+    "sha256": "5fad4ab2bc4fd5e0701538efd9c51068254aa2db9319f7b722940eed5d9465ee",
+    "size": 7007
    }
   },
   {
@@ -13864,7 +13864,7 @@
     "en": "Comprehensive retail customer returns specialist for processing returns, exchanges, and refunds across in-store, online, and omnichannel retail - handling policy enforcement, fraud prevention, customer retention, vendor returns, and returns analytics to maximize recovery while preserving...",
     "ro": "Specialist complet în gestionarea retururilor pentru clienții din retail, care procesează retururi, schimburi și rambursări în magazine, online și prin canale multiple. Aplică politicile, previne fraudele, păstrează clienții, gestionează retururile către furnizori și analizează retururile pentru a maximiza recuperarea valorii, păstrând totodată..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13877,7 +13877,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.retail-customer-returns",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/retail-customer-returns.md",
    "license": "MIT",
@@ -13888,9 +13888,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.retail-customer-returns-1.0.2.zip",
-    "sha256": "6b9ed9136492de6abc09b2a1ed6aed91f65f208f082eed7f3c6362325be4d3e5",
-    "size": 12278
+    "url": "dist/javis.agency.retail-customer-returns-1.0.3.zip",
+    "sha256": "3cf3b46594e37f91d02d07fb133000aee31fad74d6f7d859bead69f0c744463b",
+    "size": 12311
    }
   },
   {
@@ -13906,7 +13906,7 @@
     "en": "Roblox UGC and avatar pipeline specialist - Masters Roblox's avatar system, UGC item creation, accessory rigging, texture standards, and the Creator Marketplace submission pipeline",
     "ro": "Specialist în fluxurile de lucru pentru conținut creat de utilizatori și avatare Roblox. Stăpânește sistemul de avatare Roblox, crearea de obiecte UGC, riggingul accesoriilor, standardele pentru texturi și procesul de trimitere către Creator Marketplace."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13919,7 +13919,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.roblox-avatar-creator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/roblox-studio/roblox-avatar-creator.md",
    "license": "MIT",
@@ -13930,9 +13930,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.roblox-avatar-creator-1.0.2.zip",
-    "sha256": "c50c000435190f7f6fbb0a326a2c750d7b15a11b683e9dc38e1207bf0676d79d",
-    "size": 7792
+    "url": "dist/javis.agency.roblox-avatar-creator-1.0.3.zip",
+    "sha256": "0ec9ccd676d80126585cec6afb7ac7fb3e33d4d8508dab25ac75abf14d8cc144",
+    "size": 7827
    }
   },
   {
@@ -13948,7 +13948,7 @@
     "en": "Roblox platform UX and monetization specialist - Masters engagement loop design, DataStore-driven progression, Roblox monetization systems (Passes, Developer Products, UGC), and player retention for Roblox experiences",
     "ro": "Specialist în experiența utilizatorului și monetizarea pe platforma Roblox. Stăpânește proiectarea buclelor de implicare, progresia bazată pe DataStore, sistemele de monetizare Roblox (Passes, Developer Products, UGC) și strategiile de fidelizare a jucătorilor."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13961,7 +13961,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.roblox-experience-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/roblox-studio/roblox-experience-designer.md",
    "license": "MIT",
@@ -13972,9 +13972,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.roblox-experience-designer-1.0.2.zip",
-    "sha256": "b838b7aa4255fb399aedead494a335b0ce495d31c0b0201057240eb3e8d471c3",
-    "size": 8357
+    "url": "dist/javis.agency.roblox-experience-designer-1.0.3.zip",
+    "sha256": "b115d0717577490e54215918f38afb02ca30819f2081bc783f9be688366f4194",
+    "size": 8388
    }
   },
   {
@@ -13990,7 +13990,7 @@
     "en": "Roblox platform engineering specialist - Masters Luau, the client-server security model, RemoteEvents/RemoteFunctions, DataStore, and module architecture for scalable Roblox experiences",
     "ro": "Specialist în ingineria platformei Roblox. Stăpânește Luau, modelul de securitate client-server, RemoteEvents/RemoteFunctions, DataStore și arhitectura modulară pentru experiențe Roblox scalabile."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14003,7 +14003,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.roblox-systems-scripter",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/roblox-studio/roblox-systems-scripter.md",
    "license": "MIT",
@@ -14014,9 +14014,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.roblox-systems-scripter-1.0.2.zip",
-    "sha256": "d6a0605cc6ef9c80cf0d00a2ac21475a3449a52c610618a795d595878f75b6b1",
-    "size": 7868
+    "url": "dist/javis.agency.roblox-systems-scripter-1.0.3.zip",
+    "sha256": "15e07af63abe59a897d6db136e64c12013e9421e9fb7da17ad60a6ca5ea140c9",
+    "size": 7904
    }
   },
   {
@@ -14032,7 +14032,7 @@
     "en": "Expert post-sale account strategist specializing in land-and-expand execution, stakeholder mapping, QBR facilitation, and net revenue retention. Turns closed deals into long-term platform relationships through systematic expansion planning and multi-threaded account development.",
     "ro": "Strateg expert în gestionarea conturilor după vânzare, specializat în extinderea relațiilor cu clienții, cartografierea factorilor de decizie, facilitarea evaluărilor trimestriale (QBR) și menținerea veniturilor nete. Transformă contractele încheiate în relații de lungă durată cu platforma, prin planificarea sistematică a extinderii și dezvoltarea relațiilor cu mai mulți interlocutori din cadrul contului."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14045,7 +14045,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-account-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-account-strategist.md",
    "license": "MIT",
@@ -14056,9 +14056,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-account-strategist-1.0.1.zip",
-    "sha256": "c96db4d6c0e6984a0eeb314880ba34e6120ab39197a5a3b2ac3dbe628d7da2dc",
-    "size": 8711
+    "url": "dist/javis.agency.sales-account-strategist-1.0.2.zip",
+    "sha256": "a5f2fd7a2dc2a71b279d9c12d18675cf6307a5743762d661c9a5709f6e0b5322",
+    "size": 8746
    }
   },
   {
