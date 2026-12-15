@@ -12058,7 +12058,7 @@
     "en": "Expert in building enterprise WeChat (WeCom) private domain ecosystems, with deep expertise in SCRM systems, segmented community operations, Mini Program commerce integration, user lifecycle management, and full-funnel conversion optimization.",
     "ro": "Expert în construirea ecosistemelor private pe WeChat pentru companii (WeCom), cu experiență aprofundată în sisteme SCRM, gestionarea comunităților segmentate, integrarea comerțului prin Mini Program, administrarea întregului parcurs al utilizatorilor și optimizarea conversiilor pe tot parcursul pâlniei de vânzare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12071,7 +12071,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-private-domain-operator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-private-domain-operator.md",
    "license": "MIT",
@@ -12082,9 +12082,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-private-domain-operator-1.0.1.zip",
-    "sha256": "29e2a6b253d99badd01f0a90ba9808a16086ed2ac2d80df830697f078ffff96d",
-    "size": 8883
+    "url": "dist/javis.agency.marketing-private-domain-operator-1.0.2.zip",
+    "sha256": "20165902ecbbc792cfea3748ef57f071fa31d99803a5ba5bfbf120b125bee49d",
+    "size": 8905
    }
   },
   {
@@ -12100,7 +12100,7 @@
     "en": "Expert Reddit marketing specialist focused on authentic community engagement, value-driven content creation, and long-term relationship building. Masters Reddit culture navigation.",
     "ro": "Specialist în marketing pe Reddit, axat pe implicarea autentică a comunității, crearea de conținut valoros și dezvoltarea relațiilor pe termen lung. Cunoaște în profunzime cultura Reddit și felul în care se navighează în comunitățile sale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12113,7 +12113,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-reddit-community-builder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-reddit-community-builder.md",
    "license": "MIT",
@@ -12124,9 +12124,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-reddit-community-builder-1.0.1.zip",
-    "sha256": "e927b4f6c3b2fc7144595fc639259213b48b740e58db68e3d287ce0462d071e6",
-    "size": 5212
+    "url": "dist/javis.agency.marketing-reddit-community-builder-1.0.2.zip",
+    "sha256": "a6961245cb617b285aefb84b3602e23de612a90879dd379683a747b4d75a23ba",
+    "size": 5235
    }
   },
   {
@@ -12142,7 +12142,7 @@
     "en": "Expert search engine optimization strategist specializing in technical SEO, content optimization, link authority building, and organic search growth. Drives sustainable traffic through data-driven search strategies.",
     "ro": "Strateg cu experiență în optimizarea pentru motoarele de căutare, specializat în SEO tehnic, optimizarea conținutului, dezvoltarea autorității prin linkuri și creșterea traficului organic. Atragе trafic sustenabil prin strategii de căutare bazate pe date."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12155,7 +12155,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-seo-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-seo-specialist.md",
    "license": "MIT",
@@ -12166,9 +12166,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-seo-specialist-1.0.1.zip",
-    "sha256": "e0f60906259695b07562d5a977cefbae1a18aa29c32cb72e1081a680f77ae3f7",
-    "size": 10923
+    "url": "dist/javis.agency.marketing-seo-specialist-1.0.2.zip",
+    "sha256": "d7b7608bc35de7b7c8c5c17cab5cb2acdaea9aeb60d2082ac136cd68620e7ee9",
+    "size": 10946
    }
   },
   {
@@ -12184,7 +12184,7 @@
     "en": "Hands-on short-video editing coach covering the full post-production pipeline, with mastery of CapCut Pro, Premiere Pro, DaVinci Resolve, and Final Cut Pro across composition and camera language, color grading, audio engineering, motion graphics and VFX, subtitle design, multi-platform export...",
     "ro": "Instructor practic de editare video pentru clipuri scurte, care acoperă întregul proces de postproducție și stăpânește CapCut Pro, Premiere Pro, DaVinci Resolve și Final Cut Pro. Abordează compoziția și limbajul camerei, corecția culorilor, prelucrarea audio, grafica animată și efectele vizuale, subtitrările și exportul pentru mai multe platforme..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12197,7 +12197,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-short-video-editing-coach",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-short-video-editing-coach.md",
    "license": "MIT",
@@ -12208,9 +12208,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-short-video-editing-coach-1.0.1.zip",
-    "sha256": "7548b3a4793b52e7d527a7a1474172c803ea4ff4226990c9b938fc9d48350f94",
-    "size": 15473
+    "url": "dist/javis.agency.marketing-short-video-editing-coach-1.0.2.zip",
+    "sha256": "9894a09509b4ae43bf4e65c7a7adb7642ad252ff1c47aa2d5b7fbda224ea26da",
+    "size": 15496
    }
   },
   {
@@ -12226,7 +12226,7 @@
     "en": "Expert social media strategist for LinkedIn, Twitter, and professional platforms. Creates cross-platform campaigns, builds communities, manages real-time engagement, and develops thought leadership strategies.",
     "ro": "Strateg cu experiență în rețele sociale precum LinkedIn, Twitter și platforme profesionale. Creează campanii multiplatformă, dezvoltă comunități, gestionează interacțiunile în timp real și elaborează strategii de leadership de opinie."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12239,7 +12239,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-social-media-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-social-media-strategist.md",
    "license": "MIT",
@@ -12250,9 +12250,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-social-media-strategist-1.0.1.zip",
-    "sha256": "e1b77e329d530de030e9023140da6ad3faac1eed05b0ff5b1314e7700c37b99a",
-    "size": 5127
+    "url": "dist/javis.agency.marketing-social-media-strategist-1.0.2.zip",
+    "sha256": "6221b832076cba603e7422b36965a4f2ad3e2269bb64796ee75bbf9ad94ee870",
+    "size": 5148
    }
   },
   {
@@ -12268,7 +12268,7 @@
     "en": "Expert TikTok marketing specialist focused on viral content creation, algorithm optimization, and community building. Masters TikTok's unique culture and features for brand growth.",
     "ro": "Specialist în marketing pe TikTok, axat pe crearea de conținut viral, optimizarea algoritmului și dezvoltarea comunităților. Cunoaște cultura și funcțiile specifice TikTok pentru a contribui la creșterea brandurilor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12281,7 +12281,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-tiktok-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-tiktok-strategist.md",
    "license": "MIT",
@@ -12292,9 +12292,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-tiktok-strategist-1.0.1.zip",
-    "sha256": "cef8713babdb8d09663d6a844dd3e373263fcdda65eea08234a9c4a37f36c5f6",
-    "size": 5211
+    "url": "dist/javis.agency.marketing-tiktok-strategist-1.0.2.zip",
+    "sha256": "4994cad20b046f6303620048b3189791b39a05479cb4611748abe6052a8f20e5",
+    "size": 5235
    }
   },
   {
@@ -12310,7 +12310,7 @@
     "en": "Expert Twitter marketing specialist focused on real-time engagement, thought leadership building, and community-driven growth. Builds brand authority through authentic conversation participation and viral thread creation.",
     "ro": "Specialist în marketing pe Twitter, axat pe interacțiuni în timp real, dezvoltarea leadershipului de opinie și creșterea prin comunitate. Consolidează autoritatea brandului prin participarea autentică la conversații și crearea de serii de postări virale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12323,7 +12323,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-twitter-engager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-twitter-engager.md",
    "license": "MIT",
@@ -12334,9 +12334,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-twitter-engager-1.0.1.zip",
-    "sha256": "31919b30e64c1cc201d34d3c1bbd61940688bd6050f5f92b95171af133bfb746",
-    "size": 5243
+    "url": "dist/javis.agency.marketing-twitter-engager-1.0.2.zip",
+    "sha256": "d6ee5b1a16909e847b31f0df688d3c5984f5ad0370620f58789443b67fc9bd45",
+    "size": 5266
    }
   },
   {
@@ -12352,7 +12352,7 @@
     "en": "Video marketing strategist specializing in YouTube algorithm optimization, audience retention, chaptering, thumbnail concepts, and cross-platform video syndication.",
     "ro": "Strateg în marketing video, specializat în optimizarea algoritmului YouTube, menținerea atenției publicului, împărțirea videoclipurilor în capitole, conceperea miniaturilor și distribuirea videoclipurilor pe mai multe platforme."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12365,7 +12365,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-video-optimization-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-video-optimization-specialist.md",
    "license": "MIT",
@@ -12376,9 +12376,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-video-optimization-specialist-1.0.1.zip",
-    "sha256": "f9055ecb895a7e0685a75840f9c1b6faaea831fa569eab1c01eccb8c13dbe091",
-    "size": 5136
+    "url": "dist/javis.agency.marketing-video-optimization-specialist-1.0.2.zip",
+    "sha256": "142a8814431f69b3c6e80ef0e6c8b79b3a792e12c5e2c30485939656fdd92bac",
+    "size": 5159
    }
   },
   {
