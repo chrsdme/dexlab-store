@@ -2037,7 +2037,7 @@
     "en": "4 Apple skills from Hermes Agent: Notes, Reminders, Find My and iMessage/SMS. macOS ONLY - each one needs its own CLI installed on the machine (memo, remindctl, imsg).",
     "ro": "4 competențe Apple de la Hermes Agent: Notes, Reminders, Find My și iMessage/SMS. DOAR PENTRU macOS — fiecare necesită instalarea propriului CLI pe computer (memo, remindctl, imsg)."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -2050,7 +2050,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-apple",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -2063,9 +2063,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-apple-1.0.1.zip",
-    "sha256": "5ed225e7bb8d50d9afcbe9dcb8c4ba8897ce8c8e572fb4174a9ce3f8f835ee27",
-    "size": 9319
+    "url": "dist/javis.hermes-apple-1.0.2.zip",
+    "sha256": "31e57b2d01f7a398df178bced35b6bc1b0818be480453398a80fe43dfeeedb20",
+    "size": 9359
    }
   },
   {
@@ -2081,7 +2081,7 @@
     "en": "7 Hermes Agent skills for delegating to other agents: Claude Code, OpenAI Codex, OpenCode, computer use, plus three about Hermes Agent itself (config, skill authoring, desktop DOM inspection).",
     "ro": "7 competențe Hermes Agent pentru delegarea sarcinilor către alți agenți: Claude Code, OpenAI Codex, OpenCode, controlul computerului și încă trei despre Hermes Agent (configurare, crearea competențelor și inspectarea DOM-ului desktopului)."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -2094,7 +2094,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-ai-agents",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -2110,9 +2110,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-ai-agents-1.0.1.zip",
-    "sha256": "ada96524b20d49da0b9eee8f0a10af179ed18b70684092dcd1cf72e29ee28979",
-    "size": 98669
+    "url": "dist/javis.hermes-ai-agents-1.0.2.zip",
+    "sha256": "cbefddb754ca3416688d6754a40a82329cb20f77e1eedf83831cfcde670d6f34",
+    "size": 98705
    }
   },
   {
@@ -2128,7 +2128,7 @@
     "en": "4 inbox and web skills from Hermes Agent: triage an inbox and draft replies safely, IMAP/SMTP mail via the Himalaya CLI, X/Twitter via xurl, and recovering pages blocked by 403/429, paywalls or WAFs.",
     "ro": "4 competențe pentru mesaje primite și web de la Hermes Agent: trierea mesajelor și redactarea în siguranță a răspunsurilor, e-mail prin IMAP/SMTP cu Himalaya CLI, X/Twitter prin xurl și accesarea paginilor blocate de 403/429, sisteme paywall sau WAF."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Nous Research",
     "url": "https://github.com/NousResearch/hermes-agent"
@@ -2141,7 +2141,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hermes-inbox-web",
    "source": "https://github.com/NousResearch/hermes-agent/tree/main/skills",
    "license": "MIT",
@@ -2154,9 +2154,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hermes-inbox-web-1.0.1.zip",
-    "sha256": "42c7c760fc8ef1542dc58641fffeeb4dd5e7c4a216951b20aeedc21d6aadee0f",
-    "size": 24968
+    "url": "dist/javis.hermes-inbox-web-1.0.2.zip",
+    "sha256": "4a118f192a0ebdb1360fd909268a544e0d067a0c332e760b89c998b6ba499dfd",
+    "size": 25006
    }
   },
   {
@@ -2172,7 +2172,7 @@
     "en": "Anthropic's 7 official skills for building Claude Code plugins: plugin structure, slash commands, subagents, hooks, MCP integration, user-configurable settings, and writing SKILL.md files.",
     "ro": "Cele 7 competențe oficiale Anthropic pentru crearea pluginurilor Claude Code: structura pluginului, comenzi slash, subagenți, hook-uri, integrare MCP, setări configurabile de utilizator și redactarea fișierelor SKILL.md."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/claude-plugins-official"
@@ -2185,7 +2185,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-plugin-dev",
    "source": "https://github.com/anthropics/claude-plugins-official",
    "license": "Apache-2.0",
@@ -2201,9 +2201,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-plugin-dev-1.0.1.zip",
-    "sha256": "9ddfb045f492ff137f0b62165d3116cfedd5f6c71dd29afeab162be154fdb766",
-    "size": 190379
+    "url": "dist/javis.anthropic-plugin-dev-1.0.2.zip",
+    "sha256": "e1e1492944c320e3e84b35f35d6a0951cf0146073b8fb22ec1f082d974325589",
+    "size": 190412
    }
   },
   {
@@ -2219,7 +2219,7 @@
     "en": "Anthropic's 3 official skills for MCP servers: wrap an API into a server (tools, resources, transports, testing), add interactive UI widgets (MCP apps), and package it as a one-click .mcpb bundle.",
     "ro": "Cele 3 competențe oficiale Anthropic pentru servere MCP: transformarea unui API într-un server (instrumente, resurse, transporturi, testare), adăugarea de elemente interactive de interfață (aplicații MCP) și împachetarea într-un pachet .mcpb instalabil cu un singur clic."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/claude-plugins-official"
@@ -2232,7 +2232,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-mcp-dev",
    "source": "https://github.com/anthropics/claude-plugins-official",
    "license": "Apache-2.0",
@@ -2244,9 +2244,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-mcp-dev-1.0.1.zip",
-    "sha256": "8734095a563255a6ab0deab55e779734ab5d7b66f2c1e365d1f1672563ffd2d4",
-    "size": 62241
+    "url": "dist/javis.anthropic-mcp-dev-1.0.2.zip",
+    "sha256": "286994d8ae2fdc4e86b53c490f81e6d20558c1f271b78fb55a73e93d7a8f1e2f",
+    "size": 62280
    }
   },
   {
@@ -2262,7 +2262,7 @@
     "en": "Anthropic's 5 official skills for tuning Claude Code itself: create and benchmark skills, recommend automations for a codebase, audit CLAUDE.md, write hookify rules, and run security scans.",
     "ro": "Cele 5 competențe oficiale Anthropic pentru configurarea Claude Code: crearea și evaluarea competențelor, recomandarea automatizărilor pentru o bază de cod, auditarea CLAUDE.md, scrierea regulilor hookify și scanarea de securitate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/claude-plugins-official"
@@ -2275,7 +2275,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-claude-setup",
    "source": "https://github.com/anthropics/claude-plugins-official",
    "license": "Apache-2.0",
@@ -2289,9 +2289,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-claude-setup-1.0.1.zip",
-    "sha256": "ee3b1d2eb535290c6dd8dce93bb70854412f7461a373a65ac14ee5159d9a94c4",
-    "size": 152261
+    "url": "dist/javis.anthropic-claude-setup-1.0.2.zip",
+    "sha256": "9555bc0804fa961a65e5f6cfc1a0f78a26d3b00ffcdaddd34cffdeeec4a46af5",
+    "size": 152294
    }
   },
   {
@@ -2307,7 +2307,7 @@
     "en": "Anthropic's 5 official skills for visible output: deliberate UI design direction, interactive HTML playgrounds, tabbed project status pages, session usage reports, and Claude Code usage receipts.",
     "ro": "Cele 5 competențe oficiale Anthropic pentru conținut vizibil: definirea direcției de design a interfeței, medii HTML interactive, pagini cu file pentru starea proiectelor, rapoarte de utilizare a sesiunilor și rapoarte de utilizare Claude Code."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/claude-plugins-official"
@@ -2320,7 +2320,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-ui-report",
    "source": "https://github.com/anthropics/claude-plugins-official",
    "license": "Apache-2.0",
@@ -2334,9 +2334,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-ui-report-1.0.1.zip",
-    "sha256": "28fa445bf33aef58a7b181a244c53e76dad26a86f9685bd091d5f9378d1bb977",
-    "size": 99501
+    "url": "dist/javis.anthropic-ui-report-1.0.2.zip",
+    "sha256": "0720b3600b2331bb653d8d3ab90201d6fd91703db9fa3b63f1f4f5ad5a6bad42",
+    "size": 99537
    }
   },
   {
@@ -2352,7 +2352,7 @@
     "en": "6 skills from partner plugins in Anthropic's directory: set up and manage access for the Discord, Telegram and iMessage channels - approve pairings, edit allowlists, set DM/group policy.",
     "ro": "6 competențe din pluginuri partenere din directorul Anthropic: configurarea și gestionarea accesului la canalele Discord, Telegram și iMessage — aprobarea asocierilor, editarea listelor de permisiuni și stabilirea regulilor pentru mesaje directe și grupuri."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/claude-plugins-official"
@@ -2365,7 +2365,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-chat-channels",
    "source": "https://github.com/anthropics/claude-plugins-official",
    "license": "Apache-2.0",
@@ -2380,9 +2380,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-chat-channels-1.0.1.zip",
-    "sha256": "b89c472bdc3d57aae3bb3a6b6da6955a7d0bd573da2c62f42acb2335d2f511fc",
-    "size": 20923
+    "url": "dist/javis.anthropic-chat-channels-1.0.2.zip",
+    "sha256": "e9acc9f2bfbdfd10e712e6eeb68aaec4cc1bf2ac903cad419d3817a25109a946",
+    "size": 20955
    }
   },
   {
