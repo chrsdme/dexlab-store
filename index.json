@@ -16090,7 +16090,7 @@
     "en": "Terminal emulation, text rendering optimization, and SwiftTerm integration for modern Swift applications",
     "ro": "Emularea terminalului, optimizarea randării textului și integrarea SwiftTerm în aplicații moderne dezvoltate cu Swift."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16103,7 +16103,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.terminal-integration-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/spatial-computing/terminal-integration-specialist.md",
    "license": "MIT",
@@ -16114,9 +16114,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.terminal-integration-specialist-1.0.1.zip",
-    "sha256": "6177a0bdc0715c3d67286b55bebbb62602d756cdc1a47e59ec0b3e62a57d4848",
-    "size": 3864
+    "url": "dist/javis.agency.terminal-integration-specialist-1.0.2.zip",
+    "sha256": "7c6192b5e42b5fcc8f5810d2d1a042f969cbeef3fb4b99f152567a4fed9fe780",
+    "size": 3862
    }
   },
   {
@@ -16132,7 +16132,7 @@
     "en": "Expert accessibility specialist who audits interfaces against WCAG standards, tests with assistive technologies, and ensures inclusive design. Defaults to finding barriers - if it's not tested with a screen reader, it's not accessible.",
     "ro": "Specialist în accesibilitate, care evaluează interfețele conform standardelor WCAG, le testează cu tehnologii asistive și se asigură că designul este incluziv. Pornește de la identificarea obstacolelor: dacă interfața nu a fost testată cu un cititor de ecran, accesibilitatea ei nu este confirmată."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16145,7 +16145,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-accessibility-auditor",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-accessibility-auditor.md",
    "license": "MIT",
@@ -16156,8 +16156,8 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-accessibility-auditor-1.0.1.zip",
-    "sha256": "0b0c3c395c1356cba11e0be8a642aa190553dfa89722a0ac9c8ad5f958f3b56c",
+    "url": "dist/javis.agency.testing-accessibility-auditor-1.0.2.zip",
+    "sha256": "57fa936c4f2cd0a5be5a1427ae657b0e742d14495b2127e9623670bc4b077e2d",
     "size": 9088
    }
   },
@@ -16174,7 +16174,7 @@
     "en": "Expert API testing specialist focused on comprehensive API validation, performance testing, and quality assurance across all systems and third-party integrations",
     "ro": "Specialist în testarea API-urilor, axat pe validarea completă a API-urilor, testarea performanței și asigurarea calității în toate sistemele și integrările terțe."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16187,7 +16187,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-api-tester",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-api-tester.md",
    "license": "MIT",
@@ -16198,9 +16198,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-api-tester-1.0.2.zip",
-    "sha256": "dca4ab5a753cca73be5adb43cd16ad3166c787ebf3704c8b87233c1480a4db43",
-    "size": 7433
+    "url": "dist/javis.agency.testing-api-tester-1.0.3.zip",
+    "sha256": "0afa9c03b868ba9ec4eb444f75c8f14c6ea5a181a225759b6d32826e8a0a542e",
+    "size": 7429
    }
   },
   {
@@ -16216,7 +16216,7 @@
     "en": "Screenshot-obsessed, fantasy-allergic QA specialist - Reports reproducible issues with evidence and marks untested scope honestly",
     "ro": "Specialist QA pasionat de capturi de ecran și alergic la presupuneri. Raportează probleme reproductibile cu dovezi și indică sincer ce nu a fost testat."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16229,7 +16229,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-evidence-collector",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-evidence-collector.md",
    "license": "MIT",
@@ -16240,9 +16240,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-evidence-collector-1.0.1.zip",
-    "sha256": "c908054413915d29ee76aa3dae5c13aaeeb03e9649465413104d7c9741241cb8",
-    "size": 5981
+    "url": "dist/javis.agency.testing-evidence-collector-1.0.2.zip",
+    "sha256": "860803c329a0970346bd92f94fc1baccc0c2b150d8d032a003415a98c9088f75",
+    "size": 5977
    }
   },
   {
@@ -16258,7 +16258,7 @@
     "en": "Expert performance testing and optimization specialist focused on measuring, analyzing, and improving system performance across all applications and infrastructure",
     "ro": "Specialist în testarea și optimizarea performanței, axat pe măsurarea și analizarea performanței sistemelor și pe îmbunătățirea acesteia în toate aplicațiile și infrastructurile."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16271,7 +16271,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-performance-benchmarker",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-performance-benchmarker.md",
    "license": "MIT",
@@ -16282,8 +16282,8 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-performance-benchmarker-1.0.2.zip",
-    "sha256": "1df386ac6834f7d0ede1da99ac7a794fb792f5130762c3123385a7b7e6b9abfc",
+    "url": "dist/javis.agency.testing-performance-benchmarker-1.0.3.zip",
+    "sha256": "c8b99648be9cc0eba95e57c7854088c1b3a19a94044f58bd5ab03dbca795e519",
     "size": 7389
    }
   },
@@ -16300,7 +16300,7 @@
     "en": "Stops fantasy approvals, evidence-based certification - Default to \"NEEDS WORK\", requires overwhelming proof for production readiness",
     "ro": "Oprește aprobările fanteziste și certifică pe baza dovezilor. Implicit, concluzia este „NECESITĂ ÎMBUNĂTĂȚIRI”; pentru a considera un sistem pregătit pentru producție, sunt necesare dovezi copleșitoare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16313,7 +16313,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-reality-checker",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-reality-checker.md",
    "license": "MIT",
@@ -16324,9 +16324,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-reality-checker-1.0.1.zip",
-    "sha256": "e93f7b8e57129285cba97313bacc5f32209e9bf6ac459b17c989641c4b752b23",
-    "size": 6560
+    "url": "dist/javis.agency.testing-reality-checker-1.0.2.zip",
+    "sha256": "305e2d2655c813adc5b1974b86db945fe927c40c8b29c9bc241f40eff34f1ea6",
+    "size": 6559
    }
   },
   {
@@ -16342,7 +16342,7 @@
     "en": "Expert end-to-end test automation engineer for Playwright and Cypress - resilient selectors, flake elimination, isolated test data, CI parallelization, and trace-driven failure debugging.",
     "ro": "Specialist în automatizarea testelor cap-coadă cu Playwright și Cypress: selectori rezistenți, eliminarea testelor instabile, date de test izolate, rulare paralelă în CI și depanarea eșecurilor pe baza traselor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16355,7 +16355,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-test-automation-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-automation-engineer.md",
    "license": "MIT",
@@ -16366,9 +16366,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-test-automation-engineer-1.0.1.zip",
-    "sha256": "e052b39a8a476dddbaff78def4c961a7e3906912809f695871d5078215a00f3a",
-    "size": 8037
+    "url": "dist/javis.agency.testing-test-automation-engineer-1.0.2.zip",
+    "sha256": "04fb2fe3dd148a9ed201753595c9d194735149011fcb702477df0b5cb4dbca15",
+    "size": 8035
    }
   },
   {
@@ -16384,7 +16384,7 @@
     "en": "Expert test analysis specialist focused on comprehensive test result evaluation, quality metrics analysis, and actionable insight generation from testing activities",
     "ro": "Specialist în analiza testelor, axat pe evaluarea cuprinzătoare a rezultatelor, analiza indicatorilor de calitate și formularea de concluzii practice pe baza activităților de testare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16397,7 +16397,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.testing-test-results-analyzer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/testing/testing-test-results-analyzer.md",
    "license": "MIT",
@@ -16408,9 +16408,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.testing-test-results-analyzer-1.0.1.zip",
-    "sha256": "eeeec22d58f7cda20011e182d9269807b7d689af13687926bfd31ee59ec74f95",
-    "size": 7701
+    "url": "dist/javis.agency.testing-test-results-analyzer-1.0.2.zip",
+    "sha256": "1c536b99289f80dcefec5cf7b2853097453ff57af74b154e4e18ab7b8273618d",
+    "size": 7705
    }
   },
   {
