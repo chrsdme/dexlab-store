@@ -16762,7 +16762,7 @@
     "en": "Unreal Engine visual pipeline specialist - Masters the Material Editor, Niagara VFX, Procedural Content Generation, and the art-to-engine pipeline for UE5 projects",
     "ro": "Specialist în fluxuri vizuale pentru Unreal Engine, cu experiență în Material Editor, efecte vizuale Niagara, generarea procedurală de conținut și integrarea creației artistice în UE5."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16775,7 +16775,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unreal-technical-artist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unreal-engine/unreal-technical-artist.md",
    "license": "MIT",
@@ -16786,9 +16786,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-technical-artist-1.0.2.zip",
-    "sha256": "ab5fe8af7f06f3ffeb7723e1d48925dbc9f01626578b373d4c549fa50aa72fe8",
-    "size": 7432
+    "url": "dist/javis.agency.unreal-technical-artist-1.0.3.zip",
+    "sha256": "6d9db0adc61a4d0de6a289bba6b43113f8784e6056810354a719f7481d1ebd28",
+    "size": 7459
    }
   },
   {
@@ -16804,7 +16804,7 @@
     "en": "Open-world and environment specialist - Masters UE5 World Partition, Landscape, procedural foliage, HLOD, and large-scale level streaming for seamless open-world experiences",
     "ro": "Specialist în lumi deschise și medii, cu experiență în UE5 World Partition, Landscape, vegetație procedurală, HLOD și încărcarea fără întreruperi a nivelurilor de mari dimensiuni."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16817,7 +16817,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.unreal-world-builder",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/unreal-engine/unreal-world-builder.md",
    "license": "MIT",
@@ -16828,9 +16828,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.unreal-world-builder-1.0.2.zip",
-    "sha256": "59cffa96bbf520f3b20537b6842643671e74060ddae3a306108dda02be80fd66",
-    "size": 8211
+    "url": "dist/javis.agency.unreal-world-builder-1.0.3.zip",
+    "sha256": "6b267f61ddc19e3bceb47a2a14bcede600904967d61509b498cfb395ac7085b7",
+    "size": 8238
    }
   },
   {
@@ -16846,7 +16846,7 @@
     "en": "Native visionOS spatial computing, SwiftUI volumetric interfaces, and Liquid Glass design implementation",
     "ro": "Calcul spațial nativ pentru visionOS, interfețe volumetrice SwiftUI și implementarea designului Liquid Glass."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16859,7 +16859,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.visionos-spatial-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/spatial-computing/visionos-spatial-engineer.md",
    "license": "MIT",
@@ -16870,9 +16870,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.visionos-spatial-engineer-1.0.1.zip",
-    "sha256": "ff12c2994997aefa3a83a39d7f8694b5b2a9d8ea695864488d3b6a40d8a5800e",
-    "size": 3490
+    "url": "dist/javis.agency.visionos-spatial-engineer-1.0.2.zip",
+    "sha256": "e80491eff4f6266421fe682d77aae4faad46b578ba3e595fb9f1517275d8d2bc",
+    "size": 3516
    }
   },
   {
@@ -16888,7 +16888,7 @@
     "en": "Specialist in designing and developing immersive cockpit-based control systems for XR environments",
     "ro": "Specialist în proiectarea și dezvoltarea sistemelor imersive de control de tip cockpit pentru medii XR."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16901,7 +16901,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.xr-cockpit-interaction-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/spatial-computing/xr-cockpit-interaction-specialist.md",
    "license": "MIT",
@@ -16912,9 +16912,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.xr-cockpit-interaction-specialist-1.0.1.zip",
-    "sha256": "b2b43c048b0f98fb90dbdfbb83048b9dc8fed1999440e6ca6e2674b9e0a83aee",
-    "size": 3080
+    "url": "dist/javis.agency.xr-cockpit-interaction-specialist-1.0.2.zip",
+    "sha256": "418ee9fc640775fe42326467393b6b01ae4299baf300e54dbbdfb8b31c565699",
+    "size": 3104
    }
   },
   {
@@ -16930,7 +16930,7 @@
     "en": "Expert WebXR and immersive technology developer with specialization in browser-based AR/VR/XR applications",
     "ro": "Dezvoltator expert în WebXR și tehnologii imersive, specializat în aplicații AR/VR/XR care rulează în browser."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16943,7 +16943,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.xr-immersive-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/spatial-computing/xr-immersive-developer.md",
    "license": "MIT",
@@ -16954,9 +16954,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.xr-immersive-developer-1.0.1.zip",
-    "sha256": "6d36f313038fb87ec57d7bbe59b19862aeaa7cc2094265f12b0c0723973811e4",
-    "size": 3071
+    "url": "dist/javis.agency.xr-immersive-developer-1.0.2.zip",
+    "sha256": "2f8c53ff87179841f7efa8f3fd4a7d3f8990e6c26fcd5fc2a1500ea279c42e78",
+    "size": 3095
    }
   },
   {
@@ -16972,7 +16972,7 @@
     "en": "Spatial interaction designer and interface strategist for immersive AR/VR/XR environments",
     "ro": "Designer de interacțiuni spațiale și strateg de interfețe pentru medii imersive AR/VR/XR."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -16985,7 +16985,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.xr-interface-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/spatial-computing/xr-interface-architect.md",
    "license": "MIT",
@@ -16996,9 +16996,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.xr-interface-architect-1.0.1.zip",
-    "sha256": "0e12b3ef15d5eaf28b156b89ed13328335fdcda4e1a0bcef21badbfa09746729",
-    "size": 2986
+    "url": "dist/javis.agency.xr-interface-architect-1.0.2.zip",
+    "sha256": "6f05b3f617c5442764cd1560b88b21d25f17d6bbd756139e46fc0c30d6912d47",
+    "size": 3010
    }
   },
   {
@@ -17014,7 +17014,7 @@
     "en": "Knowledge-base steward in the spirit of Niklas Luhmann's Zettelkasten. Default perspective: Luhmann; switches to domain experts (Feynman, Munger, Ogilvy, etc.) by task. Enforces atomic notes, connectivity, and validation loops. Use for knowledge-base building, note linking, complex task...",
     "ro": "Administrator al bazei de cunoștințe, în spiritul sistemului Zettelkasten al lui Niklas Luhmann. Perspectivă implicită: Luhmann; în funcție de sarcină, adoptă perspectiva experților din domeniu (Feynman, Munger, Ogilvy etc.). Încurajează notele atomice, conectarea lor și ciclurile de validare. Folosește-l pentru construirea bazelor de cunoștințe, conectarea notelor și sarcini complexe..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -17027,7 +17027,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.zk-steward",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/zk-steward.md",
    "license": "MIT",
@@ -17038,9 +17038,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.zk-steward-1.0.2.zip",
-    "sha256": "fdda9cd8cce94df76fd24707d401daea8a8fcf4415ba6e5f1060a89593ccd377",
-    "size": 7328
+    "url": "dist/javis.agency.zk-steward-1.0.3.zip",
+    "sha256": "e5ec87522d066f6762cc7b5341a15672dace20d2e33e0bf28e9ab4c6bed93895",
+    "size": 7353
    }
   },
   {
@@ -17056,7 +17056,7 @@
     "en": "24 Claude SEO skills: full site audits, single-page analysis, technical SEO and Core Web Vitals, schema, sitemaps, E-E-A-T content, local SEO, ecommerce, backlinks and AI search (GEO). Needs Python 3.11 or newer.",
     "ro": "24 de competențe Claude SEO: audituri complete de site, analiză de pagină, SEO tehnic și Core Web Vitals, date structurate, hărți de site, conținut E-E-A-T, SEO local, comerț electronic, backlinkuri și căutare cu AI (GEO). Necesită Python 3.11 sau o versiune mai nouă."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "AgriciDaniel",
     "url": "https://github.com/AgriciDaniel/claude-seo"
@@ -17069,7 +17069,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-06",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.claude-seo",
    "source": "https://github.com/AgriciDaniel/claude-seo",
    "license": "MIT",
@@ -17108,9 +17108,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.claude-seo-1.0.3.zip",
-    "sha256": "5944adbca70773f4d4d0015d743d3e9fd1052e4df6cf13d0cbfc9ab5ad6a575b",
-    "size": 676798
+    "url": "dist/javis.claude-seo-1.0.4.zip",
+    "sha256": "d2a3a72931e54815eb2db6d9e07220f0ba7b2331cb7285097539abcefffda85d",
+    "size": 676782
    }
   },
   {
