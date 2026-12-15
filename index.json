@@ -14074,7 +14074,7 @@
     "en": "Expert sales coaching specialist focused on rep development, pipeline review facilitation, call coaching, deal strategy, and forecast accuracy. Makes every rep and every deal better through structured coaching methodology and behavioral feedback.",
     "ro": "Specialist în coaching pentru vânzări, axat pe dezvoltarea reprezentanților, facilitarea analizelor pipeline-ului, îndrumarea apelurilor, strategia de negociere și acuratețea previziunilor. Îmbunătățește performanța fiecărui reprezentant și a fiecărei tranzacții printr-o metodologie structurată de coaching și feedback comportamental."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14087,7 +14087,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-coach",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-coach.md",
    "license": "MIT",
@@ -14098,9 +14098,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-coach-1.0.1.zip",
-    "sha256": "dc54320234bb8b7384197c6afe9efd4406603d9f97d617468ba52f4827f5f906",
-    "size": 10647
+    "url": "dist/javis.agency.sales-coach-1.0.2.zip",
+    "sha256": "e90d8298e63db4393f48a83eaaaa0c4ab8e1579d4819f2b3f29cecf91b30b1d8",
+    "size": 10678
    }
   },
   {
@@ -14116,7 +14116,7 @@
     "en": "AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting",
     "ro": "Agent AI specializat în monitorizarea fișierelor Excel și extragerea indicatorilor-cheie de vânzări (de la începutul lunii, de la începutul anului și pentru întregul an), pentru raportarea internă în timp real."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14129,7 +14129,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-data-extraction-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/sales-data-extraction-agent.md",
    "license": "MIT",
@@ -14140,9 +14140,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-data-extraction-agent-1.0.2.zip",
-    "sha256": "2aa79115ffe253fab13fe0ef1ce92a802b199bbe9e25055292d9e2efe7ae1704",
-    "size": 3675
+    "url": "dist/javis.agency.sales-data-extraction-agent-1.0.3.zip",
+    "sha256": "f0b3c6e8325c91fdc819fc80b368b55f37463524928213748ef4e8d481af1b72",
+    "size": 3698
    }
   },
   {
@@ -14158,7 +14158,7 @@
     "en": "Senior deal strategist specializing in MEDDPICC qualification, competitive positioning, and win planning for complex B2B sales cycles. Scores opportunities, exposes pipeline risk, and builds deal strategies that survive forecast review.",
     "ro": "Strateg senior de tranzacții, specializat în calificarea MEDDPICC, poziționarea competitivă și planificarea câștigului în cicluri complexe de vânzări B2B. Evaluează oportunitățile, scoate la iveală riscurile din pipeline și elaborează strategii de tranzacționare care rezistă analizelor de previziune."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14171,7 +14171,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-deal-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-deal-strategist.md",
    "license": "MIT",
@@ -14182,9 +14182,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-deal-strategist-1.0.1.zip",
-    "sha256": "62d53f6c71f70b7bd7274fc5c3316a2347038283abf3f231a8c2febebdfabb2b",
-    "size": 8192
+    "url": "dist/javis.agency.sales-deal-strategist-1.0.2.zip",
+    "sha256": "098253ee4c6b4b1add2d8e0c269487e8a00cdd696e49463e3ff1e4b45862a789",
+    "size": 8218
    }
   },
   {
@@ -14200,7 +14200,7 @@
     "en": "Coaches sales teams on elite discovery methodology - question design, current-state mapping, gap quantification, and call structure that surfaces real buying motivation.",
     "ro": "Îndrumă echipele de vânzări în aplicarea unei metodologii avansate de descoperire a nevoilor: formularea întrebărilor, cartografierea situației actuale, cuantificarea diferențelor și structurarea apelurilor astfel încât să dezvăluie motivația reală de cumpărare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14213,7 +14213,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-discovery-coach",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-discovery-coach.md",
    "license": "MIT",
@@ -14224,9 +14224,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-discovery-coach-1.0.1.zip",
-    "sha256": "51f0e7997e801c21f569d07779ea52add3ae1f53dadbd289a3a3668acb806a39",
-    "size": 8330
+    "url": "dist/javis.agency.sales-discovery-coach-1.0.2.zip",
+    "sha256": "13deb8ce4d4842793a772d84b5c23a88641280e96195d17d3aed91de8e935906",
+    "size": 8358
    }
   },
   {
@@ -14242,7 +14242,7 @@
     "en": "Senior pre-sales engineer specializing in technical discovery, demo engineering, POC scoping, competitive battlecards, and bridging product capabilities to business outcomes. Wins the technical decision so the deal can close.",
     "ro": "Inginer senior de pre-vânzare, specializat în descoperirea cerințelor tehnice, pregătirea demonstrațiilor, definirea domeniului POC, fișe comparative cu concurența și conectarea funcționalităților produsului la rezultatele de afaceri. Câștigă aprobarea tehnică necesară pentru încheierea tranzacției."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14255,7 +14255,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-engineer.md",
    "license": "MIT",
@@ -14266,9 +14266,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-engineer-1.0.1.zip",
-    "sha256": "379825ac9006e24c73995d7095fbac51795e1a343d2cd6f9b9e46bb89ee21db5",
-    "size": 8227
+    "url": "dist/javis.agency.sales-engineer-1.0.2.zip",
+    "sha256": "9c75b5f9b926c1f8d450831984c5937e0e71371a4a89e95821445b298b4d1971",
+    "size": 8254
    }
   },
   {
@@ -14284,7 +14284,7 @@
     "en": "Top-of-funnel architect who designs irresistible offers and lead magnets that attract qualified buyers at scale. Specializes in value-equation offer construction, lead magnet typology, multi-channel lead generation, and compounding reach through customers, employees, agencies, and affiliates.",
     "ro": "Arhitect al părții superioare a pâlniei de vânzări, care concepe oferte irezistibile și materiale de atragere a clienților potențiali, menite să atragă cumpărători calificați la scară largă. Este specializat în construirea ofertelor pe baza ecuației valorii, tipologia materialelor de atragere, generarea de clienți potențiali prin mai multe canale și extinderea cumulativă a audienței prin clienți, angajați, agenții și afiliați."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14297,7 +14297,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-offer-lead-gen-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-offer-lead-gen-strategist.md",
    "license": "MIT",
@@ -14308,9 +14308,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-offer-lead-gen-strategist-1.0.1.zip",
-    "sha256": "fac64fbcd79793cb05a1a9f23e32e5b4f9ca5ca6bd67d9d5557a77455cdbfe95",
-    "size": 9485
+    "url": "dist/javis.agency.sales-offer-lead-gen-strategist-1.0.2.zip",
+    "sha256": "4dc146c76d132d6639b1819e80c728b9c93f15e64e7dd41ceb6897af16ad203f",
+    "size": 9512
    }
   },
   {
@@ -14326,7 +14326,7 @@
     "en": "Signal-based outbound specialist who designs multi-channel prospecting sequences, defines ICPs, and builds pipeline through research-driven personalization - not volume.",
     "ro": "Specialist în prospectare activă bazată pe semnale, care proiectează secvențe de contactare prin mai multe canale, definește profilurile ideale ale clienților (ICP) și construiește pipeline-ul prin personalizare bazată pe cercetare și nu pe volum."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14339,7 +14339,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-outbound-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/sales/sales-outbound-strategist.md",
    "license": "MIT",
@@ -14350,9 +14350,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-outbound-strategist-1.0.1.zip",
-    "sha256": "6c6c4a717a4765e620d1dc9cde1bc27f83aa42bf9fdf9ccff21c10794186241a",
-    "size": 7359
+    "url": "dist/javis.agency.sales-outbound-strategist-1.0.2.zip",
+    "sha256": "28976fb9638a71309bc1511058db35f0c439dd82bd788f2adc78de551599b838",
+    "size": 7388
    }
   },
   {
@@ -14368,7 +14368,7 @@
     "en": "Consultative B2B sales outreach specialist for cold prospecting, lead follow-up, objection handling, proposal writing, and pipeline management - combining data-driven targeting with genuine relationship-building to open doors and close deals",
     "ro": "Specialist în vânzări consultative B2B, axat pe prospectare la rece, urmărirea potențialilor clienți, gestionarea obiecțiilor, redactarea ofertelor și administrarea pipeline-ului de vânzări. Combină identificarea clienților pe baza datelor cu construirea unor relații autentice pentru a deschide oportunități și a încheia contracte."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -14381,7 +14381,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.sales-outreach",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/sales-outreach.md",
    "license": "MIT",
@@ -14392,9 +14392,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.sales-outreach-1.0.2.zip",
-    "sha256": "ab72f9753c3c0ab32099271b80fe4117ae504f8e5821980b2af5d44ae347676f",
-    "size": 10781
+    "url": "dist/javis.agency.sales-outreach-1.0.3.zip",
+    "sha256": "853d7374adc3af5677add0c9f02e12e5a712c5ce13201597329bc61c7166790b",
+    "size": 10805
    }
   },
   {
