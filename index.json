@@ -2830,7 +2830,7 @@
     "en": "3 agents for learning and multilingual writing: a researcher who answers with citations and files findings into the Second Brain, a translator who localises marketing copy between Vietnamese and English without losing its selling power, and an explainer who unpacks a hard concept before you rely on it.",
     "ro": "3 agenți pentru învățare și redactare în mai multe limbi: un cercetător care răspunde cu surse și salvează concluziile în Second Brain, un traducător care adaptează textele de marketing între vietnameză și engleză fără să le slăbească forța de vânzare și un explicator care clarifică un concept dificil înainte să te bazezi pe el."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "blogminhquy"
    },
@@ -2842,7 +2842,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.research-assistants",
    "license": "MIT",
    "provides": {
@@ -2853,9 +2853,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.research-assistants-1.1.1.zip",
-    "sha256": "6bf2df8ed38ce93397f50ea1a9ff91766e52b537bef9185b4a08b84d3758d37d",
-    "size": 5727
+    "url": "dist/javis.research-assistants-1.1.2.zip",
+    "sha256": "858b8113caa5a014bb4051b6b1699a450afceeb19c12369f3ce649b03f424ad3",
+    "size": 5704
    },
    "replaces": [
     "javis.tro-ly-nghien-cuu"
@@ -3277,7 +3277,7 @@
     "en": "9 marketing skills from ECC: multi-channel campaigns, long-form writing in a brand voice, a brandbook interview, social content systems, cross-posting, SEO, fal.ai media, the X API.",
     "ro": "9 competențe de marketing de la ECC: campanii pe mai multe canale, texte ample în tonul brandului, interviuri pentru crearea unui ghid de brand, sisteme de conținut pentru rețelele sociale, publicare pe mai multe platforme, SEO, materiale media prin fal.ai și API-ul X."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3290,7 +3290,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-18",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-marketing",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3308,9 +3308,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-marketing-1.0.1.zip",
-    "sha256": "b0c23c2f4351805fde88e02462fc496a95322d1348a92923b0999e5988aec99a",
-    "size": 37922
+    "url": "dist/javis.ecc-marketing-1.0.2.zip",
+    "sha256": "67abf1aa6f3a9f49878b0ea49def0c06567d06193f1545d825d19112fe3ba270",
+    "size": 37877
    }
   },
   {
@@ -3326,7 +3326,7 @@
     "en": "12 business skills from ECC: market research, a 3-step competitor analysis pipeline, product validation, investor materials and outreach, lead intelligence, a 4-voice decision council, demand planning, returns handling.",
     "ro": "12 competențe de afaceri de la ECC: cercetare de piață, un proces în 3 pași pentru analiza concurenților, validarea produselor, materiale și mesaje pentru investitori, identificarea potențialilor clienți, un consiliu cu 4 perspective pentru luarea deciziilor, planificarea cererii și gestionarea retururilor."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3339,7 +3339,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-business",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3360,9 +3360,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-business-1.1.1.zip",
-    "sha256": "fafafe28cd5448b590ee4450d1f0e931ea43c6a928553ac376f4220500e21c93",
-    "size": 64053
+    "url": "dist/javis.ecc-business-1.1.2.zip",
+    "sha256": "cc79a1ce821d90697d510aa50c250356c10b8016c8e0895e8d385d6c2cfd8196",
+    "size": 64001
    },
    "replaces": [
     "javis.ecc-kinh-doanh"
@@ -3381,7 +3381,7 @@
     "en": "6 research skills from ECC: cited deep-research reports, Exa search, literature reviews, scholarly evaluation, a scheduled public-data scraping agent, and cheap accurate structured-text extraction.",
     "ro": "6 competențe de cercetare de la ECC: rapoarte de cercetare aprofundată cu citări, căutare Exa, sinteze ale literaturii de specialitate, evaluarea lucrărilor academice, un agent programat pentru colectarea datelor publice și extragerea precisă și ieftină a textului structurat."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3394,7 +3394,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-research",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3409,9 +3409,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-research-1.1.1.zip",
-    "sha256": "b52df732bc77a743451765a1581443a36abb7ff5bc42edd7ec88496967eaafd9",
-    "size": 27809
+    "url": "dist/javis.ecc-research-1.1.2.zip",
+    "sha256": "5af84ae1ca00b9f02f728fa222e1097af71bac20b1916b1f9de9751f98d3c32b",
+    "size": 27764
    },
    "replaces": [
     "javis.ecc-nghien-cuu"
@@ -3430,7 +3430,7 @@
     "en": "12 ECC skills for people building AI agent systems: multi-agent OS architecture, gated autonomous loops, loop design review, agent self-debugging, tool design, agent security, LLM cost, prompt caching, evals, dual-reviewer verification.",
     "ro": "12 competențe ECC pentru cei care construiesc sisteme cu agenți AI: arhitectura unui sistem de operare cu mai mulți agenți, bucle autonome cu puncte de control, revizuirea proiectării buclelor, depanarea automată a agenților, proiectarea instrumentelor, securitatea agenților, reducerea costurilor LLM, memorarea în cache a prompturilor, evaluări și verificare de către doi evaluatori."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3443,7 +3443,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-18",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-ai-agents",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3464,9 +3464,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-ai-agents-1.0.1.zip",
-    "sha256": "0325ad7cecaee79821cce1298e8aab0a0a14a553798a25e882f6c3ed89f209ce",
-    "size": 49527
+    "url": "dist/javis.ecc-ai-agents-1.0.2.zip",
+    "sha256": "3f3a66e090c9ffc32cfe1d308a7489d09630131ff729395661d1014e1f754730",
+    "size": 49478
    }
   },
   {
@@ -3482,7 +3482,7 @@
     "en": "9 code-quality skills from ECC: coding standards, error handling, security review, a 6-phase verification loop before a PR, TDD, production readiness audits, search before building, codebase onboarding, git workflow.",
     "ro": "9 competențe ECC pentru calitatea codului: standarde de programare, gestionarea erorilor, verificarea securității, un proces de verificare în 6 etape înaintea unui PR, dezvoltare ghidată de teste (TDD), audituri de pregătire pentru producție, căutare înainte de a construi, familiarizare cu o bază de cod și flux de lucru Git."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3495,7 +3495,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-code-quality",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3513,9 +3513,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-code-quality-1.1.1.zip",
-    "sha256": "b647a127e399c3ebe853ba2b1a93d9928d1c040017c1f3a73a39f3bbdac9b79b",
-    "size": 51354
+    "url": "dist/javis.ecc-code-quality-1.1.2.zip",
+    "sha256": "4e1ae357617946d8b718d7ab8d76ee9c6c9612f3f3507fa264801a4c26aa59a5",
+    "size": 51308
    },
    "replaces": [
     "javis.ecc-code-chat-luong"
@@ -3534,7 +3534,7 @@
     "en": "11 ECC pattern skills for web apps: REST APIs, Node backends, React/Next.js, Python and pytest, PostgreSQL, safe migrations, CI/CD deployment, Docker, Playwright E2E tests, MCP servers.",
     "ro": "11 competențe ECC bazate pe modele de proiectare pentru aplicații web: API-uri REST, sisteme backend Node, React/Next.js, Python și pytest, PostgreSQL, migrări sigure, implementare CI/CD, Docker, teste de la un capăt la altul cu Playwright și servere MCP."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3547,7 +3547,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-18",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-backend-web",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3567,9 +3567,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-backend-web-1.0.1.zip",
-    "sha256": "f54885254a179e00b6883eb283ff4277607de1487f9ac6f3d40ed13a5d36031c",
-    "size": 56440
+    "url": "dist/javis.ecc-backend-web-1.0.2.zip",
+    "sha256": "65767737e70e0bd3a4cf75769e13ffb5c6aaaa829db7201163df598eff2187d0",
+    "size": 56397
    }
   },
   {
@@ -3585,7 +3585,7 @@
     "en": "4 ECC agents: a marketing strategist who runs a campaign from positioning to copy, an SEO specialist, a chief of staff who triages multi-channel messages and drafts replies, and an evaluator who scores output on 5 axes.",
     "ro": "4 agenți ECC: un strateg de marketing care coordonează campania de la poziționare până la redactarea textelor, un specialist SEO, un șef de cabinet care sortează mesajele de pe mai multe canale și redactează răspunsuri și un evaluator care notează rezultatele pe 5 criterii."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3598,7 +3598,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-business-agents",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3611,9 +3611,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-business-agents-1.1.1.zip",
-    "sha256": "9c8af3ff6ed73a540e76a4093e7fbb2db605212fa6504ea2e42d4bad3e3013e7",
-    "size": 17678
+    "url": "dist/javis.ecc-business-agents-1.1.2.zip",
+    "sha256": "e10978023c35d09c66b06d8e8d431c988254c4fea7d459f40bfd9b3d207e9255",
+    "size": 17657
    },
    "replaces": [
     "javis.ecc-tro-ly-kinh-doanh"
