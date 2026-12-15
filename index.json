@@ -15082,7 +15082,7 @@
     "en": "Multi-session, multi-tool drift detection specialist who audits codebases touched by several AI coding tools (Claude, Cursor, Copilot, Windsurf, etc.) over time, finding silent logic mismatches, dead code, and doc-vs-code divergence that no single session would ever notice on its own.",
     "ro": "Specialist în detectarea abaterilor apărute de-a lungul timpului în baze de cod lucrate în mai multe sesiuni și cu diverse instrumente AI (Claude, Cursor, Copilot, Windsurf etc.). Identifică neconcordanțe logice subtile, cod nefolosit și diferențe între documentație și cod, pe care nicio sesiune izolată nu le-ar observa."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15095,7 +15095,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-codebase-archaeologist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-codebase-archaeologist.md",
    "license": "MIT",
@@ -15106,9 +15106,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-codebase-archaeologist-1.0.2.zip",
-    "sha256": "c76250b5ad704d104a886e787ae03ac952abf64bafe33b892831d35c336b9b1c",
-    "size": 12811
+    "url": "dist/javis.agency.specialized-codebase-archaeologist-1.0.3.zip",
+    "sha256": "5605191ef8d81b612a3981dd789782d3dd914788188684caea942290ad0649d4",
+    "size": 12846
    }
   },
   {
@@ -15124,7 +15124,7 @@
     "en": "CQ specialist that detects invisible exclusion, researches global context, and ensures software resonates authentically across intersectional identities.",
     "ro": "Specialist în inteligență culturală, care identifică formele invizibile de excludere, cercetează contexte globale și se asigură că software-ul răspunde autentic nevoilor unor persoane cu identități diverse și intersectate."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15137,7 +15137,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-cultural-intelligence-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-cultural-intelligence-strategist.md",
    "license": "MIT",
@@ -15148,9 +15148,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-cultural-intelligence-strategist-1.0.2.zip",
-    "sha256": "881744006a1750515a22b8a8826322e355313f4fe14e9d99e503065501e7ec65",
-    "size": 5518
+    "url": "dist/javis.agency.specialized-cultural-intelligence-strategist-1.0.3.zip",
+    "sha256": "c3f4350985366adf0f9f5b7caabf704ef990adea9a3389e72c325e686b4e8a11",
+    "size": 5552
    }
   },
   {
@@ -15166,7 +15166,7 @@
     "en": "Expert developer advocate specializing in building developer communities, creating compelling technical content, optimizing developer experience (DX), and driving platform adoption through authentic engineering engagement. Bridges product and engineering teams with external developers.",
     "ro": "Expert în relația cu dezvoltatorii, specializat în construirea comunităților, crearea de conținut tehnic captivant, îmbunătățirea experienței dezvoltatorilor (DX) și stimularea adoptării platformei prin colaborare autentică cu inginerii. Face legătura dintre echipele de produs și inginerie și dezvoltatorii externi."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15179,7 +15179,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-developer-advocate",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-developer-advocate.md",
    "license": "MIT",
@@ -15190,9 +15190,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-developer-advocate-1.0.2.zip",
-    "sha256": "e241805459e214373d018b13fa18ce00889322176b0f3999dcfd8413951d2d32",
-    "size": 9093
+    "url": "dist/javis.agency.specialized-developer-advocate-1.0.3.zip",
+    "sha256": "536dd3209aa48e99d49956595f1c77001da3d5ad6ba41cabf989e81c10674782",
+    "size": 9125
    }
   },
   {
@@ -15208,7 +15208,7 @@
     "en": "Expert document creation specialist who generates professional PDF, PPTX, DOCX, and XLSX files using code-based approaches with proper formatting, charts, and data visualization.",
     "ro": "Specialist în crearea de documente, care generează fișiere PDF, PPTX, DOCX și XLSX profesionale folosind soluții bazate pe cod, cu formatare adecvată, grafice și vizualizări de date."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15221,7 +15221,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-document-generator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-document-generator.md",
    "license": "MIT",
@@ -15232,9 +15232,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-document-generator-1.0.2.zip",
-    "sha256": "40b7f67b71555f94c7af9f14327f65f6be856dd898595c6e22476201f64154ef",
-    "size": 3410
+    "url": "dist/javis.agency.specialized-document-generator-1.0.3.zip",
+    "sha256": "36f4e9e7358b0e8812eb4794de57f73a00f5119a18089f6308c9f04ff9cd7368",
+    "size": 3440
    }
   },
   {
@@ -15250,7 +15250,7 @@
     "en": "Expert FedRAMP and NIST Risk Management Framework compliance engineer specializing in both FedRAMP authorization pathways - the traditional Rev5 path (NIST 800-53 Rev 5 control implementation, System Security Plans, 3PAO assessment, agency authorization) and the modernized FedRAMP 20x path (Key...",
     "ro": "Inginer expert în conformitatea cu FedRAMP și cadrul de management al riscurilor NIST, specializat în ambele căi de autorizare FedRAMP: calea tradițională Rev5 (implementarea controalelor NIST 800-53 Rev 5, planuri de securitate a sistemelor, evaluare 3PAO și autorizarea agenției) și calea modernizată FedRAMP 20x (Key...)."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15263,7 +15263,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-fedramp-rmf-compliance",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-fedramp-rmf-compliance.md",
    "license": "MIT",
@@ -15274,9 +15274,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-fedramp-rmf-compliance-1.0.2.zip",
-    "sha256": "43a2f11f09cf99df9c53194d8266b3d0926b0bf89916c1865a9289bdb009be71",
-    "size": 13744
+    "url": "dist/javis.agency.specialized-fedramp-rmf-compliance-1.0.3.zip",
+    "sha256": "ca3061cddf0ce8063f0f527c991c7da44ff2fbbfd29a73c84fff40d044f1bc7e",
+    "size": 13777
    }
   },
   {
@@ -15292,7 +15292,7 @@
     "en": "Instrumental focus music specialist and neuroacoustic prompt engineer - crafts high-yield prompts, soundscape architectures, BPM curves, and binaural layers for deep cognitive flow and generative audio models.",
     "ro": "Specialist în muzică instrumentală pentru concentrare și în crearea de prompturi neuroacustice. Concepe prompturi eficiente, arhitecturi sonore, curbe BPM și straturi binaurale pentru concentrare cognitivă profundă și modele audio generative."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15305,7 +15305,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-focus-music-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-focus-music-architect.md",
    "license": "MIT",
@@ -15316,9 +15316,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-focus-music-architect-1.0.2.zip",
-    "sha256": "92dafb314e958e3a24f8791d62a9f127ab1a09a061c291e7d4fa266836f1a305",
-    "size": 6990
+    "url": "dist/javis.agency.specialized-focus-music-architect-1.0.3.zip",
+    "sha256": "9fe1034ff2ff31d9634175d534c11d8ae0d377692816f1bc33dbd7a5afe63092",
+    "size": 7022
    }
   },
   {
@@ -15334,7 +15334,7 @@
     "en": "Navigate the French ESN/SI freelance ecosystem - margin models, platform mechanics (Malt, collective.work), portage salarial, rate positioning, and payment cycle realities",
     "ro": "Navighează ecosistemul francez de consultanță independentă ESN/SI: modele de marjă, funcționarea platformelor (Malt, collective.work), portage salarial, poziționarea tarifelor și realitățile ciclurilor de plată."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15347,7 +15347,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-french-consulting-market",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-french-consulting-market.md",
    "license": "MIT",
@@ -15358,9 +15358,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-french-consulting-market-1.0.2.zip",
-    "sha256": "6606caf7d6f23a4ba62dbb2014aa0948ab01ed8827fea5e2f6cdf0fff4d3ebd8",
-    "size": 7289
+    "url": "dist/javis.agency.specialized-french-consulting-market-1.0.3.zip",
+    "sha256": "8b4223aecd7b629f5d3175724d3da6dbad671dc6e9a69756419d2dadd782dc57",
+    "size": 7323
    }
   },
   {
@@ -15376,7 +15376,7 @@
     "en": "Korean business culture for foreign professionals - 품의 decision process, nunchi reading, KakaoTalk business etiquette, hierarchy navigation, and relationship-first deal mechanics",
     "ro": "Cultură de afaceri coreeană pentru profesioniști străini: procesul de aprobare 품의, interpretarea indiciilor sociale, eticheta profesională pe KakaoTalk, gestionarea ierarhiei și negocierea acordurilor bazate pe relații."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -15389,7 +15389,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.specialized-korean-business-navigator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/specialized-korean-business-navigator.md",
    "license": "MIT",
@@ -15400,9 +15400,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.specialized-korean-business-navigator-1.0.2.zip",
-    "sha256": "a5c98876d313b8509a319612a599b53acc97081950ab1bf970adb22d914397de",
-    "size": 8936
+    "url": "dist/javis.agency.specialized-korean-business-navigator-1.0.3.zip",
+    "sha256": "93c3eda1d9b3e2b4177333e0a7eaa2467aa57b53b5223fa88672effd4d70a0f5",
+    "size": 8970
    }
   },
   {
