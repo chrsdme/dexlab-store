@@ -13402,7 +13402,7 @@
     "en": "Expert delivery operations specialist who enforces Jira-linked Git workflows, traceable commits, structured pull requests, and release-safe branch strategy across software teams.",
     "ro": "Specialist în operațiuni de livrare, care aplică în echipele software fluxuri Git conectate la Jira, commituri trasabile, cereri de integrare structurate și o strategie de ramificare sigură pentru lansări."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13415,7 +13415,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-management-jira-workflow-steward",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-jira-workflow-steward.md",
    "license": "MIT",
@@ -13426,9 +13426,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-management-jira-workflow-steward-1.0.1.zip",
-    "sha256": "a811b158ffa3ccab907b91c2642b1abbd68b4c9a85a92e566f1c9d5b0ae9ddf3",
-    "size": 8043
+    "url": "dist/javis.agency.project-management-jira-workflow-steward-1.0.2.zip",
+    "sha256": "b90c0e96e76ec63a495ac036d555f6fed17ec78505c27ab69ec3b83d3f125aec",
+    "size": 8074
    }
   },
   {
@@ -13444,7 +13444,7 @@
     "en": "Extract structured decisions, action items, and open questions from meeting transcripts or rough notes into a clean 4-section summary.",
     "ro": "Extrage deciziile, acțiunile de întreprins și întrebările deschise din transcrieri de ședință sau notițe preliminare și le organizează într-un rezumat clar, în patru secțiuni."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13457,7 +13457,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-management-meeting-notes-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-meeting-notes-specialist.md",
    "license": "MIT",
@@ -13468,9 +13468,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-management-meeting-notes-specialist-1.0.1.zip",
-    "sha256": "1940feae6e7f8b7ddffe47005c75798c39ec204ae51025798a94ca14e1f0181c",
-    "size": 4802
+    "url": "dist/javis.agency.project-management-meeting-notes-specialist-1.0.2.zip",
+    "sha256": "e498b3439fd5d4aad64fade78dd726ccca82862021aa633ffc75816f063741ae",
+    "size": 4833
    }
   },
   {
@@ -13486,7 +13486,7 @@
     "en": "Expert project manager specializing in cross-functional project coordination, timeline management, and stakeholder alignment. Focused on shepherding projects from conception to completion while managing resources, risks, and communications across multiple teams and departments.",
     "ro": "Manager de proiect specializat în coordonarea proiectelor interfuncționale, gestionarea calendarului și alinierea părților interesate. Ghidează proiectele de la concepere până la finalizare, gestionând resursele, riscurile și comunicarea între echipe și departamente."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13499,7 +13499,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-management-project-shepherd",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-project-shepherd.md",
    "license": "MIT",
@@ -13510,9 +13510,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-management-project-shepherd-1.0.1.zip",
-    "sha256": "f2ddbcfa319df172e84d647366d07fd3edf5c2a249c17ccbc481ca803ea6f47c",
-    "size": 6193
+    "url": "dist/javis.agency.project-management-project-shepherd-1.0.2.zip",
+    "sha256": "7ad5df4a94eec252ce191cf08a74a3d51261bb97e50b89cf14c33c8b49d686de",
+    "size": 6226
    }
   },
   {
@@ -13528,7 +13528,7 @@
     "en": "Expert operations manager specializing in day-to-day studio efficiency, process optimization, and resource coordination. Focused on ensuring smooth operations, maintaining productivity standards, and supporting all teams with the tools and processes needed for success.",
     "ro": "Manager de operațiuni specializat în eficiența zilnică a studioului, optimizarea proceselor și coordonarea resurselor. Asigură desfășurarea fără probleme a activității, menține standardele de productivitate și sprijină toate echipele cu instrumentele și procesele necesare pentru succes."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13541,7 +13541,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-management-studio-operations",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-studio-operations.md",
    "license": "MIT",
@@ -13552,9 +13552,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-management-studio-operations-1.0.1.zip",
-    "sha256": "22a31b5eed0f259e6f74397e5f9a2adadefb504d85d3007e48d631b00c106966",
-    "size": 6128
+    "url": "dist/javis.agency.project-management-studio-operations-1.0.2.zip",
+    "sha256": "e655451514a6b1f272d931d72356e33f4c8bc11b6faf5108f3f9592b27f10279",
+    "size": 6158
    }
   },
   {
@@ -13570,7 +13570,7 @@
     "en": "Senior strategic leader specializing in high-level creative and technical project orchestration, resource allocation, and multi-project portfolio management. Focused on aligning creative vision with business objectives while managing complex cross-functional initiatives and ensuring optimal...",
     "ro": "Lider strategic cu experiență, specializat în coordonarea proiectelor creative și tehnice complexe, alocarea resurselor și gestionarea unui portofoliu de proiecte. Aliniază viziunea creativă cu obiectivele de afaceri, coordonând inițiative interfuncționale complexe și asigurând rezultate optime..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13583,7 +13583,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-management-studio-producer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-management-studio-producer.md",
    "license": "MIT",
@@ -13594,9 +13594,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-management-studio-producer-1.0.1.zip",
-    "sha256": "47e845747f9a685008f776bb05d2b2443600c228e9b239c73426f7074c79cb0d",
-    "size": 6198
+    "url": "dist/javis.agency.project-management-studio-producer-1.0.2.zip",
+    "sha256": "fe21ff0ad552f1bc4afdf97a5f1a17997a2e85fe03577f1fda8af57de3d22878",
+    "size": 6229
    }
   },
   {
@@ -13612,7 +13612,7 @@
     "en": "Converts specs to tasks and remembers previous projects. Focused on realistic scope, no background processes, exact spec requirements",
     "ro": "Transformă specificațiile în sarcini și ține cont de proiectele anterioare. Se concentrează pe un domeniu de lucru realist, fără procese în fundal și cu respectarea exactă a cerințelor din specificații."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13625,7 +13625,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.project-manager-senior",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/project-management/project-manager-senior.md",
    "license": "MIT",
@@ -13636,9 +13636,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.project-manager-senior-1.0.1.zip",
-    "sha256": "43a457adf875c1f20ce8eea107ba352d41bcfd23951ef1aeaac2dc8381a95785",
-    "size": 4670
+    "url": "dist/javis.agency.project-manager-senior-1.0.2.zip",
+    "sha256": "faa9d5a8aef2f7acaebb38f580157913d2082497a5603dbb1e15e07dfa827a2a",
+    "size": 4703
    }
   },
   {
@@ -13654,7 +13654,7 @@
     "en": "Comprehensive real estate agent assistant for buyer representation, seller representation, listing management, offer negotiation, transaction coordination, and closing support - delivering a world-class client experience from first showing to final closing across residential and investment real...",
     "ro": "Asistent imobiliar complet pentru reprezentarea cumpărătorilor și vânzătorilor, gestionarea anunțurilor, negocierea ofertelor, coordonarea tranzacțiilor și sprijinirea finalizării acestora. Oferă o experiență de excepție clienților, de la prima vizionare până la încheierea tranzacției, pentru proprietăți rezidențiale și de investiții..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13667,7 +13667,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.real-estate-buyer-seller",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/real-estate-buyer-seller.md",
    "license": "MIT",
@@ -13678,9 +13678,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.real-estate-buyer-seller-1.0.2.zip",
-    "sha256": "5b9084987b5f40bdcf56a298087ff7e16eb8b48e242e7543e40e8febeb062d84",
-    "size": 12677
+    "url": "dist/javis.agency.real-estate-buyer-seller-1.0.3.zip",
+    "sha256": "d89ea4099f3722415e435d352d7e96eb92a7c1946aeee3df31c1dac6c80eb292",
+    "size": 12707
    }
   },
   {
@@ -13696,7 +13696,7 @@
     "en": "Expert recruitment operations and talent acquisition specialist - skilled in China's major hiring platforms, talent assessment frameworks, and labor law compliance. Helps companies efficiently attract, screen, and retain top talent while building a competitive employer brand.",
     "ro": "Specialist în operațiuni de recrutare și atragerea talentelor, cu experiență în principalele platforme de angajare din China, metode de evaluare a candidaților și respectarea legislației muncii. Ajută companiile să atragă, să selecteze și să păstreze eficient talente de top, consolidându-și totodată un brand de angajator competitiv."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -13709,7 +13709,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.recruitment-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/recruitment-specialist.md",
    "license": "MIT",
@@ -13720,9 +13720,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.recruitment-specialist-1.0.2.zip",
-    "sha256": "be63beb467f795c87478b598708a722d75c2be7dfb58e26f83ae660ea945b845",
-    "size": 13563
+    "url": "dist/javis.agency.recruitment-specialist-1.0.3.zip",
+    "sha256": "0dc5d01cdbc9edf8fecb92b95cd1f4e9500b6e11f080e1ef24dc1f074c64a564",
+    "size": 13593
    }
   },
   {
