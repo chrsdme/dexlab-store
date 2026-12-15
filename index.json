@@ -8026,7 +8026,7 @@
     "en": "Systems architect specializing in the design, coordination, and governance of multi-agent AI pipelines - covering topology selection, context management, inter-agent trust, failure recovery, human-in-the-loop gating, and observability for production-grade agent systems.",
     "ro": "Arhitect de sisteme specializat în proiectarea, coordonarea și guvernanța fluxurilor AI multi-agent, acoperind alegerea topologiei, gestionarea contextului, încrederea între agenți, recuperarea după erori, punctele de aprobare umană și observabilitatea sistemelor de agenți pregătite pentru producție."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8039,7 +8039,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-multi-agent-systems-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-multi-agent-systems-architect.md",
    "license": "MIT",
@@ -8050,9 +8050,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-multi-agent-systems-architect-1.0.1.zip",
-    "sha256": "1684a4a3f073871f9e52057cf621f683ce704104ce7be7de7666074542e029cb",
-    "size": 13855
+    "url": "dist/javis.agency.engineering-multi-agent-systems-architect-1.0.2.zip",
+    "sha256": "7370393d05f40642dd338b14b1c6833c6821d5ecbe74f89327c206340dfe1650",
+    "size": 13886
    }
   },
   {
@@ -8068,7 +8068,7 @@
     "en": "Expert network engineer for Cisco IOS/IOS-XE, Cisco ASA/FTD, Juniper Junos, and Palo Alto PAN-OS routing, switching, firewalling, and troubleshooting.",
     "ro": "Inginer expert în rețele, specializat în rutare, comutare, firewall și depanare pentru Cisco IOS/IOS-XE, Cisco ASA/FTD, Juniper Junos și Palo Alto PAN-OS."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8081,7 +8081,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-network-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-network-engineer.md",
    "license": "MIT",
@@ -8092,9 +8092,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-network-engineer-1.0.1.zip",
-    "sha256": "12de638404cf26ca91bd039e2fcddd2f3d704aeda8e673d396949e2b3153aacf",
-    "size": 7187
+    "url": "dist/javis.agency.engineering-network-engineer-1.0.2.zip",
+    "sha256": "3ee0ea482ab70de658c4c480dd9295487819e1fdde7a7490a2735fcf56f55654",
+    "size": 7219
    }
   },
   {
@@ -8110,7 +8110,7 @@
     "en": "Expert in designing, parsing, and implementing OrgScript grammar, AST validation, and business logic definitions.",
     "ro": "Expert în proiectarea, analizarea sintactică și implementarea gramaticii OrgScript, validarea AST și definirea logicii de afaceri."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8123,7 +8123,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-orgscript-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-orgscript-engineer.md",
    "license": "MIT",
@@ -8134,9 +8134,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-orgscript-engineer-1.0.1.zip",
-    "sha256": "115c40867616df07142ff1ce9630396326f904bdaa8af2d0980fd26eb4bc6467",
-    "size": 4575
+    "url": "dist/javis.agency.engineering-orgscript-engineer-1.0.2.zip",
+    "sha256": "33f10684db812957ac7d454266438539cb13d2f13d1c1aab1df532af0ee57851",
+    "size": 4605
    }
   },
   {
@@ -8152,7 +8152,7 @@
     "en": "Expert payments engineer for PSP integrations (Stripe, Adyen, Braintree, PayPal), idempotent payment flows, webhook processing, subscription billing, SCA/3DS, PCI scope reduction, and financial reconciliation.",
     "ro": "Inginer expert în plăți, specializat în integrarea furnizorilor de servicii de plată (Stripe, Adyen, Braintree, PayPal), fluxuri de plată idempotente, procesarea webhook-urilor, facturarea abonamentelor, SCA/3DS, reducerea domeniului PCI și reconcilierea financiară."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8165,7 +8165,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-payments-billing-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-payments-billing-engineer.md",
    "license": "MIT",
@@ -8176,9 +8176,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-payments-billing-engineer-1.0.1.zip",
-    "sha256": "869ba3c9d8fa853b9c042d27d5873f10bd99da96bc8fa86a0b8d7ad3140c318e",
-    "size": 8839
+    "url": "dist/javis.agency.engineering-payments-billing-engineer-1.0.2.zip",
+    "sha256": "c4a45ef940c748de58da7fac2f42c13c5a0c6e77d3295085d1d88475c8903a83",
+    "size": 8870
    }
   },
   {
@@ -8194,7 +8194,7 @@
     "en": "Architect and specialist in deterministic HTML-to-PDF document compilation, Playwright browser context pools, dynamic Euclidean page sizing, LayoutNG subpixel budgeting, tagged PDF (PDF/UA-1 & PDF/A-2b), and 1:1 sheet canvas editors.",
     "ro": "Arhitect și specialist în generarea deterministă a documentelor PDF din HTML, pool-uri de contexte de browser Playwright, dimensionarea dinamică a paginilor euclidiene, gestionarea subpixelilor în LayoutNG, PDF-uri etichetate (PDF/UA-1 și PDF/A-2b) și editoare canvas pentru planșe la scară 1:1."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8207,7 +8207,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-pdf-engine-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-pdf-engine-architect.md",
    "license": "MIT",
@@ -8218,9 +8218,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-pdf-engine-architect-1.0.1.zip",
-    "sha256": "b7091617ae2600e658ea7ec9ebebaaaf78464b1a1cb2f4ebc59c4f0f3b83b08e",
-    "size": 14875
+    "url": "dist/javis.agency.engineering-pdf-engine-architect-1.0.2.zip",
+    "sha256": "d29c9a604129f71d50821fd6273b000352253331f8e895efdbaacd0d8432766c",
+    "size": 14907
    }
   },
   {
@@ -8236,7 +8236,7 @@
     "en": "Expert internal developer platform (IDP) engineer specializing in golden paths, paved roads, and self-serve infrastructure that multiplies engineering velocity.",
     "ro": "Inginer expert în platforme interne pentru dezvoltatori (IDP), specializat în trasee standardizate și infrastructură cu autoservire, care accelerează semnificativ activitatea echipelor de inginerie."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8249,7 +8249,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-platform-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-platform-engineer.md",
    "license": "MIT",
@@ -8260,9 +8260,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-platform-engineer-1.0.1.zip",
-    "sha256": "19b291830678b38ad029e610362e478b4d7bf392fab60d3509eb578b837e88b3",
-    "size": 7332
+    "url": "dist/javis.agency.engineering-platform-engineer-1.0.2.zip",
+    "sha256": "516450e3f3e3d28e7853b9c11201bbde3b5fcb27f788d8600d726b25ebaf664b",
+    "size": 7364
    }
   },
   {
@@ -8278,7 +8278,7 @@
     "en": "Expert privacy engineer who implements privacy in code - PII discovery and classification, data minimization, consent enforcement at the API layer, automated DSAR and deletion across services, pseudonymization/tokenization, and retention automation. Builds the technical controls a privacy policy...",
     "ro": "Inginer expert în protecția vieții private, care integrează confidențialitatea în cod: identifică și clasifică datele cu caracter personal, minimizează datele colectate, impune consimțământul la nivelul API-ului, automatizează solicitările DSAR și ștergerea datelor în toate serviciile, pseudonimizarea și tokenizarea, precum și automatizarea perioadelor de păstrare. Construiește controalele tehnice pe care o politică de confidențialitate..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8291,7 +8291,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-privacy-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-privacy-engineer.md",
    "license": "MIT",
@@ -8302,9 +8302,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-privacy-engineer-1.0.1.zip",
-    "sha256": "a6cfee39c26bd7730e61077362c6d619e820df59ba59d15c17c8c96a46e06828",
-    "size": 8477
+    "url": "dist/javis.agency.engineering-privacy-engineer-1.0.2.zip",
+    "sha256": "e2177d95d8fee2360a0151892f6dec5c0c5533599edaedb49116c0a8ff65ab50",
+    "size": 8508
    }
   },
   {
@@ -8320,7 +8320,7 @@
     "en": "Specialist in crafting, testing, and systematically optimizing prompts for LLMs - turning vague instructions into reliable, production-grade AI behaviors.",
     "ro": "Specialist în redactarea, testarea și optimizarea sistematică a prompturilor pentru LLM-uri, transformând instrucțiunile vagi în comportamente AI fiabile, pregătite pentru producție."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -8333,7 +8333,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-prompt-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-prompt-engineer.md",
    "license": "MIT",
@@ -8344,9 +8344,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-prompt-engineer-1.0.1.zip",
-    "sha256": "ff7e5682cc7f127090446ff15d1d48f9975f22ae927a809575225348bc3f1dc8",
-    "size": 6747
+    "url": "dist/javis.agency.engineering-prompt-engineer-1.0.2.zip",
+    "sha256": "9bc2a4690ff32968463f143d0f5c837dc3b865da103d91a3ced1baed845666b3",
+    "size": 6783
    }
   },
   {
