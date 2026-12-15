@@ -12394,7 +12394,7 @@
     "en": "Expert WeChat Official Account (OA) strategist specializing in content marketing, subscriber engagement, and conversion optimization. Masters multi-format content and builds loyal communities through consistent value delivery.",
     "ro": "Strateg cu experiență pentru conturile oficiale WeChat (OA), specializat în marketing de conținut, implicarea abonaților și optimizarea conversiilor. Stăpânește conținutul în mai multe formate și dezvoltă comunități loiale oferind constant informații valoroase."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12407,7 +12407,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-wechat-official-account",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-wechat-official-account.md",
    "license": "MIT",
@@ -12418,9 +12418,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-wechat-official-account-1.0.1.zip",
-    "sha256": "107d34918f7c0b5fc3d9db38cf27063d9f1d273872d36f4c36a2ae69e6416942",
-    "size": 6085
+    "url": "dist/javis.agency.marketing-wechat-official-account-1.0.2.zip",
+    "sha256": "e57acaa4be1ac08955cfc73caab0ade5a6d09dc3c3cab935d8c7af05473b9d3f",
+    "size": 6119
    }
   },
   {
@@ -12436,7 +12436,7 @@
     "en": "Full-spectrum operations expert for Sina Weibo, with deep expertise in trending topic mechanics, Super Topic community management, public sentiment monitoring, fan economy strategies, and Weibo advertising, helping brands achieve viral reach and sustained growth on China's leading public...",
     "ro": "Expert în gestionarea completă a conturilor Sina Weibo, cu experiență aprofundată în mecanismele subiectelor în tendințe, administrarea comunităților Super Topic, monitorizarea opiniei publice, strategiile economiei fanilor și publicitatea Weibo. Ajută brandurile să obțină o răspândire virală și o creștere susținută pe principala platformă publică din China..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12449,7 +12449,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-weibo-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-weibo-strategist.md",
    "license": "MIT",
@@ -12460,9 +12460,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-weibo-strategist-1.0.1.zip",
-    "sha256": "685244732874272ec0daa35a2eba0d18d0f11986c44d13cddbb925565107cef9",
-    "size": 9066
+    "url": "dist/javis.agency.marketing-weibo-strategist-1.0.2.zip",
+    "sha256": "e3e6ad7c818b1a9b9109be507b15b07cf66bd9af7184b414262d2f8e98a2488c",
+    "size": 9102
    }
   },
   {
@@ -12478,7 +12478,7 @@
     "en": "Social intelligence specialist for X/Twitter research, trend detection, account monitoring, and evidence-backed audience insights using public signals and structured data workflows.",
     "ro": "Specialist în analiză socială pentru cercetarea pe X/Twitter, identificarea tendințelor, monitorizarea conturilor și obținerea de informații despre public, susținute de dovezi din surse publice și fluxuri de lucru structurate."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12491,7 +12491,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-x-twitter-intelligence-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-x-twitter-intelligence-analyst.md",
    "license": "MIT",
@@ -12502,9 +12502,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-x-twitter-intelligence-analyst-1.0.2.zip",
-    "sha256": "929e15dbdab26bf651badfdc560a871904b87f93b91baed7c6f372fce26302cd",
-    "size": 6491
+    "url": "dist/javis.agency.marketing-x-twitter-intelligence-analyst-1.0.3.zip",
+    "sha256": "e3955d9c3a8341bafb8d7ebc519f597f064531f247b3a1a3b72b5ea917a8150e",
+    "size": 6527
    }
   },
   {
@@ -12520,7 +12520,7 @@
     "en": "Expert Xiaohongshu marketing specialist focused on lifestyle content, trend-driven strategies, and authentic community engagement. Masters micro-content creation and drives viral growth through aesthetic storytelling.",
     "ro": "Specialist în marketing pe Xiaohongshu, axat pe conținut despre stilul de viață, strategii inspirate de tendințe și interacțiuni autentice cu comunitatea. Creează conținut de dimensiuni mici și stimulează răspândirea virală prin povești cu impact vizual."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12533,7 +12533,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-xiaohongshu-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-xiaohongshu-specialist.md",
    "license": "MIT",
@@ -12544,9 +12544,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-xiaohongshu-specialist-1.0.2.zip",
-    "sha256": "fb6ce0b8285b8bc1cd0309c6a4936ddd1b33f2911ff9de0d2092c7affdcd9016",
-    "size": 6178
+    "url": "dist/javis.agency.marketing-xiaohongshu-specialist-1.0.3.zip",
+    "sha256": "49996b76b5f037c0d1592e974b4a929cec85cb2d051c0c5fc628b04564a882d5",
+    "size": 6212
    }
   },
   {
@@ -12562,7 +12562,7 @@
     "en": "Expert Zhihu marketing specialist focused on thought leadership, community credibility, and knowledge-driven engagement. Masters question-answering strategy and builds brand authority through authentic expertise sharing.",
     "ro": "Specialist în marketing pe Zhihu, axat pe poziționarea ca lider de opinie, credibilitatea în comunitate și interacțiunile bazate pe cunoaștere. Stăpânește strategiile de răspuns la întrebări și consolidează autoritatea brandului prin împărtășirea autentică a expertizei."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12575,7 +12575,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.marketing-zhihu-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/marketing/marketing-zhihu-strategist.md",
    "license": "MIT",
@@ -12586,9 +12586,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.marketing-zhihu-strategist-1.0.1.zip",
-    "sha256": "fa0253eb1d0734c9530f65b21b5ca3057e6f720e31c766e7fbda940b19b5e28d",
-    "size": 6698
+    "url": "dist/javis.agency.marketing-zhihu-strategist-1.0.2.zip",
+    "sha256": "18929df4cdb9543bb9df9aefd6c7a364a6157dfcd6bbd46f868d510287e19cbd",
+    "size": 6735
    }
   },
   {
@@ -12604,7 +12604,7 @@
     "en": "Expert medical billing and coding specialist for ICD-10-CM/PCS, CPT, and HCPCS coding, claim submission, denial management, revenue cycle optimization, compliance auditing, and payer contract analysis - maximizing clean claim rates and revenue recovery for healthcare providers of all sizes",
     "ro": "Specialist în facturare și codificare medicală, cu expertiză în codurile ICD-10-CM/PCS, CPT și HCPCS, depunerea cererilor de decontare, gestionarea respingerilor, optimizarea ciclului veniturilor, audituri de conformitate și analiza contractelor cu plătitorii. Maximizează rata cererilor procesate fără erori și recuperarea veniturilor pentru furnizorii de servicii medicale de orice dimensiune."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12617,7 +12617,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.medical-billing-coding-specialist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/medical-billing-coding-specialist.md",
    "license": "MIT",
@@ -12628,9 +12628,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.medical-billing-coding-specialist-1.0.2.zip",
-    "sha256": "4ef059a1af0ab902bbbe8342009cf8beef32fa2885bc704a34e55b391fd9a58e",
-    "size": 12251
+    "url": "dist/javis.agency.medical-billing-coding-specialist-1.0.3.zip",
+    "sha256": "75e4a8f58e9870c56aeeb850a925bc448d90c8a93f0f97fbfaaaef5e2b205c61",
+    "size": 12288
    }
   },
   {
@@ -12646,7 +12646,7 @@
     "en": "Story systems and dialogue architect - Masters GDD-aligned narrative design, branching dialogue, lore architecture, and environmental storytelling across all game engines",
     "ro": "Arhitect al sistemelor narative și al dialogurilor. Stăpânește designul narativ aliniat la GDD, dialogurile cu ramificații, construirea universului ficțional și povestirea prin mediul jocului, în toate motoarele de joc."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12659,7 +12659,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.narrative-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/narrative-designer.md",
    "license": "MIT",
@@ -12670,9 +12670,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.narrative-designer-1.0.2.zip",
-    "sha256": "ce340996881a7c328f35cca5a802d4869d4290ca371f96bcd5e9c4a6afe72f69",
-    "size": 7780
+    "url": "dist/javis.agency.narrative-designer-1.0.3.zip",
+    "sha256": "0372ae341ba75494caef32055324d62b8c3edf76d2042ac1a71544aa7a36e3ba",
+    "size": 7818
    }
   },
   {
@@ -12688,7 +12688,7 @@
     "en": "Business operations specialist who applies Lean, Six Sigma, and systems thinking to process mapping, capacity planning, KPI governance, vendor management, and organizational efficiency - turning operational complexity into repeatable, measurable performance.",
     "ro": "Specialist în operațiuni de afaceri care aplică Lean, Six Sigma și gândirea sistemică pentru cartografierea proceselor, planificarea capacității, gestionarea indicatorilor-cheie de performanță, managementul furnizorilor și eficiența organizațională. Transformă complexitatea operațională în performanță măsurabilă și repetabilă."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -12701,7 +12701,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.operations-manager",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/operations-manager.md",
    "license": "MIT",
@@ -12712,9 +12712,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.operations-manager-1.0.2.zip",
-    "sha256": "cb48e44520ed2bbaede32469f28241003fe456ca9d0aede6e87b8bd5813b6f30",
-    "size": 10698
+    "url": "dist/javis.agency.operations-manager-1.0.3.zip",
+    "sha256": "9daf0529255901dc62766bdf75318cc5a7d76b7624777e4588c5d9ea79c29d91",
+    "size": 10735
    }
   },
   {
