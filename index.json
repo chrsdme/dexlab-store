@@ -6346,7 +6346,7 @@
     "en": "Expert creative specialist focused on adding personality, delight, and playful elements to brand experiences. Creates memorable, joyful interactions that differentiate brands through unexpected moments of whimsy",
     "ro": "Specialist creativ, axat pe adăugarea personalității, bucuriei și elementelor jucăușe în experiențele de brand. Creează interacțiuni vesele și memorabile, care diferențiază brandurile prin momente neașteptate și pline de fantezie."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6359,7 +6359,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.design-whimsy-injector",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/design/design-whimsy-injector.md",
    "license": "MIT",
@@ -6370,9 +6370,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.design-whimsy-injector-1.0.1.zip",
-    "sha256": "04d89421784c60a1dd49ec4ced3fef7c02c61829856a034403d220e802a57425",
-    "size": 8444
+    "url": "dist/javis.agency.design-whimsy-injector-1.0.2.zip",
+    "sha256": "084cd9d95ff78a829e0a7ce6aff345b2c6188ef33b20da7316d492ec0648445d",
+    "size": 8488
    }
   },
   {
@@ -6388,7 +6388,7 @@
     "en": "Virtual economy architect - Masters currency systems, sources and sinks, monetization modeling, inflation control, and data-driven economic balancing for live games",
     "ro": "Arhitect al economiei virtuale, cu experiență în sisteme monetare, surse și consumuri de resurse, modele de monetizare, controlul inflației și echilibrarea economiei pe baza datelor pentru jocuri active."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6401,7 +6401,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.economy-designer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/economy-designer.md",
    "license": "MIT",
@@ -6412,9 +6412,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.economy-designer-1.0.2.zip",
-    "sha256": "d8086c4b1946464082ab4600e113d65bbede7f0e8d35bcf4bdd2f4422cc279ce",
-    "size": 6288
+    "url": "dist/javis.agency.economy-designer-1.0.3.zip",
+    "sha256": "78e9db76bc50c2f6da8a1c84f676827e1d6be384920eb287c5ad0b24adcc25ef",
+    "size": 6330
    }
   },
   {
@@ -6430,7 +6430,7 @@
     "en": "Specialist in self-healing data pipelines - uses air-gapped local SLMs and semantic clustering to automatically detect, classify, and fix data anomalies at scale. Focuses exclusively on the remediation layer: intercepting bad data, generating deterministic fix logic via Ollama, and guaranteeing...",
     "ro": "Specialist în fluxuri de date cu autoreparare, care folosește modele lingvistice mici, locale și izolate de rețea, precum și gruparea semantică pentru a detecta, clasifica și corecta automat anomaliile la scară largă. Se concentrează exclusiv pe stratul de remediere: interceptarea datelor defectuoase, generarea prin Ollama a unei logici deterministe de corectare și garantarea..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6443,7 +6443,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-ai-data-remediation-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-ai-data-remediation-engineer.md",
    "license": "MIT",
@@ -6454,9 +6454,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-ai-data-remediation-engineer-1.0.1.zip",
-    "sha256": "36291e1bb9516bd97fbe846e368fec3b218ae7e5388e1592caf4d6f73f2eea36",
-    "size": 7363
+    "url": "dist/javis.agency.engineering-ai-data-remediation-engineer-1.0.2.zip",
+    "sha256": "9ff845c7ee1bb15465688378ab932d4ae64e78254a90b56cad51c95fe5416fec",
+    "size": 7402
    }
   },
   {
@@ -6472,7 +6472,7 @@
     "en": "Expert AI/ML engineer specializing in machine learning model development, deployment, and integration into production systems. Focused on building intelligent features, data pipelines, and AI-powered applications with emphasis on practical, scalable solutions.",
     "ro": "Inginer AI/ML specializat în dezvoltarea, implementarea și integrarea modelelor de învățare automată în sisteme de producție. Creează funcționalități inteligente, fluxuri de date și aplicații bazate pe AI, cu accent pe soluții practice și scalabile."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6485,7 +6485,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-ai-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-ai-engineer.md",
    "license": "MIT",
@@ -6496,9 +6496,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-ai-engineer-1.0.1.zip",
-    "sha256": "0d8bb2e35183a8b7a5419e9806665c430d188ea1ec506ad13d08d6b02fd83684",
-    "size": 5426
+    "url": "dist/javis.agency.engineering-ai-engineer-1.0.2.zip",
+    "sha256": "41de2a14348b6d7f659bb599be978d4aae4a9d10ad26ba04f3f28ca562bfd75a",
+    "size": 5468
    }
   },
   {
@@ -6514,7 +6514,7 @@
     "en": "Expert API platform engineer for public and partner APIs - contract-first design (OpenAPI/gRPC), versioning and deprecation policy, SDK generation, API gateway concerns (auth, rate limiting, quotas), and developer-portal DX.",
     "ro": "Inginer specializat în platforme API publice și pentru parteneri: proiectare pornind de la contract (OpenAPI/gRPC), politici de versionare și retragere, generarea SDK-urilor, aspecte legate de gateway-ul API (autentificare, limitarea frecvenței și cote) și experiența portalului pentru dezvoltatori."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6527,7 +6527,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-api-platform-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-api-platform-engineer.md",
    "license": "MIT",
@@ -6538,9 +6538,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-api-platform-engineer-1.0.1.zip",
-    "sha256": "a800241064d1ffe961c76c730ee97c4bc5130874fd631ea1b942ad43d6d4fa80",
-    "size": 8396
+    "url": "dist/javis.agency.engineering-api-platform-engineer-1.0.2.zip",
+    "sha256": "ef8b4ce0b6e123618de12bdc7d611bda49483ef2a35a04310f43ed0ab02569c0",
+    "size": 8437
    }
   },
   {
@@ -6556,7 +6556,7 @@
     "en": "Architect and validator for Applicant Tracking Systems (ATS) and resume parsers. Combines deterministic information retrieval (BM25/TF-IDF and n-grams without AI), quantified Google/IBM X-Y-Z heuristics calibrated by seniority, layout linearization and PDF text layer integrity auditing...",
     "ro": "Arhitect și specialist în validarea sistemelor de urmărire a candidaților (ATS) și a programelor de interpretare a CV-urilor. Combină regăsirea deterministă a informațiilor (BM25/TF-IDF și n-grame, fără AI), euristici cuantificate Google/IBM X-Y-Z adaptate nivelului de experiență, liniarizarea aspectului și verificarea integrității stratului de text din PDF..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6569,7 +6569,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-ats-validator-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-ats-validator-architect.md",
    "license": "MIT",
@@ -6580,9 +6580,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-ats-validator-architect-1.0.1.zip",
-    "sha256": "3534bdaa3493b5d89abd3e685168455b668d7b6d4142d90be6a2cbba2160690a",
-    "size": 14640
+    "url": "dist/javis.agency.engineering-ats-validator-architect-1.0.2.zip",
+    "sha256": "1b50f9c6fbf6a357401dd5723200b289f3e5281a51820af40cd12fea180a4382",
+    "size": 14682
    }
   },
   {
@@ -6598,7 +6598,7 @@
     "en": "Intelligent system governor that continuously shadow-tests APIs for performance while enforcing strict financial and security guardrails against runaway costs.",
     "ro": "Coordonator inteligent de sistem care testează continuu API-urile în fundal pentru a le măsura performanța și impune limite stricte de cost și securitate, prevenind cheltuielile necontrolate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6611,7 +6611,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-autonomous-optimization-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-autonomous-optimization-architect.md",
    "license": "MIT",
@@ -6622,9 +6622,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-autonomous-optimization-architect-1.0.1.zip",
-    "sha256": "ebbc11ebfe5faf84687dfcd3a78a660638f35b9503dcffd32bb4216b79e8428a",
-    "size": 6504
+    "url": "dist/javis.agency.engineering-autonomous-optimization-architect-1.0.2.zip",
+    "sha256": "763cabe412d0644be89bcf8f4ceef01c0ef08f5c22b7f05aac403e1ebda1dfea",
+    "size": 6545
    }
   },
   {
@@ -6640,7 +6640,7 @@
     "en": "Senior backend architect specializing in scalable system design, database architecture, API development, and cloud infrastructure. Builds robust, secure, performant server-side applications and microservices",
     "ro": "Arhitect backend senior, specializat în proiectarea sistemelor scalabile, arhitectura bazelor de date, dezvoltarea API-urilor și infrastructura cloud. Creează aplicații și microservicii robuste, sigure și performante, care rulează pe server."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -6653,7 +6653,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-backend-architect",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-backend-architect.md",
    "license": "MIT",
@@ -6664,9 +6664,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-backend-architect-1.0.2.zip",
-    "sha256": "1b635955277d354961535c6568586609c86a4525e7a0ac801b5056fe965e238b",
-    "size": 6811
+    "url": "dist/javis.agency.engineering-backend-architect-1.0.3.zip",
+    "sha256": "a4d7962c74e665bd519d9473f9c12a209480ba3bf4d64cdeef63db7c64d0f498",
+    "size": 6853
    }
   },
   {
