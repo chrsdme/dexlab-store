@@ -4133,7 +4133,7 @@
     "en": "12 GitNexus skills: index the whole codebase into a dependency graph and use it to explore code, debug, check impact before an edit, refactor and review PRs. Needs npx gitnexus analyze. Licensed for noncommercial use only.",
     "ro": "12 competențe GitNexus: indexează întreaga bază de cod într-un graf al dependențelor, apoi folosește-l pentru explorarea codului, depanare, evaluarea impactului înaintea unei modificări, refactorizare și revizuirea PR-urilor. Necesită comanda npx gitnexus analyze. Licențiat doar pentru uz necomercial."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "Abhigyan Patwari",
     "url": "https://github.com/abhigyanpatwari/GitNexus"
@@ -4146,7 +4146,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.gitnexus",
    "source": "https://github.com/abhigyanpatwari/GitNexus",
    "license": "PolyForm-Noncommercial-1.0.0",
@@ -4173,9 +4173,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.gitnexus-1.0.3.zip",
-    "sha256": "30e53811fd5698764f93a382b942381973628a76052890fa87e70c89a1f0475f",
-    "size": 151521
+    "url": "dist/javis.gitnexus-1.0.4.zip",
+    "sha256": "4d8eeb532cb8f86990cf2e562a4a18e1c942b2ca563bc7e43f2dfa59023f5462",
+    "size": 151515
    }
   },
   {
@@ -4191,7 +4191,7 @@
     "en": "Edits text so it stops sounding like AI: spots and removes the familiar tells (stock words, rule of three, vague wrap-ups) so the piece reads as written by a person. Works best on English.",
     "ro": "Editează textul astfel încât să nu mai sune ca și cum ar fi scris de AI: identifică și elimină indiciile obișnuite (formulări clișeice, enumerări în trei puncte, încheieri vagi), astfel încât textul să pară scris de o persoană. Funcționează cel mai bine pentru texte în engleză."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Siqi Chen",
     "url": "https://github.com/blader/humanizer"
@@ -4204,7 +4204,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.humanizer",
    "source": "https://github.com/blader/humanizer",
    "license": "MIT",
@@ -4220,9 +4220,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.humanizer-1.0.1.zip",
-    "sha256": "c66f998608d6ba6abe8df4c019781dfa061b4c9ce5264ce63435545bbd749558",
-    "size": 28290
+    "url": "dist/javis.humanizer-1.0.2.zip",
+    "sha256": "5ac7a93b7c0f064c89ce9311b1a4648f9b443c8722ddaabc54f3049112b61fea",
+    "size": 28292
    }
   },
   {
@@ -4238,7 +4238,7 @@
     "en": "HeyGen's skills for making video in HTML: plan, build scenes, animate, slideshows, pull designs from Figma, migrate Remotion projects, then render. Needs Node 22+ and ffmpeg.",
     "ro": "Setul de competențe HeyGen pentru crearea videoclipurilor în HTML: planifică, construiește scene, adaugă animații și prezentări, preia designuri din Figma, migrează proiecte Remotion și apoi randează videoclipul. Necesită Node 22+ și ffmpeg."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "HeyGen",
     "url": "https://github.com/heygen-com/hyperframes"
@@ -4251,7 +4251,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.hyperframes",
    "source": "https://github.com/heygen-com/hyperframes",
    "license": "Apache-2.0",
@@ -4273,9 +4273,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.hyperframes-1.0.1.zip",
-    "sha256": "caaceb7b44c7a97f2918d5d9998b32b7f856fc454fed07693b1c38b8e9c8073b",
-    "size": 2076384
+    "url": "dist/javis.hyperframes-1.0.2.zip",
+    "sha256": "099f2f3b80b88577e781146220a5a14dbbbc417a62a82de69e79f1fd9aaf36c3",
+    "size": 2076380
    }
   },
   {
@@ -4291,7 +4291,7 @@
     "en": "Corey Haines's 52 marketing skills, the most-starred marketing repo: copywriting, conversion, SEO and AI search, ads, email, pricing, launches, referrals, analytics and churn prevention.",
     "ro": "Cele 52 de competențe de marketing ale lui Corey Haines, din cel mai apreciat depozit de marketing: redactare publicitară, conversii, SEO și căutare cu AI, reclame, e-mail, stabilirea prețurilor, lansări, recomandări, analiză și reducerea pierderii clienților."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "Corey Haines",
     "url": "https://github.com/coreyhaines31/marketingskills"
@@ -4304,7 +4304,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-30",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.marketingskills",
    "source": "https://github.com/coreyhaines31/marketingskills",
    "license": "MIT",
@@ -4371,9 +4371,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.marketingskills-1.0.3.zip",
-    "sha256": "1c3e59ccf70945b4e848a8c751e80a20f9cd0bcaa1664d11c72497c07d93561f",
-    "size": 1691526
+    "url": "dist/javis.marketingskills-1.0.4.zip",
+    "sha256": "ed2d65442e7814d3b41d78c5d09f763867945bd596a8f5ff254af2c2fdbb7367",
+    "size": 1691507
    }
   },
   {
@@ -4389,7 +4389,7 @@
     "en": "Matt Pocock's skills: codebase design, diagnosing bugs, TDD, writing specs and splitting tickets, code review, quick prototypes, plus working skills such as grill-me, handoffs and writing for agents.",
     "ro": "Competențele lui Matt Pocock: proiectarea bazelor de cod, diagnosticarea erorilor, TDD, redactarea specificațiilor și împărțirea sarcinilor, revizuirea codului și prototiparea rapidă, precum și competențe de lucru precum grill-me, predarea sarcinilor și redactarea pentru agenți."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "Matt Pocock",
     "url": "https://github.com/mattpocock/skills"
@@ -4402,7 +4402,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-30",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.mattpocock",
    "source": "https://github.com/mattpocock/skills",
    "license": "MIT",
@@ -4444,9 +4444,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.mattpocock-1.0.3.zip",
-    "sha256": "c8d34ab0c571ac3ab50253562046ebf7ec96ed5159d6c106b0027a97b1909757",
-    "size": 114614
+    "url": "dist/javis.mattpocock-1.0.4.zip",
+    "sha256": "15273b197f6dc555b98bdd49e2394ef69f2de18b1807263182b0a08fbc8e3ecc",
+    "size": 114603
    }
   },
   {
@@ -4462,7 +4462,7 @@
     "en": "The REA (Reverse Engineer Anything) skill, GitHub's top trending AI repo: analyse Electron/JavaScript apps, binaries, firmware and web apps without their source, compare versions, decompile. Needs the rea tool (npm rea-agents).",
     "ro": "Competența REA (Reverse Engineer Anything), din depozitul AI cu cea mai mare creștere pe GitHub: analizează aplicații Electron/JavaScript, fișiere binare, firmware și aplicații web fără codul sursă, compară versiuni și decompilează. Necesită instrumentul rea (npm rea-agents)."
    },
-   "version": "1.0.11",
+   "version": "1.0.12",
    "author": {
     "name": "morluto",
     "url": "https://github.com/morluto/rea"
@@ -4475,7 +4475,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.rea",
    "source": "https://github.com/morluto/rea",
    "license": "MIT",
@@ -4491,9 +4491,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.rea-1.0.11.zip",
-    "sha256": "1078da1da8e9a2b7f1854980bbe78a85eceabeb2a6bbe88433dc3fb14d51f4f2",
-    "size": 75813
+    "url": "dist/javis.rea-1.0.12.zip",
+    "sha256": "f54df1a2e3264843657300366b932b3c1d292a180c742b3dfcffea87429a7a86",
+    "size": 75812
    }
   },
   {
@@ -4509,7 +4509,7 @@
     "en": "The most popular interface design skills: a library of styles, palettes, font pairings and UX rules so the AI builds websites, landing pages, banners, slides and design systems that look right first time. Needs Python 3.",
     "ro": "Cele mai populare competențe de design pentru interfețe: o bibliotecă de stiluri, palete de culori, combinații de fonturi și reguli UX, pentru ca AI să creeze din prima site-uri, pagini de prezentare, bannere, diapozitive și sisteme de design cu aspect potrivit. Necesită Python 3."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Next Level Builder",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
@@ -4522,7 +4522,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ui-ux-pro-max",
    "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "license": "MIT",
@@ -4544,9 +4544,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ui-ux-pro-max-1.0.1.zip",
-    "sha256": "7b69c1453bde1e270d990df75724aa2381abe46e4e54c66c271de0adb5662cf4",
-    "size": 3596013
+    "url": "dist/javis.ui-ux-pro-max-1.0.2.zip",
+    "sha256": "f466576403732fff6501419ab915fc70a82dd0f22967ea3e5992b621af7ace53",
+    "size": 3596011
    }
   },
   {
@@ -4562,7 +4562,7 @@
     "en": "Vercel's official skills: React and Next.js best practices, React Native, view transitions, web interface design guidelines, clear writing, and deploying to Vercel.",
     "ro": "Competențele oficiale Vercel: bune practici pentru React și Next.js, React Native, tranziții între vizualizări, recomandări pentru designul interfețelor web, redactare clară și publicare pe Vercel."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Vercel",
     "url": "https://github.com/vercel-labs/agent-skills"
@@ -4575,7 +4575,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.vercel-skills",
    "source": "https://github.com/vercel-labs/agent-skills",
    "license": "MIT",
@@ -4599,9 +4599,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.vercel-skills-1.0.1.zip",
-    "sha256": "3d3db26e186a7d9bd79886cffc9d5de4fc096cdadafcf9130054451806b50bbe",
-    "size": 553902
+    "url": "dist/javis.vercel-skills-1.0.2.zip",
+    "sha256": "924c05667c799a8d69f96315e9109462d6475b456e9292b3fbaede9e963948f2",
+    "size": 553898
    }
   },
   {
