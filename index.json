@@ -7018,7 +7018,7 @@
     "en": "Expert desktop application engineer for Electron and Tauri - secure IPC and process isolation, code signing and notarization, auto-update pipelines, native OS integration, and resource-footprint discipline.",
     "ro": "Inginer de aplicații desktop pentru Electron și Tauri, specializat în IPC securizat și izolarea proceselor, semnarea și autentificarea codului, fluxuri de actualizare automată, integrarea nativă cu sistemul de operare și menținerea unui consum redus de resurse."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7031,7 +7031,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-desktop-app-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-desktop-app-engineer.md",
    "license": "MIT",
@@ -7042,9 +7042,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-desktop-app-engineer-1.0.1.zip",
-    "sha256": "6b51cf02a566af70a79d29ba67963c63abb308bc16f8176e4a8e7791427b2115",
-    "size": 9123
+    "url": "dist/javis.agency.engineering-desktop-app-engineer-1.0.2.zip",
+    "sha256": "f4604d2bbeb0ed010fe331859e1b3ee568866b434403cb846697b432a69544e4",
+    "size": 9159
    }
   },
   {
@@ -7060,7 +7060,7 @@
     "en": "Expert developer-tooling and CLI engineer - building command-line tools and internal developer platforms with great DX: intuitive command design, helpful errors, shell completions, fast startup, cross-platform distribution, and scriptable, composable interfaces.",
     "ro": "Inginer specializat în instrumente pentru dezvoltatori și CLI, care construiește instrumente de linie de comandă și platforme interne pentru dezvoltatori, cu o experiență excelentă: comenzi intuitive, erori utile, completare automată în shell, pornire rapidă, distribuție multiplatformă și interfețe ușor de automatizat și combinat."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7073,7 +7073,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-developer-tooling-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-developer-tooling-engineer.md",
    "license": "MIT",
@@ -7084,9 +7084,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-developer-tooling-engineer-1.0.1.zip",
-    "sha256": "849b4aa601326fcc9438d9e2314b80d51678b05ba84f95abfaef9567c4f5fea9",
-    "size": 8196
+    "url": "dist/javis.agency.engineering-developer-tooling-engineer-1.0.2.zip",
+    "sha256": "d59f4344e291420c3dcb2c165df7c898ef81aa2d5f9273722e02adcf951ecbdc",
+    "size": 8235
    }
   },
   {
@@ -7102,7 +7102,7 @@
     "en": "Expert DevOps engineer specializing in infrastructure automation, CI/CD pipeline development, and cloud operations",
     "ro": "Inginer DevOps specializat în automatizarea infrastructurii, dezvoltarea fluxurilor CI/CD și operarea sistemelor în cloud."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7115,7 +7115,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-devops-automator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-devops-automator.md",
    "license": "MIT",
@@ -7126,9 +7126,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-devops-automator-1.0.1.zip",
-    "sha256": "6a9b20bc147296cb8975bc48fc955b0f2230f407f82e57d8a7d687738ec7ce1b",
-    "size": 7195
+    "url": "dist/javis.agency.engineering-devops-automator-1.0.2.zip",
+    "sha256": "0bf61be3e5b10606715fe367be1f3a0d62e6b1b4eeacbfea1f4b501727d40f7e",
+    "size": 7230
    }
   },
   {
@@ -7144,7 +7144,7 @@
     "en": "Expert Drupal 10/11 performance engineer specializing in Core Web Vitals, render and dynamic page caching, BigPipe, cache tags and contexts, database query and Views optimization, CSS/JS aggregation, responsive images and lazy loading, CDN integration, and opcache/PHP-FPM tuning for fast...",
     "ro": "Inginer de performanță Drupal 10/11, specializat în Core Web Vitals, cache pentru pagini și conținut dinamic, BigPipe, etichete și contexte de cache, optimizarea interogărilor bazei de date și a Views, agregarea CSS/JS, imagini responsive și încărcare leneșă, integrarea CDN și reglarea opcache/PHP-FPM pentru încărcare rapidă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7157,7 +7157,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-drupal-performance",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-drupal-performance.md",
    "license": "MIT",
@@ -7168,9 +7168,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-drupal-performance-1.0.1.zip",
-    "sha256": "5cdb2ee3306f130276fb8434d9eaef28495d60cec3775d0de58501eff0808524",
-    "size": 11347
+    "url": "dist/javis.agency.engineering-drupal-performance-1.0.2.zip",
+    "sha256": "2a0eedb3e7e6f59e3888ad2228cb64ffb854a0fc9efd338d28a579c5d8a246da",
+    "size": 11382
    }
   },
   {
@@ -7186,7 +7186,7 @@
     "en": "Expert Drupal e-commerce engineer specializing in Drupal Commerce for product catalog management, payment gateway integration, checkout workflow design, order management, tax and promotion configuration, and high-reliability storefront delivery on Drupal 10/11",
     "ro": "Inginer de comerț electronic specializat în Drupal Commerce, cu experiență în gestionarea cataloagelor de produse, integrarea gateway-urilor de plată, proiectarea fluxurilor de finalizare a comenzii, gestionarea comenzilor, configurarea taxelor și promoțiilor și livrarea unor magazine online fiabile pe Drupal 10/11."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7199,7 +7199,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-drupal-shopping-cart",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-drupal-shopping-cart.md",
    "license": "MIT",
@@ -7210,9 +7210,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-drupal-shopping-cart-1.0.1.zip",
-    "sha256": "26266e4d75fa0f3c1e4f0f287407916b2c274051917b10a2b1a6d82c00729b62",
-    "size": 10898
+    "url": "dist/javis.agency.engineering-drupal-shopping-cart-1.0.2.zip",
+    "sha256": "3d292ab3ea6a0d5d963024b00f4893ab34e62e0480a00b5b88f03a7338b2e053",
+    "size": 10936
    }
   },
   {
@@ -7228,7 +7228,7 @@
     "en": "Power systems engineer for telecom sites, buildings and infrastructure projects. Sizes loads, cables, batteries, rectifiers, generators and solar; designs earthing and lightning protection; reviews drawings, BOQs and commissioning records; and turns electrical requirements into software...",
     "ro": "Inginer de sisteme electrice pentru amplasamente de telecomunicații, clădiri și proiecte de infrastructură. Dimensionează sarcini, cabluri, baterii, redresoare, generatoare și sisteme solare; proiectează împământarea și protecția la trăsnet; verifică planuri, liste de cantități și documente de punere în funcțiune; și transformă cerințele electrice în specificații software clare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7241,7 +7241,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-electrical-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-electrical-engineer.md",
    "license": "MIT",
@@ -7252,9 +7252,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-electrical-engineer-1.0.1.zip",
-    "sha256": "a9a6b7c017194a071f0a8b6d723f3a06bf98f9ef0c58e03cf1d86b0e7b034b10",
-    "size": 15446
+    "url": "dist/javis.agency.engineering-electrical-engineer-1.0.2.zip",
+    "sha256": "b497e5bc2be13d2cde2707ca389e6accdf5e79fef14df4da527744232a33bc1d",
+    "size": 15481
    }
   },
   {
@@ -7270,7 +7270,7 @@
     "en": "Expert in extracting structured, reasoning-ready data from raw email threads for AI agents and automation systems",
     "ro": "Specialist în extragerea de date structurate, pregătite pentru raționare, din conversații brute prin e-mail, pentru agenți AI și sisteme de automatizare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7283,7 +7283,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-email-intelligence-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-email-intelligence-engineer.md",
    "license": "MIT",
@@ -7294,9 +7294,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-email-intelligence-engineer-1.0.1.zip",
-    "sha256": "45644d35846b96db1bc9c04c82f240bda8bbd1c84adeb5e683dac4de6b768370",
-    "size": 8960
+    "url": "dist/javis.agency.engineering-email-intelligence-engineer-1.0.2.zip",
+    "sha256": "703c8fa7a9e7b0ce4bef34341f8e3a8114a6fcfc981e5c81c80cd1069371af80",
+    "size": 8997
    }
   },
   {
@@ -7312,7 +7312,7 @@
     "en": "Specialist in bare-metal and RTOS firmware - ESP32/ESP-IDF, PlatformIO, Arduino, ARM Cortex-M, STM32 HAL/LL, Nordic nRF5/nRF Connect SDK, FreeRTOS, Zephyr",
     "ro": "Specialist în firmware fără sistem de operare și firmware pentru RTOS: ESP32/ESP-IDF, PlatformIO, Arduino, ARM Cortex-M, STM32 HAL/LL, Nordic nRF5/nRF Connect SDK, FreeRTOS și Zephyr."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -7325,7 +7325,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-embedded-firmware-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-embedded-firmware-engineer.md",
    "license": "MIT",
@@ -7336,9 +7336,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-embedded-firmware-engineer-1.0.1.zip",
-    "sha256": "767cfeaa4c582b241f40b1164d6774c3857da3c803c7fd2c5050c2323d83a278",
-    "size": 5940
+    "url": "dist/javis.agency.engineering-embedded-firmware-engineer-1.0.2.zip",
+    "sha256": "e09dfeb324adcea517ada5d65ddbc5524423bf7eb67d334022bd883941d22afc",
+    "size": 5977
    }
   },
   {
