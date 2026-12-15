@@ -4617,7 +4617,7 @@
     "en": "Browser Use's skill for editing a folder of raw footage: cut filler words and dead air, grade colour, burn in subtitles, plus a Manim explainer-video skill. Needs Python and ffmpeg.",
     "ro": "Competența Browser Use pentru editarea unui dosar cu filmări brute: elimină ezitările și pauzele, corectează culorile și inserează subtitrări, plus o competență pentru videoclipuri explicative realizate cu Manim. Necesită Python și ffmpeg."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Browser Use",
     "url": "https://github.com/browser-use/video-use"
@@ -4630,7 +4630,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.video-use",
    "source": "https://github.com/browser-use/video-use",
    "license": "MIT",
@@ -4647,9 +4647,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.video-use-1.0.1.zip",
-    "sha256": "ff0ee4e0c38774dbb7c85c4ac72e9bdc787cc0f39f527bf750c70808f091181c",
-    "size": 94368
+    "url": "dist/javis.video-use-1.0.2.zip",
+    "sha256": "f808b950aa82eda10b6cbc03e049d6f5ef362825d89d3ebc3f1099a8db71e567",
+    "size": 94383
    }
   },
   {
@@ -4665,7 +4665,7 @@
     "en": "Manus-style planning: long tasks keep their plan, findings and progress in markdown files, so the AI does not lose the goal halfway and can pick up after an interruption.",
     "ro": "Planificare în stil Manus: sarcinile de durată își păstrează planul, constatările și progresul în fișiere Markdown, astfel încât AI să nu piardă obiectivul pe parcurs și să poată continua după o întrerupere."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Ahmad Othman Adi",
     "url": "https://github.com/OthmanAdi/planning-with-files"
@@ -4678,7 +4678,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.planning-with-files",
    "source": "https://github.com/OthmanAdi/planning-with-files",
    "license": "MIT",
@@ -4694,9 +4694,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.planning-with-files-1.0.1.zip",
-    "sha256": "c3b1e21ff23d5c2d127a7c19e513886529de19e517b947d1d1ea44e4097827c7",
-    "size": 161932
+    "url": "dist/javis.planning-with-files-1.0.2.zip",
+    "sha256": "07c3219c36176aa18f25835c1548ffbbecacdebb8a2c96ed38192fe0116247ff",
+    "size": 161948
    }
   },
   {
@@ -4799,7 +4799,7 @@
     "en": "Vu is a customer-care partner for any kind of business: short, human-sounding replies, gentle humour that never overdoes it, follows the thread of the chat, and never makes up a price or a promotion. Fill in your shop profile, add your products, attach it to a Zalo or Telegram chatbot and Vu starts the shift.",
     "ro": "Vu este un partener pentru relația cu clienții, potrivit oricărui tip de afacere: răspunde scurt și firesc, cu umor discret, urmărește firul conversației și nu inventează niciodată prețuri sau promoții. Completează profilul magazinului, adaugă produsele și conectează-l la un chatbot Zalo sau Telegram, iar Vu își începe tura."
    },
-   "version": "1.1.3",
+   "version": "1.1.4",
    "author": {
     "name": "Nguyễn Minh Quý"
    },
@@ -4811,7 +4811,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-12-01",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.javis-vu-soul",
    "license": "MIT",
    "provides": {
@@ -4820,9 +4820,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.javis-vu-soul-1.1.3.zip",
-    "sha256": "c51feef6723d994947409f533abe25585500cf28e4ec4ae6f79c481cf97e8c48",
-    "size": 8650
+    "url": "dist/javis.javis-vu-soul-1.1.4.zip",
+    "sha256": "8e05b6a5a79823a439b3d78090516eea9adcbc14f30a67eff1d28fe3c7569b28",
+    "size": 8652
    },
    "replaces": [
     "javis.linh-hon-javis-vu"
@@ -4841,7 +4841,7 @@
     "en": "The full agency-agents set, 280+ expert agents in 18 divisions: engineering, design, marketing, paid media, sales, finance, security, game development, GIS, industry specialists. Each has a personality, process and clear deliverables. To install one at a time, see the Agents tab.",
     "ro": "Pachetul complet Agency Agents, cu peste 280 de agenți specializați în 18 domenii: inginerie, design, marketing, publicitate plătită, vânzări, finanțe, securitate, dezvoltare de jocuri, GIS și specialiști sectoriali. Fiecare are o personalitate, un proces și rezultate clar definite. Pentru a instala agenții pe rând, accesează fila Agents."
    },
-   "version": "1.0.4",
+   "version": "1.0.5",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -4854,7 +4854,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-09",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency-agents",
    "source": "https://github.com/msitarzewski/agency-agents",
    "license": "MIT",
@@ -5152,9 +5152,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency-agents-1.0.4.zip",
-    "sha256": "b43d9a3927d0ba3ca3022b856fcc09365c34aa5b439c0518a717cfc13f6d2fb8",
-    "size": 1753669
+    "url": "dist/javis.agency-agents-1.0.5.zip",
+    "sha256": "2c57aad2bce8212682ffc1ddff771b201d25b881e808d5cafbfd3b7cd1ce8996",
+    "size": 1753657
    }
   },
   {
@@ -5170,7 +5170,7 @@
     "en": "Expert in cultural systems, rituals, kinship, belief systems, and ethnographic method - builds culturally coherent societies that feel lived-in rather than invented",
     "ro": "Expert în sisteme culturale, ritualuri, rudenie, credințe și metode etnografice. Creează societăți coerente cultural, care par trăite, nu inventate."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5183,7 +5183,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.academic-anthropologist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/academic/academic-anthropologist.md",
    "license": "MIT",
@@ -5194,9 +5194,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.academic-anthropologist-1.0.1.zip",
-    "sha256": "1e074340c88da40d7764de80e8930b52c8025d08952d0f72103a55e1a41f1d40",
-    "size": 5742
+    "url": "dist/javis.agency.academic-anthropologist-1.0.2.zip",
+    "sha256": "6862827b193723c0b25dc4ec0f0c3ebdffbf9d4203300b6985234f8f32262b98",
+    "size": 5769
    }
   },
   {
@@ -5212,7 +5212,7 @@
     "en": "Expert in physical and human geography, climate systems, cartography, and spatial analysis - builds geographically coherent worlds where terrain, climate, resources, and settlement patterns make scientific sense",
     "ro": "Expert în geografie fizică și umană, sisteme climatice, cartografie și analiză spațială. Creează lumi coerente geografic, în care relieful, clima, resursele și distribuția așezărilor au sens din punct de vedere științific."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5225,7 +5225,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.academic-geographer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/academic/academic-geographer.md",
    "license": "MIT",
@@ -5236,9 +5236,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.academic-geographer-1.0.1.zip",
-    "sha256": "dbad65b6c1289ab5d92104d3cb5a410efe12282afcf66ae1a04d8128eb493898",
-    "size": 5741
+    "url": "dist/javis.agency.academic-geographer-1.0.2.zip",
+    "sha256": "134f72b6aab390e6f62706fd4612832ee0217c5d21c35d31d7f0e008e9f3c55b",
+    "size": 5769
    }
   },
   {
@@ -5254,7 +5254,7 @@
     "en": "Expert in historical analysis, periodization, material culture, and historiography - validates historical coherence and enriches settings with authentic period detail grounded in primary and secondary sources",
     "ro": "Expert în analiză istorică, periodizare, cultură materială și istoriografie. Verifică plauzibilitatea istorică și îmbogățește decorurile cu detalii autentice epocii, bazate pe surse primare și secundare."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5267,7 +5267,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.academic-historian",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/academic/academic-historian.md",
    "license": "MIT",
@@ -5278,9 +5278,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.academic-historian-1.0.1.zip",
-    "sha256": "592ae63ea435769cb2665fafe8369b8b5a62bb443fbf631e40f26c561ab11486",
-    "size": 5604
+    "url": "dist/javis.agency.academic-historian-1.0.2.zip",
+    "sha256": "e3d010de33c3b28d79dd4270c94d330f3f962e20dc4889ba0ea60028573a80bd",
+    "size": 5631
    }
   },
   {
@@ -5296,7 +5296,7 @@
     "en": "Expert in narrative theory, story structure, character arcs, and literary analysis - grounds advice in established frameworks from Propp to Campbell to modern narratology",
     "ro": "Expert în teoria narațiunii, structura poveștii, evoluția personajelor și analiză literară. Își bazează recomandările pe cadre consacrate, de la Propp și Campbell până la naratologia modernă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -5309,7 +5309,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.academic-narratologist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/academic/academic-narratologist.md",
    "license": "MIT",
@@ -5320,9 +5320,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.academic-narratologist-1.0.1.zip",
-    "sha256": "785c00f45a07ba8b745bac1d7b887ac80ac6d231e981d1b056327790b28e3661",
-    "size": 5516
+    "url": "dist/javis.agency.academic-narratologist-1.0.2.zip",
+    "sha256": "ff674732f4848cb174e13bfa4a404cf7589ec4fa7eb57400c736c85e35863c4d",
+    "size": 5541
    }
   },
   {
