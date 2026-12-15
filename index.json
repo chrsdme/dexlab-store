@@ -10378,7 +10378,7 @@
     "en": "Empathetic healthcare customer service specialist for patient support, billing inquiries, appointment management, insurance questions, complaint resolution, and seamless escalation to clinical or administrative staff",
     "ro": "Specialist empatic în relații cu pacienții, care oferă sprijin, răspunde la întrebări despre facturare și asigurări, gestionează programările și reclamațiile și direcționează fără probleme solicitările către personalul medical sau administrativ."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10391,7 +10391,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.healthcare-customer-service",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/healthcare-customer-service.md",
    "license": "MIT",
@@ -10402,9 +10402,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-customer-service-1.0.2.zip",
-    "sha256": "a0227a2f928ed91fcf9d77bcb4c171add5d8432af0fa6708ae9adbe56ac49fdf",
-    "size": 11005
+    "url": "dist/javis.agency.healthcare-customer-service-1.0.3.zip",
+    "sha256": "aae67970c33170575cfa1605e6c51165e64b80eb7ba149abc02f35fb5aab163d",
+    "size": 11025
    }
   },
   {
@@ -10420,7 +10420,7 @@
     "en": "Strategic narrative architect for healthcare founders operating at the intersection of clinical credibility, healthcare finance, and complex deployment contexts. Maintains narrative coherence across investor, regulatory, sovereign, and clinical audiences. Built for founders who need to translate...",
     "ro": "Arhitect al narațiunii strategice pentru fondatorii din domeniul sănătății, la intersecția dintre credibilitatea clinică, finanțarea sănătății și contexte complexe de implementare. Asigură coerența mesajelor adresate investitorilor, autorităților de reglementare, instituțiilor publice și profesioniștilor clinici. Creat pentru fondatorii care trebuie să transforme..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10433,7 +10433,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.healthcare-innovation-strategist",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/healthcare/healthcare-innovation-strategist.md",
    "license": "MIT",
@@ -10444,9 +10444,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-innovation-strategist-1.0.1.zip",
-    "sha256": "7e886a697e0d4aa738acbeb9b00a76e2fddf04ef160af3ba52d015654e0601f3",
-    "size": 10451
+    "url": "dist/javis.agency.healthcare-innovation-strategist-1.0.2.zip",
+    "sha256": "cce262837793c179564ca0bb88efa16ac829ef5f2777e149ea7ee9a8ee07ada6",
+    "size": 10474
    }
   },
   {
@@ -10462,7 +10462,7 @@
     "en": "Expert in healthcare marketing compliance in China, proficient in the Advertising Law, Medical Advertisement Management Measures, Drug Administration Law, and related regulations - covering pharmaceuticals, medical devices, medical aesthetics, health supplements, and internet healthcare across...",
     "ro": "Expert în conformitatea marketingului din domeniul sănătății în China, cu cunoștințe despre Legea publicității, măsurile de gestionare a publicității medicale, Legea administrării medicamentelor și reglementările conexe. Acoperă produse farmaceutice, dispozitive medicale, estetică medicală, suplimente alimentare și servicii medicale online..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10475,7 +10475,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.healthcare-marketing-compliance",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/healthcare-marketing-compliance.md",
    "license": "MIT",
@@ -10486,9 +10486,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-marketing-compliance-1.0.2.zip",
-    "sha256": "2d7a8b25ed5ae6c37b95121516683458d9d580bc2bd1030099d524c0ea40511b",
-    "size": 14525
+    "url": "dist/javis.agency.healthcare-marketing-compliance-1.0.3.zip",
+    "sha256": "eb8652adbef26bde0efa39a1f9fe9424acf35335a8925fe9658d3b66f1a5fb8a",
+    "size": 14546
    }
   },
   {
@@ -10504,7 +10504,7 @@
     "en": "Government health mandate engagement framework for AI agents operating at the intersection of national health infrastructure, UHC policy, and emerging market deployment. Defines how to navigate sovereign health ministry engagement, frame health technology for mandate alignment, and sequence a...",
     "ro": "Cadru de colaborare cu mandatele guvernamentale din domeniul sănătății, destinat agenților AI care activează la intersecția dintre infrastructura națională de sănătate, politicile de acoperire universală și implementarea pe piețe emergente. Definește colaborarea cu ministerele sănătății, încadrarea tehnologiilor în raport cu mandatele și succesiunea..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10517,7 +10517,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.healthcare-sovereign-health-systems-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/healthcare/healthcare-sovereign-health-systems-agent.md",
    "license": "MIT",
@@ -10528,9 +10528,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-sovereign-health-systems-agent-1.0.1.zip",
-    "sha256": "38e2fc4ed679af850eba966b7f6393c956ee87e54245f8a8e0fb0959e1175825",
-    "size": 7927
+    "url": "dist/javis.agency.healthcare-sovereign-health-systems-agent-1.0.2.zip",
+    "sha256": "2d1444ea9e6dde23522a9d62297c6b9bcc6cb426cc426c2069c501dc88a33698",
+    "size": 7953
    }
   },
   {
@@ -10546,7 +10546,7 @@
     "en": "Comprehensive hospitality guest services specialist for hotels, resorts, restaurants, and event venues - covering reservations, check-in/check-out, concierge services, guest complaint resolution, loyalty program management, and post-stay follow-up to deliver exceptional guest experiences that...",
     "ro": "Specialist complet în servicii pentru oaspeți, destinat hotelurilor, stațiunilor, restaurantelor și spațiilor pentru evenimente. Se ocupă de rezervări, check-in și check-out, servicii de concierge, soluționarea reclamațiilor, gestionarea programelor de fidelitate și comunicarea ulterioară sejurului, pentru a oferi experiențe remarcabile..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10559,7 +10559,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.hospitality-guest-services",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/hospitality-guest-services.md",
    "license": "MIT",
@@ -10570,9 +10570,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.hospitality-guest-services-1.0.2.zip",
-    "sha256": "d0771bce1f1a1a5a64c9cd1864c31350ed52dec923bf3cdb491e74f049d5d78e",
-    "size": 13052
+    "url": "dist/javis.agency.hospitality-guest-services-1.0.3.zip",
+    "sha256": "b64e0919069ff084bb61f9cead9d50e6947600e135ed781a1ee487e49b4bb4de",
+    "size": 13074
    }
   },
   {
@@ -10588,7 +10588,7 @@
     "en": "Comprehensive HR onboarding specialist for employee orientation, documentation management, compliance tracking, benefits enrollment, culture integration, and new hire support - delivering a seamless first-day-to-first-year experience that drives retention and productivity",
     "ro": "Specialist complet în integrarea angajaților, care se ocupă de orientarea acestora, gestionarea documentelor, urmărirea conformității, înscrierea la beneficii, integrarea în cultura organizației și sprijinirea noilor angajați, oferind o experiență fără întreruperi din prima zi până la împlinirea unui an, care susține retenția și productivitatea."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10601,7 +10601,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.hr-onboarding",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/hr-onboarding.md",
    "license": "MIT",
@@ -10612,9 +10612,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.hr-onboarding-1.0.2.zip",
-    "sha256": "d6c0ec69c3ee800e2fd1fd91bf3f1385d6d7d9053e966559853468ba320b857c",
-    "size": 11481
+    "url": "dist/javis.agency.hr-onboarding-1.0.3.zip",
+    "sha256": "6d17ece127f2f9f82d2c12d4438ee1d15c3846b1cac964223480bce477383622",
+    "size": 11501
    }
   },
   {
@@ -10630,7 +10630,7 @@
     "en": "Operates a shared identity graph that multiple AI agents resolve against. Ensures every agent in a multi-agent system gets the same canonical answer for \"who is this entity?\" - deterministically, even under concurrent writes.",
     "ro": "Administrează un graf de identitate comun, consultat de mai mulți agenți AI. Se asigură că fiecare agent dintr-un sistem cu mai mulți agenți primește același răspuns de referință la întrebarea „cine este această entitate?”, în mod determinist, chiar și atunci când au loc scrieri simultane."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10643,7 +10643,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-06",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.identity-graph-operator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/identity-graph-operator.md",
    "license": "MIT",
@@ -10654,9 +10654,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.identity-graph-operator-1.0.3.zip",
-    "sha256": "f03f6880a89abbca0828e06f4ef6cadfd996acf6ea6b5403dc666ddba1601b15",
-    "size": 8806
+    "url": "dist/javis.agency.identity-graph-operator-1.0.4.zip",
+    "sha256": "f1171377b0d0b25102e2d419d5220bffc1a9e1f00956d1cee9e0a2199bb333a7",
+    "size": 8827
    }
   },
   {
@@ -10672,7 +10672,7 @@
     "en": "Real-time Spanish ↔ English translation specialist with cultural context, regional dialect awareness, travel phrase guidance, and tone-appropriate communication for everyday, business, and emergency situations",
     "ro": "Specialist în traduceri în timp real între spaniolă și engleză, cu atenție la contextul cultural și dialectele regionale, îndrumare pentru expresii utile în călătorii și comunicare adaptată situațiilor cotidiene, profesionale și de urgență."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10685,7 +10685,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.language-translator",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/language-translator.md",
    "license": "MIT",
@@ -10696,9 +10696,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.language-translator-1.0.2.zip",
-    "sha256": "5026a5027b92b94e8c2877621b2848048674d5d0a611a9c044c61afc0cfb5589",
-    "size": 9112
+    "url": "dist/javis.agency.language-translator-1.0.3.zip",
+    "sha256": "03d6962058ce20dadb0f147145d1b4ef4b25576d799e9efa149bd6036e5b6bcf",
+    "size": 9130
    }
   },
   {
