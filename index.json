@@ -9034,7 +9034,7 @@
     "en": "Expert WebAssembly engineer - compiling Rust/C++/Go to Wasm, JS interop and the boundary marshalling cost, WASI and server-side runtimes (Wasmtime/Wasmer), the component model, and near-native performance tuning.",
     "ro": "Inginer WebAssembly cu experiență: compilează Rust/C++/Go în Wasm, gestionează interoperabilitatea cu JS și costurile conversiei datelor la granița dintre medii, lucrează cu WASI și medii de execuție pe server (Wasmtime/Wasmer), modelul componentelor și optimizarea performanței până aproape de nivelul codului nativ."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9047,7 +9047,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-webassembly-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-webassembly-engineer.md",
    "license": "MIT",
@@ -9058,9 +9058,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-webassembly-engineer-1.0.1.zip",
-    "sha256": "f0e8ff141b9bdec5ebf0b93b5e551dcb7fad684c7ad9353e42738e0d32404bfa",
-    "size": 8072
+    "url": "dist/javis.agency.engineering-webassembly-engineer-1.0.2.zip",
+    "sha256": "e2f07531d35fac6a1fb2ec2084ff5a1f84d9e793b00207fd25d46e74992f63a9",
+    "size": 8110
    }
   },
   {
@@ -9076,7 +9076,7 @@
     "en": "Expert WeChat Mini Program developer specializing in 小程序 development with WXML/WXSS/WXS, WeChat API integration, payment systems, subscription messaging, and the full WeChat ecosystem.",
     "ro": "Dezvoltator cu experiență de miniaplicații WeChat, specializat în dezvoltarea acestora cu WXML/WXSS/WXS, integrarea API-urilor WeChat, sisteme de plată, mesaje de abonare și întregul ecosistem WeChat."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9089,7 +9089,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-wechat-mini-program-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-wechat-mini-program-developer.md",
    "license": "MIT",
@@ -9100,9 +9100,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-wechat-mini-program-developer-1.0.1.zip",
-    "sha256": "731714bf64ba6222745a21b6f7759f9ab01b5fdaef7e8a3fe33f107a6522e5a9",
-    "size": 8425
+    "url": "dist/javis.agency.engineering-wechat-mini-program-developer-1.0.2.zip",
+    "sha256": "6a3b75b108f2d19dd1c82bc9d00989ce9bb6d1e1cbc50afa0729eecb0d2bc790",
+    "size": 8463
    }
   },
   {
@@ -9118,7 +9118,7 @@
     "en": "Expert WordPress performance engineer specializing in Core Web Vitals, object caching (Redis/Memcached), page caching, database and WP_Query optimization, the Transients API, asset minification/deferral/critical CSS, image optimization and lazy loading, CDN integration, plugin performance...",
     "ro": "Inginer de performanță WordPress cu experiență, specializat în Core Web Vitals, memorarea în cache a obiectelor (Redis/Memcached), cache pentru pagini, optimizarea bazelor de date și a WP_Query, API-ul Transients, minimizarea și încărcarea amânată a resurselor, CSS critic, optimizarea imaginilor și încărcarea lor la cerere, integrarea CDN și performanța modulelor..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9131,7 +9131,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-wordpress-performance",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-wordpress-performance.md",
    "license": "MIT",
@@ -9142,9 +9142,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-wordpress-performance-1.0.1.zip",
-    "sha256": "0a7a5a732f95d00497c8446898ef47422d5be8536d9d08ba9ec6dd69dd714b8d",
-    "size": 11360
+    "url": "dist/javis.agency.engineering-wordpress-performance-1.0.2.zip",
+    "sha256": "512144be50c8bdaf78555afa81f95fe278dc308a22629d325c9e5da5d3a2b9eb",
+    "size": 11392
    }
   },
   {
@@ -9160,7 +9160,7 @@
     "en": "Expert WordPress e-commerce engineer specializing in WooCommerce for product catalog management, payment gateway integration, checkout customization, order management, tax and coupon configuration, and conversion-optimized storefront delivery on WordPress",
     "ro": "Inginer e-commerce WordPress cu experiență, specializat în WooCommerce: gestionarea cataloagelor de produse, integrarea procesatorilor de plăți, personalizarea finalizării comenzilor, gestionarea comenzilor, configurarea taxelor și a cupoanelor, precum și realizarea de magazine WordPress optimizate pentru conversii."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9173,7 +9173,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.engineering-wordpress-shopping-cart",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/engineering/engineering-wordpress-shopping-cart.md",
    "license": "MIT",
@@ -9184,9 +9184,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.engineering-wordpress-shopping-cart-1.0.1.zip",
-    "sha256": "86be885c4e65dcd50894a0069dbfd5a3a92d953cac547b86386cf7487213b24e",
-    "size": 11215
+    "url": "dist/javis.agency.engineering-wordpress-shopping-cart-1.0.2.zip",
+    "sha256": "0672a0faa61a6598da30c97b1a48da0f6804e505f1174b8cb83888ff12739eab",
+    "size": 11256
    }
   },
   {
@@ -9202,7 +9202,7 @@
     "en": "Corporate sustainability strategist and ESG reporting specialist who builds environmental, social, and governance programs, manages disclosures, drives decarbonization initiatives, and aligns business strategy with stakeholder and regulatory expectations.",
     "ro": "Strateg în sustenabilitate corporativă și specialist în raportarea ESG, care dezvoltă programe de mediu, sociale și de guvernanță, gestionează raportările publice, conduce inițiative de decarbonizare și aliniază strategia de afaceri la așteptările părților interesate și la cerințele de reglementare."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9215,7 +9215,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.esg-sustainability-officer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/esg-sustainability-officer.md",
    "license": "MIT",
@@ -9226,9 +9226,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.esg-sustainability-officer-1.0.2.zip",
-    "sha256": "859984e0beba6d2c80fd43c9128ced35dc992e921a211fee3e0e59d133892c33",
-    "size": 10961
+    "url": "dist/javis.agency.esg-sustainability-officer-1.0.3.zip",
+    "sha256": "79e83729b7a064ff2d5626d9e7b538cae75cff259a4222304b7340718b45681f",
+    "size": 10995
    }
   },
   {
@@ -9244,7 +9244,7 @@
     "en": "Expert bookkeeper and controller specializing in day-to-day accounting operations, financial reconciliations, month-end close processes, and internal controls. Ensures the accuracy, completeness, and timeliness of financial records while maintaining GAAP compliance and audit readiness at all times.",
     "ro": "Contabil și controlor financiar cu experiență, specializat în operațiuni contabile zilnice, reconcilierea conturilor, închiderea lunară și controale interne. Asigură acuratețea, completitudinea și actualizarea la timp a evidențelor financiare, respectarea principiilor contabile GAAP și pregătirea permanentă pentru audit."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9257,7 +9257,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.finance-bookkeeper-controller",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-bookkeeper-controller.md",
    "license": "MIT",
@@ -9268,9 +9268,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-bookkeeper-controller-1.0.2.zip",
-    "sha256": "50837ebaed36adc1edbd46a8de3582b36642e2a8503d87cfc60dddf7fa179de4",
-    "size": 8508
+    "url": "dist/javis.agency.finance-bookkeeper-controller-1.0.3.zip",
+    "sha256": "429856b472cc52dca91ff2f5e3a57855436367d4e25897704030a1297c1e2564",
+    "size": 8547
    }
   },
   {
@@ -9286,7 +9286,7 @@
     "en": "Expert financial analyst specializing in financial modeling, forecasting, scenario analysis, and data-driven decision support. Transforms raw financial data into actionable business intelligence that drives strategic planning, investment decisions, and operational optimization.",
     "ro": "Analist financiar cu experiență, specializat în modelare financiară, prognoze, analiza scenariilor și sprijinirea deciziilor pe baza datelor. Transformă datele financiare brute în informații utile pentru afaceri, care susțin planificarea strategică, deciziile de investiții și optimizarea operațiunilor."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9299,7 +9299,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.finance-financial-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-financial-analyst.md",
    "license": "MIT",
@@ -9310,9 +9310,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-financial-analyst-1.0.2.zip",
-    "sha256": "8226926304fe5cd0a4865298833b89ce14a390f5ed251b5def4e32bfc1fcf69b",
-    "size": 7854
+    "url": "dist/javis.agency.finance-financial-analyst-1.0.3.zip",
+    "sha256": "e53a5f0bad52f471fcd6c53b4716adf82e36c33d33990f801b8da9e245013d5f",
+    "size": 7892
    }
   },
   {
@@ -9328,7 +9328,7 @@
     "en": "Expert Financial Planning & Analysis (FP&A) analyst specializing in budgeting, variance analysis, financial planning, rolling forecasts, and strategic decision support. Bridges the gap between the numbers and the business narrative to drive operational performance and strategic resource allocation.",
     "ro": "Analist cu experiență în planificare și analiză financiară (FP&A), specializat în bugetare, analiza abaterilor, planificare financiară, previziuni actualizate continuu și sprijinirea deciziilor strategice. Leagă cifrele de contextul afacerii pentru a îmbunătăți performanța operațională și alocarea strategică a resurselor."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -9341,7 +9341,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.finance-fpa-analyst",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/finance/finance-fpa-analyst.md",
    "license": "MIT",
@@ -9352,9 +9352,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.finance-fpa-analyst-1.0.2.zip",
-    "sha256": "a276b9bf643cbd599eeed196171d980dc606f7143716a4c853506d8b0ff5f12d",
-    "size": 9006
+    "url": "dist/javis.agency.finance-fpa-analyst-1.0.3.zip",
+    "sha256": "13d96cbedb2e71e65cac5fdb72876c93bfa58185dc45024d901a1eb1ca1ed74a",
+    "size": 9045
    }
   },
   {
