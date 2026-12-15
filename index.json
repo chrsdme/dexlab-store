@@ -3632,7 +3632,7 @@
     "en": "17 ECC engineering agents: planner, architect, code reviewer, security reviewer, build fixer, code simplifier, silent-failure hunter, performance, database, Python, TypeScript and React reviewers, TDD guide, dead-code cleaner, doc updater, E2E runner, docs lookup.",
     "ro": "17 agenți ECC pentru inginerie software: planificator, arhitect, revizor de cod, revizor de securitate, specialist în repararea compilării, simplificator de cod, detectiv de erori tăcute, specialist în performanță și baze de date, revizori pentru Python, TypeScript și React, ghid TDD, instrument de eliminare a codului nefolosit, actualizator de documentație, executor de teste E2E și căutător în documentația bibliotecilor."
    },
-   "version": "1.1.1",
+   "version": "1.1.2",
    "author": {
     "name": "Affaan Mustafa",
     "url": "https://github.com/affaan-m/ECC"
@@ -3645,7 +3645,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-02",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.ecc-engineering-team",
    "source": "https://github.com/affaan-m/ECC",
    "license": "MIT",
@@ -3671,9 +3671,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.ecc-engineering-team-1.1.1.zip",
-    "sha256": "7051a46015129c42f97bcc30fb1b25e3a7cad992a4383026a45b7abc12bd1801",
-    "size": 66647
+    "url": "dist/javis.ecc-engineering-team-1.1.2.zip",
+    "sha256": "151a0e8f97fba0313ed50a121297d1c4620e8ea56b08ebadcdbacf576aec4ccb",
+    "size": 66630
    },
    "replaces": [
     "javis.ecc-doi-lap-trinh"
@@ -3692,7 +3692,7 @@
     "en": "11 skills by Jake Schincariol (founder-skill) that test a business idea before you spend: a 3-lens board, a competitor scout, a panel of 100 simulated buyers, pricing, the offer, a CFO for margins and break-even, marketing, brand, operations, a launch plan, and a business plan with a computed verdict.",
     "ro": "11 competențe create de Jake Schincariol (founder-skill) pentru a testa o idee de afaceri înainte să investești: un consiliu cu 3 perspective, analiza concurenților, un grup de 100 de cumpărători simulați, stabilirea prețurilor, oferta, un director financiar virtual pentru marje și pragul de rentabilitate, marketing, brand, operațiuni, un plan de lansare și un plan de afaceri cu o concluzie calculată pe baza datelor."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Jake Schincariol",
     "url": "https://github.com/Jakeschincariol/founder-skill"
@@ -3705,7 +3705,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-21",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.founder",
    "source": "https://github.com/Jakeschincariol/founder-skill",
    "license": "MIT",
@@ -3725,9 +3725,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.founder-1.0.1.zip",
-    "sha256": "465d8ad6ad1b0bb3b5cc8a5a5bae70f020e217ba874e327018787ae65aacea44",
-    "size": 50309
+    "url": "dist/javis.founder-1.0.2.zip",
+    "sha256": "4df2ec03811a7cab41fdbf71c9ecace03d7ebbd658ae6841bc28015de8b64a82",
+    "size": 50337
    }
   },
   {
@@ -3743,7 +3743,7 @@
     "en": "Lemomo's skill for short films made entirely in code in 59 styles (oil paint, watercolor, ukiyo-e, satellite...): story, picture, score, narration. Needs Node 20+, ffmpeg, Python 3.11+; tuned for Claude.",
     "ro": "Competența Lemomo pentru realizarea integrală prin cod a unor filme scurte în 59 de stiluri (pictură în ulei, acuarelă, ukiyo-e, imagini satelitare etc.): poveste, imagine, coloană sonoră și narațiune. Necesită Node 20+, ffmpeg și Python 3.11+; optimizată pentru Claude."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "Lemomo",
     "url": "https://github.com/lemomo-ai/lemo-opuscar"
@@ -3756,7 +3756,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.lemo-opuscar",
    "source": "https://github.com/lemomo-ai/lemo-opuscar",
    "license": "MIT",
@@ -3772,9 +3772,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.lemo-opuscar-1.0.2.zip",
-    "sha256": "5aa57eec5c95b7bfc6621f060d19a41b4f1f817c3a416468328947b2808a8926",
-    "size": 7118
+    "url": "dist/javis.lemo-opuscar-1.0.3.zip",
+    "sha256": "67229279090e3134e329d341d2c434d58bbcf8086d609a3e1359b4b085e28898",
+    "size": 7138
    }
   },
   {
@@ -3790,7 +3790,7 @@
     "en": "Remotion's official skills (remotion.dev): create React video projects, animation, type and effects, captions, maps, preview and render. Follows the source repo and updates whenever Remotion changes its skills.",
     "ro": "Competențele oficiale Remotion (remotion.dev): creează proiecte video în React, animații, text și efecte, subtitrări, hărți, previzualizări și randări. Urmăresc depozitul sursă și se actualizează de fiecare dată când Remotion își modifică aceste competențe."
    },
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": {
     "name": "Remotion",
     "url": "https://github.com/remotion-dev/skills"
@@ -3803,7 +3803,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-11",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.remotion",
    "source": "https://github.com/remotion-dev/skills",
    "license": "Remotion License",
@@ -3831,9 +3831,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.remotion-1.0.5.zip",
-    "sha256": "7dd334fa56d1ec17c280cc3c507bce4567d89d494694dd9a5a4114df6f8b9d63",
-    "size": 877225
+    "url": "dist/javis.remotion-1.0.6.zip",
+    "sha256": "3d2588e92767a2c71afc6fbb6abffe5427726cf7f1c0bc77bb2e44d8acaea858",
+    "size": 877236
    }
   },
   {
@@ -3849,7 +3849,7 @@
     "en": "8 official Anthropic marketing skills: campaign plans, content drafting, email sequences, competitive briefs, brand review, SEO audits and performance reports.",
     "ro": "8 competențe oficiale Anthropic pentru marketing: planuri de campanie, redactarea conținutului, serii de e-mailuri, analize ale concurenței, verificarea brandului, audituri SEO și rapoarte de performanță."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/knowledge-work-plugins"
@@ -3862,7 +3862,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-marketing",
    "source": "https://github.com/anthropics/knowledge-work-plugins",
    "license": "Apache-2.0",
@@ -3885,9 +3885,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-marketing-1.0.1.zip",
-    "sha256": "051dd299487ef0405a75d5f37f501377527085e4143091348f368032c4e22ac8",
-    "size": 45728
+    "url": "dist/javis.anthropic-marketing-1.0.2.zip",
+    "sha256": "15e71d251c6f11fc8a2aea41e01054af0d45b4df12fe1027ace21a46faccf1f1",
+    "size": 45734
    }
   },
   {
@@ -3903,7 +3903,7 @@
     "en": "Official Anthropic sales skills: account research, call prep and summaries, outreach drafts, objection handling, pipeline review, forecasting, close plans and weekly wraps.",
     "ro": "Competențe oficiale Anthropic pentru vânzări: cercetarea conturilor, pregătirea și rezumarea apelurilor, ciorne pentru mesaje de contact, gestionarea obiecțiilor, analiza oportunităților de vânzare, prognoze, planuri de încheiere a vânzărilor și sinteze săptămânale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/knowledge-work-plugins"
@@ -3916,7 +3916,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-28",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-sales",
    "source": "https://github.com/anthropics/knowledge-work-plugins",
    "license": "Apache-2.0",
@@ -3967,9 +3967,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-sales-1.0.1.zip",
-    "sha256": "b2ef568e53b25da4d23bbce5c8815f16e117d21f02149c9d4b1be9b487e87774",
-    "size": 171296
+    "url": "dist/javis.anthropic-sales-1.0.2.zip",
+    "sha256": "603721f660fac9c7fd17b6e320471b26be551019e0675635932a568e434c8879",
+    "size": 171293
    }
   },
   {
@@ -3985,7 +3985,7 @@
     "en": "12 official Anthropic skills (anthropics/skills): polished front-end design, posters and generative art, brand guidelines, theme sets, internal comms, web artifacts, web app testing, building MCP servers and creating new skills.",
     "ro": "12 competențe oficiale Anthropic (anthropics/skills): design front-end finisat, postere și artă generativă, ghiduri de brand, seturi de teme, comunicare internă, materiale web, testarea aplicațiilor web, construirea serverelor MCP și crearea de competențe noi."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/skills"
@@ -3998,7 +3998,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-skills",
    "source": "https://github.com/anthropics/skills",
    "license": "Apache-2.0",
@@ -4025,9 +4025,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-skills-1.0.3.zip",
-    "sha256": "4c8fd97f13e146b3450294845fd9ed4ba0be04640535a7339246316c4904a093",
-    "size": 3781391
+    "url": "dist/javis.anthropic-skills-1.0.4.zip",
+    "sha256": "15e6ce4985a24b69180d311e7fb4f30d2d2cec987389ede28d21d65e2068ac02",
+    "size": 3781398
    }
   },
   {
@@ -4043,7 +4043,7 @@
     "en": "44 official Anthropic skills for small business owners: business pulse, cash flow, invoice chasing, paying bills, ads, social content, finding leads, hiring, inventory, month-end close and taxes.",
     "ro": "44 de competențe oficiale Anthropic pentru proprietarii de afaceri mici: evaluarea situației afacerii, fluxul de numerar, urmărirea facturilor restante, plata facturilor, reclame, conținut pentru rețelele sociale, identificarea potențialilor clienți, recrutare, stocuri, închiderea contabilă lunară și taxe."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "Anthropic",
     "url": "https://github.com/anthropics/knowledge-work-plugins"
@@ -4056,7 +4056,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-13",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.anthropic-small-business",
    "source": "https://github.com/anthropics/knowledge-work-plugins",
    "license": "Apache-2.0",
@@ -4115,9 +4115,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.anthropic-small-business-1.0.3.zip",
-    "sha256": "3992bef5d7ae804774b9bbe53970721693df622d5c09ef99150d0e953f56da25",
-    "size": 577883
+    "url": "dist/javis.anthropic-small-business-1.0.4.zip",
+    "sha256": "868d8823cc7d734ea0561074f80dc350a44e98b6bfacbd76aa28f19ff6e80f47",
+    "size": 577881
    }
   },
   {
