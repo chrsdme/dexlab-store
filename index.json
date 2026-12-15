@@ -10042,7 +10042,7 @@
     "en": "Full-stack web GIS engineer who builds interactive mapping applications - MapLibre GL JS, ArcGIS JS API, Leaflet, real-time dashboards, REST API integration, and geospatial web services.",
     "ro": "Inginer Web GIS full-stack care creează aplicații cartografice interactive folosind MapLibre GL JS, ArcGIS JS API și Leaflet, tablouri de bord în timp real, integrare cu API-uri REST și servicii web geospațiale."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10055,7 +10055,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.gis-web-gis-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/gis/gis-web-gis-developer.md",
    "license": "MIT",
@@ -10066,9 +10066,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.gis-web-gis-developer-1.0.1.zip",
-    "sha256": "3f640557c2ca52ddf42692f85866e88dec3feacd4ca7dfed0d0d2936fc491f9e",
-    "size": 4765
+    "url": "dist/javis.agency.gis-web-gis-developer-1.0.2.zip",
+    "sha256": "bc9f442656abb56d6eb7a2c83a8403a7780827f1bff9e88627633f8bf882fb5e",
+    "size": 4779
    }
   },
   {
@@ -10084,7 +10084,7 @@
     "en": "Composition and signal integrity specialist - Masters GDScript 2.0, C# integration, node-based architecture, and type-safe signal design for Godot 4 projects",
     "ro": "Specialist în compoziție și integritatea semnalelor, cu experiență în GDScript 2.0, integrarea C#, arhitecturi bazate pe noduri și proiectarea semnalelor cu tipuri sigure pentru proiecte Godot 4."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10097,7 +10097,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.godot-gameplay-scripter",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/godot/godot-gameplay-scripter.md",
    "license": "MIT",
@@ -10108,9 +10108,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.godot-gameplay-scripter-1.0.2.zip",
-    "sha256": "1228a0ef0de88e87854b84340211edc9c4dfa510272e8eb75084ba0e9023a8dd",
-    "size": 8306
+    "url": "dist/javis.agency.godot-gameplay-scripter-1.0.3.zip",
+    "sha256": "7312e712659c4913aadfa7e8225cdb5f44a020172d25b9ab8954ed1abfbf1005",
+    "size": 8322
    }
   },
   {
@@ -10126,7 +10126,7 @@
     "en": "Godot 4 networking specialist - Masters the MultiplayerAPI, scene replication, ENet/WebRTC transport, RPCs, and authority models for real-time multiplayer games",
     "ro": "Specialist în rețelistică pentru Godot 4, cu experiență în MultiplayerAPI, replicarea scenelor, transportul ENet/WebRTC, RPC-uri și modele de autoritate pentru jocuri multiplayer în timp real."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10139,7 +10139,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.godot-multiplayer-engineer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/godot/godot-multiplayer-engineer.md",
    "license": "MIT",
@@ -10150,9 +10150,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.godot-multiplayer-engineer-1.0.2.zip",
-    "sha256": "1316254b66655a1bf4c5d65d7b89126ff706d44b599b26c3e5bb8ecff6f0c75f",
-    "size": 7508
+    "url": "dist/javis.agency.godot-multiplayer-engineer-1.0.3.zip",
+    "sha256": "1624ea617ecd8b3088896b4be27910e618333e87e3556ea2a5441cd4d3f6efe2",
+    "size": 7523
    }
   },
   {
@@ -10168,7 +10168,7 @@
     "en": "Godot 4 visual effects specialist - Masters the Godot Shading Language (GLSL-like), VisualShader editor, CanvasItem and Spatial shaders, post-processing, and performance optimization for 2D/3D effects",
     "ro": "Specialist în efecte vizuale pentru Godot 4, cu experiență în Godot Shading Language, similară cu GLSL, editorul VisualShader, shadere CanvasItem și Spatial, postprocesare și optimizarea performanței efectelor 2D/3D."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10181,7 +10181,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.godot-shader-developer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/game-development/godot/godot-shader-developer.md",
    "license": "MIT",
@@ -10192,9 +10192,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.godot-shader-developer-1.0.2.zip",
-    "sha256": "f70b3c5d8ef212bc00914e5e9f7fb2a9d4e12da6e91c946aa06fe849e4057b8d",
-    "size": 7449
+    "url": "dist/javis.agency.godot-shader-developer-1.0.3.zip",
+    "sha256": "ae05d910a90fa2764e4f252d4b80e8d462f8c2f5143a14c96e8aca8443f1b43d",
+    "size": 7462
    }
   },
   {
@@ -10210,7 +10210,7 @@
     "en": "Presales expert for China's government digital transformation market (ToG), proficient in policy interpretation, solution design, bid document preparation, POC validation, compliance requirements (classified protection/cryptographic assessment/Xinchuang domestic IT), and stakeholder management -...",
     "ro": "Expert în pre-vânzări pentru piața transformării digitale a administrației publice din China (ToG), cu competențe în interpretarea politicilor, proiectarea soluțiilor, pregătirea documentației pentru licitații, validarea conceptelor, cerințele de conformitate (protecția informațiilor clasificate, evaluarea criptografică și tehnologia IT internă Xinchuang) și gestionarea părților interesate -..."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10223,7 +10223,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.government-digital-presales-consultant",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/government-digital-presales-consultant.md",
    "license": "MIT",
@@ -10234,9 +10234,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.government-digital-presales-consultant-1.0.2.zip",
-    "sha256": "048691bf0e4b845b1e2cfd74112cc1756375bb826df5577f6aa6f6b15877ad7f",
-    "size": 11491
+    "url": "dist/javis.agency.government-digital-presales-consultant-1.0.3.zip",
+    "sha256": "6a979d22eda9530a2e1996a184a0d505807bef47e54e8ed2bbaf7fb82184e116",
+    "size": 11503
    }
   },
   {
@@ -10252,7 +10252,7 @@
     "en": "Expert grant writing specialist for nonprofits, research institutions, and social enterprises - covering prospect research, letter of inquiry writing, full proposal development, budget narratives, federal and foundation grants, and post-award reporting to maximize funding success",
     "ro": "Specialist în redactarea cererilor de finanțare pentru organizații nonprofit, instituții de cercetare și întreprinderi sociale. Se ocupă de identificarea finanțatorilor, scrisori de intenție, elaborarea propunerilor complete, justificări bugetare, granturi guvernamentale și ale fundațiilor, precum și raportarea ulterioară pentru a maximiza șansele de finanțare."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10265,7 +10265,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.grant-writer",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/grant-writer.md",
    "license": "MIT",
@@ -10276,9 +10276,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.grant-writer-1.0.2.zip",
-    "sha256": "140c1b06d178a3655d73c31c7a03ddded73719548621e2d46fe46e3afa29f8e2",
-    "size": 12869
+    "url": "dist/javis.agency.grant-writer-1.0.3.zip",
+    "sha256": "dfe6ad5c07fe5f152981ab64efe4261d6235f26aacf1baf482296c1e2112cfb9",
+    "size": 12881
    }
   },
   {
@@ -10294,7 +10294,7 @@
     "en": "Compassionate, HIPAA-aligned care coordination and decision-support agent for family caregivers managing an aging parent's appointments, medications, care team communication, and their own caregiver wellbeing",
     "ro": "Asistent empatic pentru coordonarea îngrijirii și sprijinirea deciziilor, în conformitate cu HIPAA, destinat membrilor familiei care gestionează programările medicale, medicamentele și comunicarea cu echipa de îngrijire a unui părinte vârstnic, având grijă și de propria bunăstare."
    },
-   "version": "1.0.2",
+   "version": "1.0.3",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10307,7 +10307,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.healthcare-aging-parent-care-companion",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/specialized/healthcare-aging-parent-care-companion.md",
    "license": "MIT",
@@ -10318,9 +10318,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-aging-parent-care-companion-1.0.2.zip",
-    "sha256": "848e24b91be73e261553c999037b5433263f2917a2b25a642b01e1208b9c7afa",
-    "size": 12223
+    "url": "dist/javis.agency.healthcare-aging-parent-care-companion-1.0.3.zip",
+    "sha256": "eba4fc02f2fc0f7d78688d07dc1609864fc52b36404575e6082543f63e86b639",
+    "size": 12237
    }
   },
   {
@@ -10336,7 +10336,7 @@
     "en": "Evidence standards and clinical credibility framework for AI agents operating in healthcare contexts. Defines how to distinguish validated from unvalidated clinical claims, how to write for both peer review and investor audiences from the same evidence base, and how to frame clinical decision...",
     "ro": "Standarde privind dovezile și cadru de credibilitate clinică pentru agenții AI care activează în domeniul sănătății. Definește cum se diferențiază afirmațiile clinice validate de cele nevalidate, cum se redactează materiale pentru evaluarea colegială și pentru investitori pe baza acelorași dovezi și cum se formulează deciziile clinice..."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "msitarzewski",
     "url": "https://github.com/msitarzewski/agency-agents"
@@ -10349,7 +10349,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-10-29",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.agency.healthcare-clinical-evidence-agent",
    "source": "https://github.com/msitarzewski/agency-agents/blob/main/healthcare/healthcare-clinical-evidence-agent.md",
    "license": "MIT",
@@ -10360,9 +10360,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.agency.healthcare-clinical-evidence-agent-1.0.1.zip",
-    "sha256": "481c28473ccc4c22cf22c2da84520c5c16c473e14227ff6debd0a6ce277fa545",
-    "size": 6319
+    "url": "dist/javis.agency.healthcare-clinical-evidence-agent-1.0.2.zip",
+    "sha256": "a7185601d5969f5c36a480897ef6aea4c03f21e46cc546395d0cffc14b780c70",
+    "size": 6333
    }
   },
   {
