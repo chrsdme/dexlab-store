@@ -17168,7 +17168,7 @@
     "en": "The official skill for Scrapling, the 100k-star web scraping library: teaches the AI to write scrapers against the current API, from a single fetch, anti-bot bypass (Cloudflare) and JavaScript rendering to full-site spiders with pause and resume. Needs Python 3.10+. Works best on an engine with a shell.",
     "ro": "Competența oficială pentru Scrapling, biblioteca de extragere a datelor web cu peste 100.000 de stele: învață AI să scrie programe de extragere folosind API-ul actual, de la descărcarea unei singure pagini, ocolirea protecțiilor anti-bot (Cloudflare) și randarea JavaScript până la parcurgerea întregului site, cu posibilitatea de a întrerupe și relua. Necesită Python 3.10 sau o versiune mai nouă. Funcționează cel mai bine pe un motor cu shell."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "Karim Shoair (D4Vinci)",
     "url": "https://github.com/D4Vinci/Scrapling"
@@ -17181,7 +17181,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-12",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.scrapling-skill",
    "source": "https://github.com/D4Vinci/Scrapling",
    "license": "BSD-3-Clause",
@@ -17197,9 +17197,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.scrapling-skill-1.0.1.zip",
-    "sha256": "332a55d602bfa801207f9b9c36a260ec0f44f3d952fdc3a98a21aefdb7b7e91e",
-    "size": 100284
+    "url": "dist/javis.scrapling-skill-1.0.2.zip",
+    "sha256": "64d10e28951c899b2af81162bba645c69c9c8c38c8a28bb20d9095cadee10667",
+    "size": 100290
    }
   },
   {
@@ -17215,7 +17215,7 @@
     "en": "34 Claude Ads skills: audit ad accounts on 12 platforms (Google, Meta, TikTok...), find wasted spend, compute ROAS and break-even, plan budgets, write ad copy, review landing pages. Read-only by default, never changes your accounts on its own. Needs Python 3.11 or newer.",
     "ro": "34 de competențe Claude Ads: auditează conturi de publicitate pe 12 platforme (Google, Meta, TikTok...), identifică cheltuielile irosite, calculează ROAS și pragul de rentabilitate, planifică bugete, redactează texte publicitare și verifică pagini de destinație. În mod implicit, funcționează doar în citire și nu modifică niciodată conturile de la sine. Necesită Python 3.11 sau o versiune mai nouă."
    },
-   "version": "1.0.1",
+   "version": "1.0.2",
    "author": {
     "name": "AgriciDaniel",
     "url": "https://github.com/AgriciDaniel/claude-ads"
@@ -17228,7 +17228,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-12-05",
+   "updated": "2026-12-15",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.claude-ads",
    "source": "https://github.com/AgriciDaniel/claude-ads",
    "license": "MIT",
@@ -17277,9 +17277,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.claude-ads-1.0.1.zip",
-    "sha256": "9d86a6c1bbe843a666b08b1686a331fd9a41a73dc59961b04f553a9866e6f4ec",
-    "size": 569211
+    "url": "dist/javis.claude-ads-1.0.2.zip",
+    "sha256": "076b897f7ca6b458cfa3f7b90d7ca96177fa7262506c8743899e06217baedec4",
+    "size": 569222
    }
   },
   {
