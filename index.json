@@ -1,7 +1,7 @@
 {
  "format": "javis-pack-index",
  "format_version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-16",
  "store": {
   "name": "Kho cài đặt Javis",
   "url": "https://git.javisos.com/javis-store"
@@ -652,7 +652,7 @@
     "en": "Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Tasks, and more in ONE connection. Create an OAuth client once; setup takes about 10 minutes and includes step-by-step instructions. The first time you use a Google tool, a browser opens on the machine running Dexter so you can approve access, so that machine needs a display.",
     "ro": "Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Tasks și altele, într-o SINGURĂ conexiune. Creezi un client OAuth o singură dată; configurarea durează aproximativ 10 minute și include instrucțiuni pas cu pas. La prima folosire a unui instrument Google, se deschide un browser pe calculatorul pe care rulează Dexter, ca să aprobi accesul, deci acel calculator trebuie să aibă un ecran."
    },
-   "version": "1.0.4",
+   "version": "1.0.5",
    "author": {
     "name": "blogminhquy"
    },
@@ -664,7 +664,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-27",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.google-workspace",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.google-workspace/assets/google-workspace.png",
    "provides": {
@@ -673,9 +673,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-google-workspace-1.0.4.zip",
-    "sha256": "ba90040e67ac0179066078b92cb63b2288a8b9f0c3eb79a782922698fa1b7e5c",
-    "size": 13207
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-google-workspace-1.0.5.zip",
+    "sha256": "7e87f736f59d347bb9a00f2452d1602e61b4a7bd3eed597ed118cb3191f8c9e2",
+    "size": 17027
    }
   },
   {
@@ -769,7 +769,7 @@
     "en": "Watches PUBLIC Facebook Pages and Groups for viral posts (many shares) through the Apify scraping service. It does NOT use your personal account, so there is no lock-out risk, and it runs fine on a VPS around the clock. Returns posts with share, reaction and comment counts to filter the hot ones. Needs an Apify token (free sign-up, pay per scan, about 2.6 USD per 1,000 posts). Private groups come later (they need a cookie). Since 1.1.0 the pack carries the scanning tool itself (fb_monitor) and needs Dexter 0.549.0 or newer.",
     "ro": "Monitorizează paginile și grupurile publice de Facebook pentru a găsi postări virale (cu multe distribuiri), folosind serviciul de colectare Apify. Nu folosește contul tău personal, deci nu există riscul blocării acestuia, și funcționează fără probleme permanent pe un VPS. Afișează postările împreună cu numărul de distribuiri, reacții și comentarii, pentru a te ajuta să găsești postările populare. Necesită un token Apify (înregistrare gratuită; plata se face per scanare, aproximativ 2,6 USD pentru 1.000 de postări). Grupurile private ar putea fi acceptate ulterior și necesită un cookie suplimentar. Începând cu versiunea 1.1.0, pachetul include instrumentul de scanare (fb_monitor) și necesită Dexter 0.549.0 sau o versiune mai nouă."
    },
-   "version": "1.1.0",
+   "version": "1.1.1",
    "author": {
     "name": "blogminhquy"
    },
@@ -781,7 +781,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-12",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.facebook-monitor",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.facebook-monitor/assets/meta-ads.webp",
    "provides": {
@@ -793,9 +793,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-facebook-monitor-1.1.0.zip",
-    "sha256": "6ff9abfe78da9f7caeda79040dda525d9a117284bf872b79fe72fdb36382c6ff",
-    "size": 21528
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-facebook-monitor-1.1.1.zip",
+    "sha256": "c4fd7853f3a6ad3c3fe12ed8a6b3d4087737f378b5852b29c853d643567e5b31",
+    "size": 23525
    }
   },
   {
@@ -1435,7 +1435,7 @@
     "en": "Run your TikTok account through TikTok's official Social MCP: account and per-video analytics, read and reply to comments, track posts that mention your brand, and find trending keywords, hashtags and music for content ideas. One-tap TikTok sign-in, no app to create and no key to paste. Publishing videos or photos is not available through this connection yet.",
     "ro": "Gestionează-ți contul TikTok prin Social MCP-ul oficial TikTok: consultă statisticile contului și ale fiecărui videoclip, citește comentarii și răspunde la ele, urmărește postările care îți menționează marca și găsește cuvinte-cheie, hashtaguri și muzică în tendințe pentru idei de conținut. Conectare la TikTok dintr-o singură atingere, fără să creezi o aplicație sau să introduci o cheie. Deocamdată, această conexiune nu permite publicarea videoclipurilor sau fotografiilor."
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": {
     "name": "blogminhquy"
    },
@@ -1447,7 +1447,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-15",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.tiktok-social",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.tiktok-social/assets/tiktok.webp",
    "provides": {
@@ -1456,9 +1456,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-tiktok-social-1.0.0.zip",
-    "sha256": "0de3e729e9202b2e91c40efd92a5d235db8d690045cc450b8823954337d24f94",
-    "size": 9868
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-tiktok-social-1.0.1.zip",
+    "sha256": "aac87487abf076ba70b06c65c77fb12d768be63575c1668040b9242be765b783",
+    "size": 11891
    }
   },
   {
@@ -1474,7 +1474,7 @@
     "en": "Search and read posts, and view public profiles and metrics on X (Twitter) through X's official MCP. Paste a Bearer Token (App-only) from the X Developer Portal; it supports reading and searching. Posting requires user OAuth (to be added if needed).",
     "ro": "Caută și citește postări, apoi consultă profiluri publice și statistici pe X (Twitter), prin MCP-ul oficial X. Introdu un Bearer Token (doar pentru aplicație) din X Developer Portal; acesta permite citirea și căutarea. Pentru publicare este necesar OAuth pentru utilizator (se va adăuga dacă este nevoie)."
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": {
     "name": "blogminhquy"
    },
@@ -1486,7 +1486,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-09-05",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.x-twitter",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.x-twitter/assets/x.png",
    "provides": {
@@ -1495,9 +1495,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-x-twitter-1.0.0.zip",
-    "sha256": "5ab9a99da5e6412f24c9ee3ab89d7bc4594385afdba3c28210164b7193aadde9",
-    "size": 271235
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-x-twitter-1.0.1.zip",
+    "sha256": "475ac1d0bbc6393a51d2804ffd20f19fb656041036ffa9906569e33f6199d539",
+    "size": 276879
    }
   },
   {
@@ -2546,7 +2546,7 @@
     "en": "Drive a real browser through Microsoft's official Playwright MCP: open pages, read page structure, fill forms, click, screenshot, export PDF, run end-to-end tests. No API key. Defaults to an isolated, headless profile.",
     "ro": "Controlează un browser real prin MCP-ul oficial Playwright de la Microsoft: deschide pagini, citește structura acestora, completează formulare, apasă butoane, capturează ecranul, exportă PDF-uri și rulează teste end-to-end. Nu este necesară o cheie API. În mod implicit, folosește un profil izolat, fără interfață grafică."
    },
-   "version": "1.0.3",
+   "version": "1.0.4",
    "author": {
     "name": "Microsoft",
     "url": "https://github.com/microsoft/playwright-mcp"
@@ -2559,7 +2559,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-16",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.playwright",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.playwright/assets/playwright.png",
    "source": "https://github.com/microsoft/playwright-mcp",
@@ -2570,9 +2570,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-playwright-1.0.3.zip",
-    "sha256": "2d28d1239ff17a9cd7dde4718424c14628b406a12890db522832605885e464ed",
-    "size": 21473
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-playwright-1.0.4.zip",
+    "sha256": "e42d192788acd28521df12743ffaaf0d6eeddd0b233a75b5595e8ebe646c7ffe",
+    "size": 23606
    }
   },
   {
@@ -2913,7 +2913,7 @@
     "en": "A gate for ChatGPT, Claude, Gemini, Cursor, n8n and other AI tools to work with Dexter. The AI reads your Dexter chats, advises you, and once you agree posts straight into the chat so Dexter carries on, with the model and effort it picks. You watch the progress, the bell rings when long work is done, Dexter remembers it next time. Needs Dexter 0.440.0 or newer, an admin password and an https domain.",
     "ro": "O poartă prin care ChatGPT, Claude, Gemini, Cursor, n8n și alte instrumente AI pot lucra cu Dexter. AI-ul citește conversațiile tale cu Dexter și îți oferă sfaturi; după ce îți dai acordul, scrie direct în conversație pentru ca Dexter să continue, folosind modelul și nivelul de efort alese. Poți urmări progresul, primești o notificare când se termină o sarcină de durată, iar Dexter își amintește pentru data viitoare. Necesită Dexter 0.440.0 sau o versiune mai nouă, o parolă de administrator și un domeniu HTTPS."
    },
-   "version": "2.2.5",
+   "version": "2.2.6",
    "author": {
     "name": "blogminhquy"
    },
@@ -2925,13 +2925,13 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-12-06",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.gate",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.gate/assets/javis-gate.png",
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-gate-2.2.5.zip",
-    "sha256": "a1078e80c76d4d8dc5ccf123afc4f11a0480122abadc7d65b0971d1052eaa0cd",
-    "size": 41533
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-gate-2.2.6.zip",
+    "sha256": "6c1e0825a4b853b110866035a209ca59d29cbcc39c9466a6f63f0c17c028f0ba",
+    "size": 42410
    },
    "replaces": [
     "javis.javis-trong-chatgpt"
@@ -2950,7 +2950,7 @@
     "en": "Work with code on GitHub through the official MCP: read and edit files, create branches, push commits, open and merge pull requests, manage issues and reviews, inspect and run GitHub Actions, read CI logs, and review security alerts. Enable all toolsets and paste a Personal Access Token to get started.",
     "ro": "Lucrează cu codul de pe GitHub prin MCP-ul oficial: citește și modifică fișiere, creează ramuri, trimite commituri, deschide și integrează pull request-uri, gestionează probleme și revizuiri, inspectează și rulează GitHub Actions, citește jurnalele CI și verifică alertele de securitate. Activează toate seturile de instrumente și adaugă un token Personal Access pentru a începe."
    },
-   "version": "1.0.5",
+   "version": "1.0.6",
    "author": {
     "name": "blogminhquy"
    },
@@ -2962,7 +2962,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-26",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.github",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.github/assets/github.png",
    "provides": {
@@ -2971,9 +2971,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-github-1.0.5.zip",
-    "sha256": "2c10ee2eba97a20c0ac52c78f0af584f42e53971e735e0c08a03951d9e81d368",
-    "size": 9774
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-github-1.0.6.zip",
+    "sha256": "b6c1ee2b4ed19ceea3fc45c8d423d1242ae736c893ef253035080ac19b10bedd",
+    "size": 12710
    }
   },
   {
@@ -3067,7 +3067,7 @@
     "en": "The same official Cloudflare MCP, without creating an API token: click Connect, sign in to Cloudflare, then select the permissions to grant on Cloudflare's page.",
     "ro": "Același MCP oficial Cloudflare, fără să creezi un token API: apasă pe Conectare, autentifică-te în Cloudflare, apoi selectează permisiunile pe care vrei să le acorzi pe pagina Cloudflare."
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": {
     "name": "blogminhquy"
    },
@@ -3079,7 +3079,7 @@
    },
    "tier": "data",
    "verified": true,
-   "updated": "2026-11-05",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.cloudflare-oauth",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.cloudflare-oauth/assets/cloudflare.jpg",
    "provides": {
@@ -3088,9 +3088,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-cloudflare-oauth-1.0.0.zip",
-    "sha256": "6538fee6d5e64d3c94c92c5935c231c874504afade02068f789e058ae6de3dcd",
-    "size": 4735
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-cloudflare-oauth-1.0.1.zip",
+    "sha256": "ed46cbb599f4f148aafc9a81c81b06dafeda48250719e6bd29d29a05fed86854",
+    "size": 6656
    }
   },
   {
@@ -17126,7 +17126,7 @@
     "en": "Scrape the web with Scrapling, the 100k-star open-source library: fast fetches that impersonate a real browser, a stealth browser for JavaScript pages and Cloudflare, CSS selectors to keep only what you need, clean Markdown for the AI. Runs on your own machine, no API key, no per-call fees.",
     "ro": "Extrage date de pe web cu Scrapling, biblioteca open-source cu peste 100.000 de stele: descarcă rapid pagini imitând un browser real, folosește un browser discret pentru pagini JavaScript și Cloudflare, selectori CSS pentru a păstra doar informațiile necesare și Markdown curat pentru AI. Rulează pe propriul calculator, fără cheie API și fără taxe per solicitare."
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": {
     "name": "Karim Shoair (D4Vinci)",
     "url": "https://github.com/D4Vinci/Scrapling"
@@ -17139,7 +17139,7 @@
    },
    "tier": "code",
    "verified": true,
-   "updated": "2026-11-12",
+   "updated": "2026-12-16",
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.scrapling",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.scrapling/assets/scrapling.png",
    "source": "https://github.com/D4Vinci/Scrapling",
@@ -17150,9 +17150,9 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-scrapling-1.0.0.zip",
-    "sha256": "ebe39e4cc071356c3cf73278099be8f7eb97b01c5b8bd3ba290503377b9a8a52",
-    "size": 23983
+    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-scrapling-1.0.1.zip",
+    "sha256": "247bd1a55dfb028eb9bc332b8ede727d51d4c31126c820a346e54b1b16eac428",
+    "size": 25992
    }
   },
   {
@@ -17337,7 +17337,7 @@
     "en": "Javis schedules and publishes to Facebook, Instagram, TikTok, YouTube, LinkedIn, Threads, X, Pinterest, Telegram through Postiz's official MCP. Works with Postiz Cloud or free self-hosted Postiz: paste an API key.",
     "ro": "Programează și publică postări pe Facebook, Instagram, TikTok, YouTube, LinkedIn, Threads, X, Pinterest și Telegram prin MCP-ul oficial Postiz. Merge cu Postiz Cloud (plătit) sau cu Postiz instalat de tine."
    },
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": {
     "name": "Javis"
    },
@@ -17349,7 +17349,7 @@
    },
    "tier": "data",
    "verified": false,
-   "updated": "2026-11-02",
+   "updated": "2026-12-16",
    "homepage": "https://docs.postiz.com/public-api",
    "icon": "packs/javis.postiz/assets/postiz.png",
    "provides": {
@@ -17358,9 +17358,9 @@
     ]
    },
    "download": {
-    "url": "dist/javis.postiz-1.0.0.zip",
-    "sha256": "415d7944b421a190301bf2045f24a4c1a69756a9e3eef6a35e8d4eecb968fdf6",
-    "size": 13638
+    "url": "dist/javis.postiz-1.0.1.zip",
+    "sha256": "b2a4683f83a216ba07c00110b8f78c1ce9352a24532b8de101e705ed0a826ee1",
+    "size": 14601
    }
   }
  ]
