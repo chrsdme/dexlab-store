@@ -803,8 +803,8 @@
    "kind": "connector",
    "name": {
     "vi": "Google Ads",
-    "en": "Google Ads",
-    "ro": "Google Ads"
+    "en": "Google Ads (Dexter pack)",
+    "ro": "Google Ads (pachetul Dexter)"
    },
    "description": {
     "vi": "Số liệu Google Ads qua MCP chính chủ của Google: chiến dịch, chi phí, chuyển đổi, từ khoá, lịch sử thay đổi qua truy vấn GAQL. Mặc định chỉ đọc. Chạy local; cần Google Cloud project + OAuth client, không cần developer token, cài 1 lần khoảng 10 phút.",
@@ -3020,8 +3020,8 @@
    "kind": "connector",
    "name": {
     "vi": "Cloudflare",
-    "en": "Cloudflare",
-    "ro": "Cloudflare"
+    "en": "Cloudflare (API token)",
+    "ro": "Cloudflare (token API)"
    },
    "description": {
     "vi": "Toàn bộ API Cloudflare ngay trong chat qua MCP chính chủ: DNS, Workers, Pages, KV, R2, D1, tường lửa, SSL, cache, thống kê lưu lượng, Zero Trust. Dán API token là xong, quyền của token quyết định Javis được làm gì.",
