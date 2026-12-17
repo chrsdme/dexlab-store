@@ -673,7 +673,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-google-workspace-1.0.5.zip",
+    "url": "dist/javis-google-workspace-1.0.5.zip",
     "sha256": "7e87f736f59d347bb9a00f2452d1602e61b4a7bd3eed597ed118cb3191f8c9e2",
     "size": 17027
    }
@@ -793,7 +793,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-facebook-monitor-1.1.1.zip",
+    "url": "dist/javis-facebook-monitor-1.1.1.zip",
     "sha256": "c4fd7853f3a6ad3c3fe12ed8a6b3d4087737f378b5852b29c853d643567e5b31",
     "size": 23525
    }
@@ -1456,7 +1456,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-tiktok-social-1.0.1.zip",
+    "url": "dist/javis-tiktok-social-1.0.1.zip",
     "sha256": "aac87487abf076ba70b06c65c77fb12d768be63575c1668040b9242be765b783",
     "size": 11891
    }
@@ -1495,7 +1495,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-x-twitter-1.0.1.zip",
+    "url": "dist/javis-x-twitter-1.0.1.zip",
     "sha256": "475ac1d0bbc6393a51d2804ffd20f19fb656041036ffa9906569e33f6199d539",
     "size": 276879
    }
@@ -2570,7 +2570,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-playwright-1.0.4.zip",
+    "url": "dist/javis-playwright-1.0.4.zip",
     "sha256": "e42d192788acd28521df12743ffaaf0d6eeddd0b233a75b5595e8ebe646c7ffe",
     "size": 23606
    }
@@ -2929,9 +2929,9 @@
    "homepage": "https://git.javisos.com/javis-store/tree/packs/javis.gate",
    "icon": "../../../blogminhquy/javis-store/main/packs/javis.gate/assets/javis-gate.png",
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-gate-2.2.6.zip",
-    "sha256": "6c1e0825a4b853b110866035a209ca59d29cbcc39c9466a6f63f0c17c028f0ba",
-    "size": 42410
+    "url": "dist/javis-gate-2.2.6.zip",
+    "sha256": "11dd766fd08b6d6f2170c076b403a111fe526ae2f155d41cc8716579a46c1577",
+    "size": 42412
    },
    "replaces": [
     "javis.javis-trong-chatgpt"
@@ -2971,7 +2971,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-github-1.0.6.zip",
+    "url": "dist/javis-github-1.0.6.zip",
     "sha256": "b6c1ee2b4ed19ceea3fc45c8d423d1242ae736c893ef253035080ac19b10bedd",
     "size": 12710
    }
@@ -3088,7 +3088,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-cloudflare-oauth-1.0.1.zip",
+    "url": "dist/javis-cloudflare-oauth-1.0.1.zip",
     "sha256": "ed46cbb599f4f148aafc9a81c81b06dafeda48250719e6bd29d29a05fed86854",
     "size": 6656
    }
@@ -17150,7 +17150,7 @@
     ]
    },
    "download": {
-    "url": "https://raw.githubusercontent.com/blogminhquy/javis-store/main/dist/javis-scrapling-1.0.1.zip",
+    "url": "dist/javis-scrapling-1.0.1.zip",
     "sha256": "247bd1a55dfb028eb9bc332b8ede727d51d4c31126c820a346e54b1b16eac428",
     "size": 25992
    }
